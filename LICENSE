@@ -1,0 +1,47 @@
+Jiffi brand assets
+© 2026 Jiffi Consultancy Pty Ltd. All rights reserved.
+
+This repository contains the trademarks, logo, proprietary brand
+materials, and brand guidelines of Jiffi Consultancy Pty Ltd (ABN to
+follow). The Jiffi wordmark, the Chaos and Clarity characters, all
+illustrations, photographic assets, and brand copy are the intellectual
+property of Jiffi Consultancy Pty Ltd.
+
+Permitted uses
+--------------
+
+You may use this repository to:
+
+- Feed the Jiffi brand into AI design tools (Claude Design, V0, Cursor,
+  Figma Make, and similar) for work being produced on behalf of Jiffi.
+- Reference the brand system when building Jiffi-owned products,
+  communications, or marketing materials.
+
+You may not:
+
+- Use the Jiffi wordmark, characters, or trade dress to represent your
+  own business or any business other than Jiffi Consultancy Pty Ltd.
+- Redistribute, sublicense, or sell any asset in this repository.
+- Modify the logo or characters outside the rules documented in
+  `brand/visual-system.md`.
+
+Type software
+-------------
+
+The typefaces bundled in this repository are licensed to Jiffi
+Consultancy Pty Ltd under separate agreements.
+
+- **Satoshi** (`fonts/satoshi/`) is distributed by Indian Type Foundry
+  under the Fontshare Free Font EULA. See
+  `fonts/satoshi/LICENSE.txt` for the full terms. Permitted for free
+  personal and commercial use.
+- **Simula** (`fonts/simula/`) is a commercial typeface from
+  Mass-Driver, licensed to Jiffi Consultancy Pty Ltd for use in Jiffi
+  brand materials. The licence does not extend to third parties.
+  If you are not working on behalf of Jiffi, you must purchase your own
+  Simula licence from https://mass-driver.com.
+
+Questions
+---------
+
+hello@jiffi.co

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jiffi x [Client] — Playful proposal cover</title>
+
+  <!--
+    Playful proposal variant. Blue cover, navy wordmark, client greeting
+    in a yellow speech bubble, large Simula client name, Clarity character
+    peeking at the bottom. A4 landscape. Mirrors the Born brand identity
+    template.
+
+    Change the CLIENT_NAME text and DATE string, everything else is the
+    locked brand treatment.
+  -->
+
+  <link rel="stylesheet" href="../../fonts/fonts.css" />
+  <link rel="stylesheet" href="../../tokens/tokens.css" />
+  <style>
+    html, body { margin: 0; padding: 0; }
+    .page {
+      width: 297mm;
+      height: 210mm;
+      background: var(--jiffi-blue);
+      color: var(--jiffi-navy);
+      font-family: var(--jiffi-font-sans);
+      letter-spacing: var(--jiffi-letter-spacing);
+      position: relative;
+      overflow: hidden;
+      padding: 32mm 28mm;
+      box-sizing: border-box;
+    }
+    .logo {
+      position: absolute;
+      top: 24mm;
+      left: 28mm;
+      width: 36mm;
+    }
+    .date {
+      position: absolute;
+      top: 24mm;
+      right: 28mm;
+      font-size: 14pt;
+      font-weight: 500;
+    }
+    .bubble {
+      display: inline-block;
+      background: var(--jiffi-yellow);
+      color: var(--jiffi-navy);
+      padding: 10pt 18pt;
+      border-radius: 999px;
+      font-family: var(--jiffi-font-sans);
+      font-weight: 700;
+      font-size: 20pt;
+      margin-top: 30mm;
+      margin-bottom: 8mm;
+      box-shadow: var(--jiffi-shadow-card);
+    }
+    h1 {
+      font-family: var(--jiffi-font-serif);
+      font-weight: 400;
+      font-size: 72pt;
+      line-height: 1;
+      margin: 0;
+      max-width: 180mm;
+    }
+    .sub {
+      font-family: var(--jiffi-font-serif);
+      font-size: 28pt;
+      line-height: 1.2;
+      max-width: 170mm;
+      margin-top: 12mm;
+    }
+    .tagline {
+      position: absolute;
+      bottom: 18mm;
+      left: 28mm;
+      font-size: 11pt;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .url {
+      position: absolute;
+      bottom: 18mm;
+      right: 28mm;
+      font-size: 11pt;
+    }
+    .clarity {
+      position: absolute;
+      bottom: -10mm;
+      right: 30mm;
+      width: 60mm;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <img class="logo" src="../../logo/svg/jiffi-wordmark-navy.svg" alt="Jiffi" />
+    <div class="date">April 2026</div>
+
+    <div class="bubble">Hey [Client]!</div>
+    <h1>A proposal for [Client Company].</h1>
+    <div class="sub">Scooping up some sweet, sweet tech solutions.</div>
+
+    <div class="tagline">Tech specialists. Clarity makers.</div>
+    <div class="url">www.jiffi.co</div>
+
+    <img class="clarity" src="../../characters/svg/clarity-standing.svg" alt="" />
+  </div>
+</body>
+</html>

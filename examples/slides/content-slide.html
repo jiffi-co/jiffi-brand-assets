@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Jiffi content slide</title>
+
+  <!--
+    16:9 content slide. Off-white background, navy headings, navy body
+    text, blue accent bar above the section name. Pairs with the navy
+    title-slide.html as the A/B of a Jiffi deck.
+  -->
+
+  <link rel="stylesheet" href="../../fonts/fonts.css" />
+  <link rel="stylesheet" href="../../tokens/tokens.css" />
+  <style>
+    html, body { margin: 0; padding: 0; }
+    .slide {
+      width: 1920px;
+      height: 1080px;
+      background: var(--jiffi-off-white);
+      color: var(--jiffi-navy);
+      font-family: var(--jiffi-font-sans);
+      letter-spacing: var(--jiffi-letter-spacing);
+      position: relative;
+      padding: 96px;
+      box-sizing: border-box;
+    }
+    .section-bar {
+      display: inline-block;
+      background: var(--jiffi-blue);
+      color: var(--jiffi-navy);
+      font-family: var(--jiffi-font-sans);
+      font-weight: 700;
+      font-size: 22px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 10px 22px;
+      border-radius: var(--jiffi-radius-pill);
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-family: var(--jiffi-font-serif);
+      font-weight: 400;
+      font-size: 108px;
+      line-height: 1.05;
+      margin: 0 0 40px 0;
+      max-width: 1500px;
+    }
+    .body {
+      font-size: 32px;
+      line-height: 1.4;
+      max-width: 1200px;
+    }
+    ul {
+      padding-left: 28px;
+      margin-top: 40px;
+    }
+    li {
+      font-size: 28px;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .logo {
+      position: absolute;
+      bottom: 48px;
+      right: 96px;
+      width: 120px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="section-bar">The problem</div>
+    <h2>Too many tools, too many manual steps.</h2>
+    <div class="body">You've hit the Problem of Everything. Too many tools, too many manual steps, and no one can see the full picture.</div>
+    <ul>
+      <li>Timesheets that never quite match payroll</li>
+      <li>Stock numbers that change depending on which system you check</li>
+      <li>Approvals living in inboxes instead of inside systems</li>
+      <li>Teams storing critical work in spreadsheets because no one trusts the system</li>
+    </ul>
+    <img class="logo" src="../../logo/svg/jiffi-wordmark-navy.svg" alt="Jiffi" />
+  </div>
+</body>
+</html>

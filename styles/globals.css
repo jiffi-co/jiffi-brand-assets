@@ -1,0 +1,71 @@
+/*
+ * Jiffi global styles.
+ *
+ * Import once at the root of your app, after fonts.css and tokens.css:
+ *
+ *   @import "@jiffi/brand-assets/fonts/fonts.css";
+ *   @import "@jiffi/brand-assets/tokens/tokens.css";
+ *   @import "@jiffi/brand-assets/styles/globals.css";
+ *
+ * Applies brand typography defaults and a minimal reset. Anything beyond
+ * this belongs in your product, not the brand layer.
+ */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  font-family: var(--jiffi-font-sans);
+  background: var(--jiffi-bg);
+  color: var(--jiffi-text);
+}
+
+body {
+  margin: 0;
+  font-family: var(--jiffi-font-sans);
+  font-size: var(--jiffi-size-body);
+  line-height: var(--jiffi-leading-body);
+  letter-spacing: var(--jiffi-letter-spacing);
+  color: var(--jiffi-text);
+  background: var(--jiffi-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--jiffi-font-serif);
+  font-weight: var(--jiffi-font-regular);
+  letter-spacing: var(--jiffi-letter-spacing);
+  line-height: var(--jiffi-leading-heading);
+  margin: 0 0 var(--jiffi-space-4);
+}
+
+h1 { font-size: var(--jiffi-size-h1); }
+h2 { font-size: var(--jiffi-size-h2); }
+h3 { font-size: var(--jiffi-size-h3); }
+h4 { font-size: var(--jiffi-size-h4); }
+
+/* Subheadings (as opposed to main headings) use sans-bold */
+.jiffi-subhead {
+  font-family: var(--jiffi-font-sans);
+  font-weight: var(--jiffi-font-bold);
+  letter-spacing: var(--jiffi-letter-spacing);
+}
+
+p {
+  margin: 0 0 var(--jiffi-space-4);
+  line-height: var(--jiffi-leading-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Selection colour uses the highlight yellow */
+::selection {
+  background: var(--jiffi-yellow);
+  color: var(--jiffi-navy);
+}

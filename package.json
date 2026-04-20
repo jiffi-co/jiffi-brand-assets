@@ -1,0 +1,45 @@
+{
+  "name": "@jiffi/brand-assets",
+  "version": "1.0.0",
+  "description": "The Jiffi design system in code: tokens, fonts, logos, characters, components, and brand voice.",
+  "homepage": "https://github.com/jiffi-co/jiffi-brand-assets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiffi-co/jiffi-brand-assets.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "private": false,
+  "files": [
+    "tokens",
+    "fonts",
+    "logo",
+    "characters",
+    "illustrations",
+    "components",
+    "styles",
+    "brand",
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./tokens": "./tokens/tokens.ts",
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./tailwind": "./tokens/tailwind.preset.ts",
+    "./fonts.css": "./fonts/fonts.css",
+    "./styles": "./styles/globals.css",
+    "./components/*": "./components/*.tsx"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "keywords": [
+    "jiffi",
+    "design-system",
+    "brand",
+    "tokens",
+    "tailwind"
+  ]
+}

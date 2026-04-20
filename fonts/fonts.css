@@ -1,0 +1,150 @@
+/*
+ * Jiffi brand fonts.
+ *
+ * Serif (Simula): primary heading face, display, pull quotes. Book weight only.
+ * Sans  (Satoshi): body, subheadings, UI, labels. Full weight range.
+ *
+ * Drop this file into your project and link it from your root layout:
+ *   <link rel="stylesheet" href="/fonts/fonts.css" />
+ * Then reference the families by the single names "Simula" and "Satoshi".
+ *
+ * Both families use -1% letter spacing in Jiffi's system. Apply that via
+ * the .jiffi-heading / .jiffi-body utility classes below, or with the
+ * design-token CSS vars from ../tokens/tokens.css (--jiffi-letter-spacing).
+ *
+ * Paths here are relative to this file (fonts/fonts.css).
+ */
+
+/* ---------- Simula (serif, Book) ---------- */
+
+@font-face {
+  font-family: "Simula";
+  src: url("./simula/Simula-Book.otf") format("opentype"),
+       url("./simula/Simula-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Satoshi (sans, full family) ---------- */
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Light.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Light.woff") format("woff"),
+       url("./satoshi/Satoshi-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-LightItalic.woff2") format("woff2"),
+       url("./satoshi/Satoshi-LightItalic.woff") format("woff"),
+       url("./satoshi/Satoshi-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Regular.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Regular.woff") format("woff"),
+       url("./satoshi/Satoshi-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Italic.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Italic.woff") format("woff"),
+       url("./satoshi/Satoshi-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Medium.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Medium.woff") format("woff"),
+       url("./satoshi/Satoshi-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-MediumItalic.woff2") format("woff2"),
+       url("./satoshi/Satoshi-MediumItalic.woff") format("woff"),
+       url("./satoshi/Satoshi-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Bold.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Bold.woff") format("woff"),
+       url("./satoshi/Satoshi-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-BoldItalic.woff2") format("woff2"),
+       url("./satoshi/Satoshi-BoldItalic.woff") format("woff"),
+       url("./satoshi/Satoshi-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-Black.woff2") format("woff2"),
+       url("./satoshi/Satoshi-Black.woff") format("woff"),
+       url("./satoshi/Satoshi-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./satoshi/Satoshi-BlackItalic.woff2") format("woff2"),
+       url("./satoshi/Satoshi-BlackItalic.woff") format("woff"),
+       url("./satoshi/Satoshi-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ---------- Utility classes ---------- */
+
+.jiffi-heading {
+  font-family: "Simula", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.jiffi-body {
+  font-family: "Satoshi", "Plus Jakarta Sans", Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.3125; /* 3:4 ratio at 16px -> 21px */
+}
+
+.jiffi-subheading {
+  font-family: "Satoshi", "Plus Jakarta Sans", Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}

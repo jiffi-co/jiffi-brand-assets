@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Jiffi title slide</title>
+
+  <!--
+    16:9 title slide. Navy background, large Simula headline in white,
+    Blue Tint 3 subtitle, Jiffi wordmark bottom-left, Clarity character
+    bottom-right. Use for pitch decks, client kick-offs, and proposals.
+  -->
+
+  <link rel="stylesheet" href="../../fonts/fonts.css" />
+  <link rel="stylesheet" href="../../tokens/tokens.css" />
+  <style>
+    html, body { margin: 0; padding: 0; }
+    .slide {
+      width: 1920px;
+      height: 1080px;
+      background: var(--jiffi-navy);
+      color: var(--jiffi-white);
+      font-family: var(--jiffi-font-sans);
+      letter-spacing: var(--jiffi-letter-spacing);
+      position: relative;
+      overflow: hidden;
+      padding: 96px;
+      box-sizing: border-box;
+    }
+    h1 {
+      font-family: var(--jiffi-font-serif);
+      font-weight: 400;
+      font-size: 180px;
+      line-height: 1;
+      margin: 0;
+      max-width: 1500px;
+    }
+    .sub {
+      font-family: var(--jiffi-font-serif);
+      color: var(--jiffi-blue-tint-3);
+      font-size: 56px;
+      line-height: 1.2;
+      margin-top: 48px;
+      max-width: 1200px;
+    }
+    .logo {
+      position: absolute;
+      left: 96px;
+      bottom: 72px;
+      width: 220px;
+    }
+    .clarity {
+      position: absolute;
+      right: 96px;
+      bottom: 0;
+      width: 360px;
+    }
+    .tagline {
+      position: absolute;
+      left: 340px;
+      bottom: 96px;
+      font-size: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--jiffi-blue-tint-3);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <h1>Chaos out. Clarity in.</h1>
+    <div class="sub">Bringing clarity to your tech.</div>
+
+    <img class="logo" src="../../logo/svg/jiffi-wordmark-off-white.svg" alt="Jiffi" />
+    <div class="tagline">Tech specialists. Clarity makers.</div>
+    <img class="clarity" src="../../characters/svg/clarity-standing.svg" alt="" />
+  </div>
+</body>
+</html>

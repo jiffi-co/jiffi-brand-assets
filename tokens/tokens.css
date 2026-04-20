@@ -1,0 +1,120 @@
+/*
+ * Jiffi design tokens as CSS custom properties.
+ *
+ * Import alongside fonts.css for a fully on-brand base:
+ *   @import "../fonts/fonts.css";
+ *   @import "../tokens/tokens.css";
+ *
+ * All variables are scoped under :root. Every Jiffi primitive is exposed
+ * directly (--jiffi-navy, --jiffi-blue, etc.) and semantic tokens alias
+ * them (--jiffi-bg, --jiffi-text).
+ *
+ * Rules to remember:
+ *   - Yellow is never used for text. Period.
+ *   - Navy text lives on light backgrounds; white / Blue Tint 3 text lives on navy.
+ *   - Playful mode = blue bg + navy text. Professional mode = navy bg + Blue Tint 3 text.
+ */
+
+:root {
+  /* ---------- Raw colour palette ---------- */
+  --jiffi-navy:        #0F063C;
+  --jiffi-blue:        #599CFF;
+  --jiffi-yellow:      #FFF58A;
+  --jiffi-off-white:   #F4F4F4;
+  --jiffi-white:       #FFFFFF;
+  --jiffi-coal:        #171717;
+
+  --jiffi-blue-tint-1: #82B5FF;
+  --jiffi-blue-tint-2: #ACCDFF;
+  --jiffi-blue-tint-3: #D5E6FF;
+
+  --jiffi-yellow-tint-1: #FFF8A7;
+  --jiffi-yellow-tint-2: #FFFAC4;
+  --jiffi-yellow-tint-3: #FFFDE2;
+
+  --jiffi-peppermint: #9EF2BC;
+  --jiffi-lavender:   #D3C2FF;
+
+  /* ---------- Semantic colour tokens ---------- */
+  --jiffi-bg:              var(--jiffi-white);
+  --jiffi-bg-muted:        var(--jiffi-off-white);
+  --jiffi-bg-brand:        var(--jiffi-blue);
+  --jiffi-bg-brand-inverse:var(--jiffi-navy);
+  --jiffi-bg-highlight:    var(--jiffi-yellow);
+
+  --jiffi-text:            var(--jiffi-navy);
+  --jiffi-text-muted:      #4A4366;
+  --jiffi-text-inverse:    var(--jiffi-white);
+  --jiffi-text-inverse-muted: var(--jiffi-blue-tint-3);
+  --jiffi-text-on-brand:   var(--jiffi-navy);
+
+  --jiffi-border:          #E2E2EA;
+  --jiffi-border-strong:   var(--jiffi-navy);
+
+  /* ---------- Typography ---------- */
+  --jiffi-font-serif:   "Simula", Georgia, "Times New Roman", serif;
+  --jiffi-font-sans:    "Satoshi", "Plus Jakarta Sans", Arial, sans-serif;
+
+  --jiffi-font-light:   300;
+  --jiffi-font-regular: 400;
+  --jiffi-font-medium:  500;
+  --jiffi-font-bold:    700;
+  --jiffi-font-black:   900;
+
+  --jiffi-letter-spacing: -0.01em;
+  --jiffi-leading-tight:  1.1;
+  --jiffi-leading-heading:1.2;
+  --jiffi-leading-body:   1.3125;
+  --jiffi-leading-relaxed:1.5;
+
+  --jiffi-size-display: 4rem;
+  --jiffi-size-h1:      3rem;
+  --jiffi-size-h2:      2.25rem;
+  --jiffi-size-h3:      1.75rem;
+  --jiffi-size-h4:      1.375rem;
+  --jiffi-size-lead:    1.25rem;
+  --jiffi-size-body:    1rem;
+  --jiffi-size-small:   0.875rem;
+  --jiffi-size-caption: 0.75rem;
+
+  /* ---------- Radius ---------- */
+  --jiffi-radius-sm:   0.375rem;
+  --jiffi-radius-md:   0.75rem;
+  --jiffi-radius-lg:   1.25rem;
+  --jiffi-radius-xl:   2rem;
+  --jiffi-radius-pill: 9999px;
+
+  /* ---------- Spacing ---------- */
+  --jiffi-space-0:  0;
+  --jiffi-space-1:  0.25rem;
+  --jiffi-space-2:  0.5rem;
+  --jiffi-space-3:  0.75rem;
+  --jiffi-space-4:  1rem;
+  --jiffi-space-5:  1.5rem;
+  --jiffi-space-6:  2rem;
+  --jiffi-space-7:  3rem;
+  --jiffi-space-8:  4rem;
+  --jiffi-space-9:  6rem;
+  --jiffi-space-10: 8rem;
+
+  /* ---------- Shadow ---------- */
+  --jiffi-shadow-card:     0 2px 6px rgba(0, 0, 0, 0.10);
+  --jiffi-shadow-elevated: 0 8px 24px rgba(15, 6, 60, 0.12);
+}
+
+/* ---------- Mode overrides ---------- */
+/* Apply [data-jiffi-mode="playful"] or [data-jiffi-mode="professional"]
+   on any container to flip bg/text in that subtree. */
+
+[data-jiffi-mode="playful"] {
+  --jiffi-bg:           var(--jiffi-blue);
+  --jiffi-text:         var(--jiffi-navy);
+  --jiffi-bg-muted:     var(--jiffi-blue-tint-3);
+}
+
+[data-jiffi-mode="professional"] {
+  --jiffi-bg:           var(--jiffi-navy);
+  --jiffi-text:         var(--jiffi-blue-tint-3);
+  --jiffi-bg-muted:     #1A1147;
+  --jiffi-border:       #2A205A;
+}
