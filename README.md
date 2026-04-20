@@ -40,6 +40,10 @@ jiffi-brand-assets/
 │   ├── playful/           ← Bright, animated, for casual contexts
 │   └── professional/      ← Restrained, for enterprise contexts
 │
+├── imagery/               ← Photography
+│   ├── team/              ← Real Jiffi team: headshots, group shots, at-work candids
+│   └── editorial/         ← Surreal/retro stock, one visual metaphor per service page
+│
 ├── components/            ← Reference React + Tailwind components
 │   ├── Button.tsx
 │   ├── Card.tsx
@@ -63,6 +67,7 @@ jiffi-brand-assets/
     ├── voice.md           ← Tone, principles, do's and don'ts
     ├── visual-system.md   ← Colour, typography, shapes, logo usage
     ├── messaging.md       ← Headlines, CTAs, copy patterns, approved copy
+    ├── photography.md     ← Team vs editorial, per-service metaphor index, pairing rules
     ├── services.md        ← Service lines and positioning
     └── team.md            ← Leadership and team framing
 ```

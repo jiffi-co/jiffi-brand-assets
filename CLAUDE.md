@@ -14,8 +14,9 @@ When you need to build something for Jiffi, read in this order. Skip what's irre
 2. **`brand/voice.md`** — Tone rules, do's and don'ts, approved phrases. Read before you write any copy.
 3. **`brand/visual-system.md`** — Colour, typography, logo rules, layout patterns. Read before you build any visual.
 4. **`brand/messaging.md`** — Headline formulas, CTA patterns, approved copy examples. Read when you need to calibrate voice to a real example.
-5. **`brand/services.md`** — What Jiffi actually sells, for pitch and proposal work.
-6. **`brand/team.md`** — Who's on the team.
+5. **`brand/photography.md`** — When to use team photos vs editorial stock, what each image means, how to pair them. Read before placing any photograph.
+6. **`brand/services.md`** — What Jiffi actually sells, for pitch and proposal work.
+7. **`brand/team.md`** — Who's on the team.
 
 ## Building something: decision tree
 
@@ -50,6 +51,26 @@ For scene illustrations with characters in context, use `illustrations/playful/s
 - `Logo.tsx`, `Character.tsx` — visual primitives.
 
 For full-page examples, see `examples/`.
+
+### If you need a photograph
+
+Two universes, live in `imagery/`.
+
+**Team photography** (`imagery/team/`) — real Jiffi people:
+- `headshots/` — 14 individual shots, named by first name. For team rosters.
+- `group/` — wide team shots on the couch or at the beach. For about pages and proposal team slides.
+- `at-work/` — team coding, collaborating. For "in the machine" / embedded-partnership moments.
+- `candid/founders-laughing.avif` — Jake and Joseph laughing.
+- `detail/tee-wordmark-closeup.avif` — macro of the Jiffi tee.
+
+**Editorial / surreal stock** (`imagery/editorial/`) — stylised, retro, lifestyle-adjacent:
+- `by-service/<name>/` — header-desktop, header-mobile, cta (and sometimes footer) for each service page. Each one is a visual metaphor for that service's chaos (retro calculator for payroll, beekeeper for HR tech, NASA flight director for fractional leadership, etc.). See `brand/photography.md` for the full index.
+- `generic/burnout-cta.avif` — universal "I'm exhausted" CTA.
+- `generic/reaching-hand.jpg` — hand emerging from a wheat field, softer CTA tone.
+
+**Rhythm rule:** never open a page with a team photo. Chaos first (editorial hero), then humans (team photo halfway down), then close with another editorial CTA shot. See the full pairing rules in `brand/photography.md`.
+
+**Format:** every image exists as both `.avif` (default) and `.jpg` (fallback for tools that can't read AVIF).
 
 ### If you need fonts
 
