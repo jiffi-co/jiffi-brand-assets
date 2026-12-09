@@ -228,19 +228,34 @@
       "family": "Simula",
       "file": "fonts/Simula-Book.woff2",
       "weight": "400",
-      "style": "normal"
+      "style": "normal",
+      "licence": {
+        "name": "Commercial licence from Mass-Driver, held by Jiffi Consultancy Pty Ltd for Jiffi brand materials",
+        "file": "fonts/Simula-LICENSE.txt",
+        "source": "jiffi-brand-assets LICENSE"
+      }
     },
     {
       "family": "Satoshi",
       "file": "fonts/Satoshi-Variable.woff2",
       "weight": "300 900",
-      "style": "normal"
+      "style": "normal",
+      "licence": {
+        "name": "Fontshare Free Font EULA (Indian Type Foundry)",
+        "file": "fonts/Satoshi-LICENSE.txt",
+        "source": "https://www.fontshare.com/fonts/satoshi"
+      }
     },
     {
       "family": "Satoshi",
       "file": "fonts/Satoshi-VariableItalic.woff2",
       "weight": "300 900",
-      "style": "italic"
+      "style": "italic",
+      "licence": {
+        "name": "Fontshare Free Font EULA (Indian Type Foundry)",
+        "file": "fonts/Satoshi-LICENSE.txt",
+        "source": "https://www.fontshare.com/fonts/satoshi"
+      }
     }
   ],
   "accepted": [
