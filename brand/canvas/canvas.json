@@ -1,0 +1,98 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 1422,
+      "page": "work"
+    },
+    {
+      "file": "Palette.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 4352,
+      "page": "spec"
+    },
+    {
+      "file": "Typography.dc.html",
+      "x": 1320,
+      "y": 0,
+      "w": 1200,
+      "h": 2284,
+      "page": "spec"
+    },
+    {
+      "file": "Components.dc.html",
+      "x": 2640,
+      "y": 0,
+      "w": 1200,
+      "h": 2140,
+      "page": "spec"
+    },
+    {
+      "file": "ComponentsDark.dc.html",
+      "x": 3960,
+      "y": 0,
+      "w": 1200,
+      "h": 2140,
+      "page": "spec"
+    },
+    {
+      "file": "Tokens.dc.html",
+      "x": 5280,
+      "y": 0,
+      "w": 1200,
+      "h": 1780,
+      "page": "spec"
+    },
+    {
+      "file": "Logo.dc.html",
+      "x": 0,
+      "y": 4552,
+      "w": 1200,
+      "h": 2456,
+      "page": "spec"
+    },
+    {
+      "file": "Production.dc.html",
+      "x": 1320,
+      "y": 4552,
+      "w": 1200,
+      "h": 1584,
+      "page": "spec"
+    },
+    {
+      "file": "Voice.dc.html",
+      "x": 2640,
+      "y": 4552,
+      "w": 1200,
+      "h": 1860,
+      "page": "spec"
+    },
+    {
+      "file": "Icons.dc.html",
+      "x": 3960,
+      "y": 4552,
+      "w": 1200,
+      "h": 1180,
+      "page": "spec"
+    }
+  ],
+  "pages": [
+    {
+      "id": "work",
+      "name": "Design"
+    },
+    {
+      "id": "spec",
+      "name": "Specification"
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "work"
+  }
+}

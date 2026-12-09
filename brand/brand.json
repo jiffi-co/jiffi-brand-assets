@@ -1,0 +1,794 @@
+{
+  "$schema": "./brand.schema.json",
+  "brandi": {
+    "version": "1.0.0",
+    "created": "2026-12-09T08:35:31.051Z",
+    "updated": "2026-12-09T08:59:27.346Z",
+    "phase": "publish",
+    "completed": [
+      "recon",
+      "intake",
+      "strategy",
+      "territories",
+      "identity",
+      "voice",
+      "proof",
+      "publish"
+    ]
+  },
+  "meta": {
+    "name": "Jiffi",
+    "slug": "jiffi",
+    "legalName": "Jiffi Consultancy Pty Ltd",
+    "tagline": "Tech specialists. Clarity makers.",
+    "version": "0.1.0",
+    "effectiveDate": null,
+    "owner": "Paige Hinson, Head of Brand and Communications",
+    "locale": "en-AU",
+    "categories": [
+      "tech agency",
+      "professional services"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "claim": "Palette: Navy #0F063C, Cornflower Blue #599CFF, Yellow #FFF58A, Off-white #F4F4F4, White, Blue tints #82B5FF #ACCDFF #D5E6FF, Coal #171717",
+      "provenance": "supplied",
+      "source": "brand/visual-system.md; tokens/tokens.json (Born, Sep 2025)",
+      "field": "identity.colour.primary",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.159Z"
+    },
+    {
+      "id": "e2",
+      "claim": "Logo colours #0F063C #D5E6FF #599CFF #F4F4F4 #171717 measured off the wordmark files",
+      "provenance": "extracted",
+      "source": "brandi scan of logo/svg",
+      "field": null,
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.256Z"
+    },
+    {
+      "id": "e3",
+      "claim": "Headings Simula Book only, body Satoshi Regular, subheads Satoshi Bold, -1% tracking",
+      "provenance": "supplied",
+      "source": "brand/visual-system.md Typography",
+      "field": "identity.type.display",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.348Z"
+    },
+    {
+      "id": "e4",
+      "claim": "Soft corners 8-12% of the short side; pills only for the primary CTA",
+      "provenance": "supplied",
+      "source": "brand/visual-system.md Shape",
+      "field": "identity.shape",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.436Z"
+    },
+    {
+      "id": "e5",
+      "claim": "Logo clear space = i-body height; minimum 28px / 10mm, absolute 17px / 6mm",
+      "provenance": "supplied",
+      "source": "brand/visual-system.md Logo usage",
+      "field": "identity.logo.clearSpace",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.530Z"
+    },
+    {
+      "id": "e6",
+      "claim": "Voice: clear, confident, irreverent, relatable; Australian English; no em dashes; banned words list",
+      "provenance": "supplied",
+      "source": "brand/voice.md",
+      "field": "voice.statement",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.625Z"
+    },
+    {
+      "id": "e7",
+      "claim": "Proposition 'We make it make sense', tagline 'Tech specialists. Clarity makers.', H1 'Chaos out. Clarity in.'",
+      "provenance": "published",
+      "source": "jiffi.co; brand/overview.md",
+      "field": "strategy.promise",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.719Z"
+    },
+    {
+      "id": "e8",
+      "claim": "Four pillars: In the machine, Reality check, On the hook, The Christmas party standard",
+      "provenance": "supplied",
+      "source": "brand/overview.md",
+      "field": "strategy.values",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.807Z"
+    },
+    {
+      "id": "e9",
+      "claim": "Jiffi SaaS template: product tokens, ~60 components and product writing rules for internal Jiffi products",
+      "provenance": "supplied",
+      "source": "Jiffi SaaS template Design System artifact (Jake Shelley), copied 9 Dec 2026",
+      "field": null,
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.907Z"
+    },
+    {
+      "id": "e10",
+      "claim": "Satoshi under Fontshare Free Font EULA (commercial use OK); Simula licensed to Jiffi for Jiffi brand materials",
+      "provenance": "supplied",
+      "source": "LICENSE",
+      "field": "identity.type.licences",
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:00.997Z"
+    },
+    {
+      "id": "e11",
+      "claim": "Intake: tidying up what exists; work comes by word of mouth and referral; goal is that everything looks like it came from the same place",
+      "provenance": "supplied",
+      "source": "Joseph Pons, intake answers 9 Dec 2026",
+      "field": null,
+      "confidence": "high",
+      "recorded": "2026-12-09T08:37:01.090Z"
+    }
+  ],
+  "strategy": {
+    "purpose": "The search for clarity among the surreal.",
+    "problem": "Mid-market Australian businesses drowning in tech chaos: too many tools, logins and dashboards that don't talk to each other, and consultants who advise and leave.",
+    "audiences": [
+      {
+        "name": "Mid-market business owners and operators",
+        "need": "Their tech to work together so the team can get on with the job",
+        "context": "Growing fast, juggling Deputy, Xero, payroll, HR and ops tools, usually found Jiffi through a referral"
+      },
+      {
+        "name": "Client staff sharing access with Jiffi",
+        "need": "A safe, simple way to hand Jiffi a password, key or file without emailing it",
+        "context": "Asked by a Jiffi person mid-engagement, often on a phone, not technical, wary of sending secrets"
+      },
+      {
+        "name": "Jiffi staff",
+        "need": "Tools that look and behave as one Jiffi, so clients trust what they're sent",
+        "context": "Consultants and engineers working inside client businesses"
+      }
+    ],
+    "category": "Tech agency (embedded, hands-on), not a consultancy",
+    "competitors": [
+      "Traditional IT and management consultancies",
+      "Vendor implementation partners",
+      "Freelancers and offshore contractors"
+    ],
+    "positioning": "For mid-market Australian businesses tangled in their own tech, Jiffi is the tech agency that embeds in the business, fixes the real problems and stays until things work, unlike consultancies that hand over a deck and move on.",
+    "differentiators": [
+      "Embedded in the client's business, hands dirty alongside the team (In the machine)",
+      "Honest assessment, no sugarcoating (Reality check)",
+      "Owns outcomes until done (On the hook)",
+      "Tech-agnostic: optimises the stack the client already has",
+      "Built for mid-market: accessible, fast, embedded"
+    ],
+    "promise": "We make it make sense.",
+    "values": [
+      "In the machine",
+      "Reality check",
+      "On the hook",
+      "The Christmas party standard",
+      "Radical clarity"
+    ],
+    "personality": {
+      "attributes": [
+        {
+          "name": "Clear",
+          "notThis": "simplistic",
+          "meaning": "Explains complex things simply without dumbing them down"
+        },
+        {
+          "name": "Confident",
+          "notThis": "arrogant",
+          "meaning": "The smartest person in the room who doesn't need to prove it"
+        },
+        {
+          "name": "Irreverent",
+          "notThis": "flippant",
+          "meaning": "Cracks wise when it fits, never at a client's expense, never about their data"
+        },
+        {
+          "name": "Relatable",
+          "notThis": "matey",
+          "meaning": "Warm and human, talks like a person, not a firm"
+        }
+      ],
+      "archetype": "The Ghostbuster of business mess: shows up, names the weird thing, and sorts it out."
+    },
+    "narrative": "Chaos, then Jiffi, then clarity. Tech is surreal and messy; Jiffi steps in, cuts through the noise and makes things work.",
+    "messaging": {
+      "primary": "We make it make sense.",
+      "pillars": [
+        {
+          "name": "In the machine",
+          "message": "We embed in your business and fix things from the inside.",
+          "proof": [
+            "Jiffi staff work inside client systems (Deputy, Xero, Workspace) under SOW; brand/overview.md"
+          ]
+        },
+        {
+          "name": "Reality check",
+          "message": "We tell you what you need to hear.",
+          "proof": [
+            "Stated pillar, brand/overview.md"
+          ]
+        },
+        {
+          "name": "On the hook",
+          "message": "We own the outcome until it works.",
+          "proof": [
+            "Stated pillar, brand/overview.md"
+          ]
+        }
+      ]
+    },
+    "distinctiveAssets": [
+      {
+        "asset": "The Jiffi wordmark with its two tittles (spiky chaos, smooth star clarity)",
+        "where": "logo/svg",
+        "status": "owned"
+      },
+      {
+        "asset": "Chaos and Clarity, the yellow characters",
+        "where": "characters/, illustrations/",
+        "status": "owned"
+      },
+      {
+        "asset": "Navy, Cornflower Blue and the yellow highlight",
+        "where": "tokens/",
+        "status": "owned"
+      },
+      {
+        "asset": "Simula headlines",
+        "where": "fonts/simula",
+        "status": "owned"
+      },
+      {
+        "asset": "The chaos to clarity arc and the phrase 'Chaos out. Clarity in.'",
+        "where": "jiffi.co",
+        "status": "owned"
+      }
+    ]
+  },
+  "identity": {
+    "school": "Warm humanist",
+    "schoolRationale": "Kept from the Born identity (September 2025), not re-chosen: a warm serif headline face, friendly geometric sans, soft corners and two hand-drawn characters. This run converts the existing brand rather than proposing new territories.",
+    "signature": "Chaos and Clarity, the two yellow characters, carrying the narrative from mess to sorted. On product surfaces they appear only at state changes.",
+    "colour": {
+      "primary": "#0F063C",
+      "accents": [
+        "#599CFF",
+        "#FFF58A"
+      ],
+      "harmony": "explicit",
+      "accentCount": 2,
+      "neutralHue": "#0F063C",
+      "neutralChroma": 0.01,
+      "ratio": null
+    },
+    "type": {
+      "display": "Simula",
+      "body": "Satoshi",
+      "mono": null,
+      "basePx": 16,
+      "baseMaxPx": null,
+      "ratio": "major-third",
+      "ratioMax": null,
+      "measureChars": 68,
+      "licences": [
+        {
+          "family": "Simula",
+          "source": "Mass-Driver (mass-driver.com), licensed to Jiffi Consultancy Pty Ltd",
+          "permits": "Use in Jiffi brand materials, including web on Jiffi-run sites (confirmed by Joseph Pons, 9 Dec 2026)"
+        },
+        {
+          "family": "Satoshi",
+          "source": "Indian Type Foundry via Fontshare, Free Font EULA",
+          "permits": "Free personal and commercial use, including web"
+        }
+      ]
+    },
+    "shape": "soft",
+    "motion": "restrained",
+    "spaceBase": 4,
+    "logo": {
+      "files": [
+        {
+          "path": "logo/svg/jiffi-wordmark-navy.svg",
+          "role": "master"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-white.svg",
+          "role": "variant"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-blue.svg",
+          "role": "variant"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-light-blue.svg",
+          "role": "variant"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-off-white.svg",
+          "role": "variant"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-coal.svg",
+          "role": "variant"
+        },
+        {
+          "path": "logo/svg/jiffi-wordmark-black.svg",
+          "role": "variant"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Navy",
+          "use": "Default on white, off-white, blue and yellow grounds",
+          "file": "logo/svg/jiffi-wordmark-navy.svg",
+          "grounds": [
+            "light",
+            "primary"
+          ]
+        },
+        {
+          "name": "White",
+          "use": "On navy and coal",
+          "file": "logo/svg/jiffi-wordmark-white.svg",
+          "grounds": [
+            "dark"
+          ]
+        },
+        {
+          "name": "Black",
+          "use": "One-colour print",
+          "file": "logo/svg/jiffi-wordmark-black.svg",
+          "grounds": [
+            "mono"
+          ]
+        }
+      ],
+      "clearSpace": "The height of the 'i' body on all four sides",
+      "minSize": {
+        "digitalPx": 28,
+        "printMm": 10,
+        "absoluteDigitalPx": 17,
+        "absolutePrintMm": 6
+      },
+      "misuse": [
+        "Change spacing",
+        "Stretch or distort",
+        "Change the font",
+        "Angle it",
+        "Add effects or drop shadows",
+        "Rearrange elements",
+        "Place over busy backgrounds",
+        "Recolour outside the brand palette",
+        "Recreate it in live text"
+      ],
+      "favicon": null
+    },
+    "imagery": {
+      "direction": "Two kinds only: real Jiffi team photography, and surreal retro editorial stock with one visual metaphor per service. On product surfaces, the characters replace photography.",
+      "treatment": "See brand/photography.md",
+      "dos": [
+        "Real team, real work",
+        "One visual metaphor per image"
+      ],
+      "donts": [
+        "Generic stock handshakes",
+        "Photography inside product flows"
+      ]
+    },
+    "iconography": {
+      "style": null,
+      "grid": 24,
+      "strokePx": 2,
+      "source": null
+    },
+    "illustration": {
+      "style": "Two hand-drawn yellow characters with navy outlines, Chaos (spiky, worried) and Clarity (round, calm, with a star). Playful and professional variants.",
+      "sets": [],
+      "library": [
+        {
+          "file": "characters/svg/chaos-standing.svg",
+          "set": "Characters"
+        },
+        {
+          "file": "characters/svg/clarity-standing.svg",
+          "set": "Characters"
+        },
+        {
+          "file": "illustrations/professional/svg/clarity-building.svg",
+          "set": "Professional"
+        },
+        {
+          "file": "illustrations/professional/svg/clarity-leaves.svg",
+          "set": "Professional"
+        },
+        {
+          "file": "illustrations/professional/svg/identifying-chaos.svg",
+          "set": "Professional"
+        },
+        {
+          "file": "illustrations/professional/svg/strip-back.svg",
+          "set": "Professional"
+        },
+        {
+          "file": "illustrations/playful/svg/chaos-big-problem.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-and-chaos.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-building.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-cut-bottom.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-kicking-chaos.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-leaves.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-pushing-down-chaos.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-single-tall.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-smug-holding-hands-clarity-normal.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-smug-no-legs.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/clarity-smug-with-chaos.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/identifying-chaos.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/leave-flowing-single.svg",
+          "set": "Playful"
+        },
+        {
+          "file": "illustrations/playful/svg/strip-back.svg",
+          "set": "Playful"
+        }
+      ]
+    },
+    "mockups": [
+      {
+        "photo": "brand/photos/office-candid.jpg",
+        "name": "onetime on a monitor in the Jiffi office",
+        "source": "imagery/team/at-work/office-candid.jpg (real Jiffi office photograph)",
+        "surfaces": [
+          {
+            "name": "Right-hand monitor screen",
+            "corners": [
+              [
+                80.2,
+                28.2
+              ],
+              [
+                99.6,
+                28.4
+              ],
+              [
+                99.6,
+                53.6
+              ],
+              [
+                80.2,
+                53.4
+              ]
+            ],
+            "artwork": "brand/proof/screens/onetime-home.png",
+            "aspect": 0.99,
+            "blend": "normal",
+            "reviewed": true
+          }
+        ]
+      }
+    ]
+  },
+  "voice": {
+    "statement": "Clear, confident, irreverent, relatable. The smartest person in the room who doesn't need to prove it.",
+    "attributes": [
+      {
+        "name": "Plain-speaking",
+        "notThis": "corporate waffle",
+        "doThis": "Say it straight, short sentences",
+        "examples": [
+          "If you came here for jargon, you've taken a wrong turn."
+        ]
+      },
+      {
+        "name": "Problem-poking",
+        "notThis": "blame",
+        "doThis": "Name the awkward truth, then the fix",
+        "examples": [
+          "Tech was supposed to make life easier. Instead, it gave us 47 logins, five dashboards, and a migraine."
+        ]
+      },
+      {
+        "name": "Confident",
+        "notThis": "chest-beating",
+        "doThis": "Know it, share it generously",
+        "examples": [
+          "We don't 'advise.' We fix."
+        ]
+      },
+      {
+        "name": "Warm",
+        "notThis": "gushing",
+        "doThis": "Talk like a person, use we and you",
+        "examples": [
+          "Heads up, we're coming to your Christmas party."
+        ]
+      }
+    ],
+    "tone": [
+      {
+        "situation": "Marketing and social",
+        "reader": "Curious, skimming",
+        "sound": "Playful, irreverent, chaos to clarity"
+      },
+      {
+        "situation": "Proposals and client decks",
+        "reader": "Weighing a decision",
+        "sound": "Confident and plain, problem then fix"
+      },
+      {
+        "situation": "Product UI where a client hands over a secret",
+        "reader": "Cautious, maybe anxious about security",
+        "sound": "Calm, literal and reassuring. No jokes. Say exactly what happens to their data."
+      },
+      {
+        "situation": "Errors and incidents",
+        "reader": "Frustrated or worried",
+        "sound": "Name what failed and the next step. No apology theatre, no humour."
+      }
+    ],
+    "vocabulary": {
+      "use": [
+        "clarity",
+        "chaos",
+        "real",
+        "fix",
+        "build",
+        "honest",
+        "clear",
+        "sharp",
+        "untangle",
+        "radical clarity"
+      ],
+      "avoid": [
+        "leverage",
+        "synergy",
+        "paradigm",
+        "holistic",
+        "ecosystem",
+        "utilise",
+        "facilitate",
+        "streamline",
+        "best-in-class",
+        "thought leadership",
+        "disrupt",
+        "innovative",
+        "scalable solution",
+        "deep dive",
+        "touch base",
+        "circle back",
+        "move the needle",
+        "low-hanging fruit"
+      ],
+      "hardThings": [
+        "When asking a client for a secret, say who will open it and when it is deleted",
+        "Never promise more security than the system gives"
+      ]
+    },
+    "mechanics": {
+      "spelling": "Australian English",
+      "dates": "15 March 2026",
+      "numbers": "Spell one to nine, digits from 10",
+      "headings": "Sentence case",
+      "dashes": "No em dashes; commas, full stops or parentheses",
+      "emoji": "None outside social"
+    },
+    "examples": [
+      "Chaos out. Clarity in.",
+      "We make it make sense.",
+      "No smoke. No mirrors. Just a proven, human process."
+    ]
+  },
+  "applications": [
+    {
+      "name": "onetime (1time.prod.jiffi.co): ask a client for a secret, and send one",
+      "channel": "product",
+      "file": "Main.dc.html"
+    },
+    {
+      "name": "onetime on a phone: the client answering a request",
+      "channel": "product",
+      "file": "Mobile.dc.html"
+    },
+    {
+      "name": "My Secrets: a dense product screen with a list of requests",
+      "channel": "product",
+      "file": "Product.dc.html"
+    },
+    {
+      "name": "A4 letter and proposal page",
+      "channel": "print",
+      "file": "Print.dc.html"
+    },
+    {
+      "name": "Business card, handed over in person (work comes by referral)",
+      "channel": "word of mouth",
+      "file": "Card.dc.html",
+      "surface": "card"
+    },
+    {
+      "name": "Office sign at Unit 1/136 Cronulla St",
+      "channel": "word of mouth",
+      "file": "Signage.dc.html",
+      "surface": "signage"
+    },
+    {
+      "name": "Poster: Chaos out. Clarity in.",
+      "channel": "word of mouth",
+      "file": "Poster.dc.html",
+      "surface": "signage"
+    },
+    {
+      "name": "Tote bag",
+      "channel": "word of mouth",
+      "file": "Merch.dc.html",
+      "surface": "merch"
+    }
+  ],
+  "governance": {
+    "decisions": [
+      {
+        "id": "d1",
+        "date": "2026-12-09",
+        "decision": "Keep the Born identity; this run converts it, it does not re-choose territories",
+        "rationale": "Intake: tidy up what exists. A guidelines document is the client's decision already made",
+        "alternatives": [
+          "Explore three new territories",
+          "Refresh the palette"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d2",
+        "date": "2026-12-09",
+        "decision": "School: Warm humanist",
+        "rationale": "Closest fit to the existing identity: serif display with character, friendly geometric sans, soft corners, hand-drawn characters",
+        "alternatives": [
+          "Corporate trust",
+          "Expressive concept"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d3",
+        "date": "2026-12-09",
+        "decision": "Motion: restrained",
+        "rationale": "Product surfaces where clients hand over secrets must feel calm and dependable; one considered moment per state change",
+        "alternatives": [
+          "fluid",
+          "lively"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d4",
+        "date": "2026-12-09",
+        "decision": "Dark mode: Cornflower Blue carries actions and focus, not Navy",
+        "rationale": "Audit: navy is 1.00:1 on the dark page. Jiffi SaaS template already says 'Navy (blue in dark)'",
+        "alternatives": [
+          "No dark mode"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d5",
+        "date": "2026-12-09",
+        "decision": "On secret-handling product surfaces the voice drops irreverence: calm, literal, reassuring",
+        "rationale": "A client handing over a password reads jokes as carelessness; trust is the product",
+        "alternatives": [
+          "Full Jiffi playful voice"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d6",
+        "date": "2026-12-09",
+        "decision": "Use Simula and Satoshi on Jiffi product sites now, self-hosted",
+        "rationale": "Joseph, 9 Dec 2026: Simula is licensed for Jiffi brand materials and already self-hosted on the internal dashboard; swap to Ovo / Plus Jakarta Sans if Paige says the licence does not cover web",
+        "alternatives": [
+          "OFL fallbacks until confirmed"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d7",
+        "date": "2026-12-09",
+        "decision": "No vehicle artboard",
+        "rationale": "Jiffi has no branded vehicle; the word-of-mouth row covers card and signage",
+        "alternatives": [
+          "Author a vehicle anyway"
+        ],
+        "owner": null
+      },
+      {
+        "id": "d8",
+        "date": "2026-12-09",
+        "decision": "Simula and Satoshi are cleared for web use on Jiffi products; licence questions closed",
+        "rationale": "Joseph Pons, 9 Dec 2026: use them",
+        "alternatives": [],
+        "owner": null
+      },
+      {
+        "id": "d9",
+        "date": "2026-12-09",
+        "decision": "Keep the numbered 1-2-3 steps on the onetime proof",
+        "rationale": "It is a real sequence: the client answers, you read it once, it is deleted",
+        "alternatives": [],
+        "owner": null
+      },
+      {
+        "id": "d10",
+        "date": "2026-12-09",
+        "decision": "Real-world proof is onetime composited onto a monitor in a real Jiffi office photograph",
+        "rationale": "No Higgsfield and no surface photographs supplied; the team library has the office; the tote, card and sign stay flat artboards with a note that a photograph would prove them better",
+        "alternatives": [],
+        "owner": null
+      }
+    ],
+    "openQuestions": [
+      {
+        "id": "q3",
+        "question": "Should product surfaces use the playful or professional illustration set?",
+        "whyItMatters": "Clients handing over secrets need calm",
+        "assumedMeanwhile": "Professional set and the two standing characters, at state changes only",
+        "whoCanAnswer": null,
+        "changesIf": null,
+        "status": "open"
+      }
+    ],
+    "nonGoals": [
+      "Inventing a new identity: the Born identity stands",
+      "Yellow as a text colour, ever"
+    ],
+    "antiPatterns": [
+      "Yellow text",
+      "Blue on blue",
+      "Bold Simula (Book weight only)",
+      "Pills on anything but the primary CTA",
+      "Characters on every screen: they mark state changes only"
+    ],
+    "changeLog": []
+  }
+}

@@ -1,0 +1,1823 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brandi.design/brand.schema.json",
+  "title": "brandi brand file",
+  "description": "The durable source of truth for a brand system. The brand book, the design tokens and the enforcement skill are all generated views of this file. Edit this; never edit what it generates.",
+  "type": "object",
+  "required": [
+    "brandi",
+    "meta",
+    "evidence",
+    "strategy",
+    "identity",
+    "voice",
+    "governance"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "brandi": {
+      "type": "object",
+      "description": "Where the journey is up to. Managed by the tool.",
+      "required": [
+        "version",
+        "phase"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "description": "Brand file format version."
+        },
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "recon",
+            "intake",
+            "strategy",
+            "territories",
+            "identity",
+            "voice",
+            "proof",
+            "publish"
+          ]
+        },
+        "completed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "slug": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "legalName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tagline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "description": "Bump when the system changes. Semver."
+        },
+        "effectiveDate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "owner": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Who holds the brand and approves changes."
+        },
+        "locale": {
+          "type": "string",
+          "default": "en-AU"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "description": "Where every statement came from. Nothing enters a deliverable without one of these.",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "provenance"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provenance": {
+            "type": "string",
+            "enum": [
+              "supplied",
+              "extracted",
+              "published",
+              "decided",
+              "assumed",
+              "open"
+            ],
+            "description": "supplied: the client said it. extracted: measured from a real artefact. published: from their own channels. decided: chosen here, on a date. assumed: a working assumption, and it must read as one. open: unresolved."
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "field": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The brand.json path this supports."
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "recorded": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "strategy": {
+      "type": "object",
+      "properties": {
+        "purpose": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "One sentence. The single load-bearing decision. It must survive stripping everything else away."
+        },
+        "problem": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audiences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "need": {
+                "type": "string"
+              },
+              "context": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "competitors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "owns": {
+                "type": "string"
+              },
+              "gap": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "positioning": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "differentiators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "promise": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "behaviour": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "personality": {
+          "type": "object",
+          "properties": {
+            "attributes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "notThis": {
+                    "type": "string",
+                    "description": "The opposite nobody would claim. An attribute without one says nothing."
+                  },
+                  "meaning": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "archetype": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "A generative prompt, not a validated model. Treat it as such."
+            }
+          }
+        },
+        "narrative": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "messaging": {
+          "type": "object",
+          "properties": {
+            "primary": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pillars": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "claim": {
+                    "type": "string"
+                  },
+                  "proof": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "A pillar with no proof is a slogan. Find evidence or make it an open question."
+                  },
+                  "why": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Why this pillar matters to the audience. The book shows it beside the proof."
+                  }
+                }
+              }
+            },
+            "tagline": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The tagline as a strategy artefact. voice.tagline.line is the same line with its usage rules; the book reads either."
+            }
+          }
+        },
+        "distinctiveAssets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "asset"
+            ],
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "where": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "school": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The visual direction, from references/03-design-schools.md."
+        },
+        "schoolRationale": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "signature": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The one element this brand is remembered by."
+        },
+        "colour": {
+          "type": "object",
+          "properties": {
+            "primary": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+            },
+            "accents": {
+              "type": "array",
+              "maxItems": 2,
+              "items": {
+                "type": "string",
+                "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+              }
+            },
+            "harmony": {
+              "type": "string",
+              "enum": [
+                "complementary",
+                "analogous",
+                "split-complementary",
+                "triadic",
+                "tetradic",
+                "explicit"
+              ]
+            },
+            "accentCount": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "neutralHue": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "neutralChroma": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.05,
+              "description": "How far the greys are tinted toward the brand hue. Above 0.05 they stop being neutral."
+            },
+            "ratio": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "How much of each colour, in prose. Proportion is as much of the brand as the values are."
+            },
+            "print": {
+              "type": "object",
+              "description": "Colour for surfaces that are not screens. CMYK is computed if absent; Pantone is never computed, because a match is a decision made against a physical guide under controlled light.",
+              "properties": {
+                "profile": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The separation these CMYK values assume, e.g. FOGRA39 coated, SWOP uncoated. Without it the numbers mean nothing."
+                },
+                "swatches": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "role": {
+                        "type": "string",
+                        "description": "Which brand colour this is, e.g. brand.solid, accent.solid."
+                      },
+                      "hex": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                      },
+                      "cmyk": {
+                        "type": [
+                          "array",
+                          "null"
+                        ],
+                        "minItems": 4,
+                        "maxItems": 4,
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 100
+                        }
+                      },
+                      "pantoneCoated": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "pantoneUncoated": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "ral": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "For signage, powder coat and paint."
+                      },
+                      "vinyl": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Cut-vinyl reference for a signwriter, e.g. 3M 180mC-127."
+                      },
+                      "thread": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Embroidery thread, e.g. Madeira Polyneon 1751."
+                      },
+                      "verified": {
+                        "type": "boolean",
+                        "description": "True only when someone held a printed proof next to a guide."
+                      },
+                      "note": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "dataViz": {
+              "type": "object",
+              "description": "Chart colour. A brand palette is built for hierarchy and a chart palette is built for discrimination, so they are not the same set.",
+              "properties": {
+                "categorical": {
+                  "type": "array",
+                  "items": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                  },
+                  "description": "Distinguishable at a glance, and still distinguishable under deuteranopia."
+                },
+                "sequential": {
+                  "type": "array",
+                  "items": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                  }
+                },
+                "diverging": {
+                  "type": "array",
+                  "items": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "type": {
+          "type": "object",
+          "properties": {
+            "display": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "body": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "mono": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "basePx": {
+              "type": "number",
+              "minimum": 12,
+              "description": "16 is the browser default and the practical floor."
+            },
+            "baseMaxPx": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "ratio": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "A named modular scale ratio, or a raw number above 1."
+            },
+            "ratioMax": {
+              "type": [
+                "string",
+                "number",
+                "null"
+              ]
+            },
+            "measureChars": {
+              "type": "integer",
+              "minimum": 20,
+              "maximum": 200
+            },
+            "licences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "family": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string"
+                  },
+                  "permits": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "shape": {
+          "type": "string",
+          "enum": [
+            "sharp",
+            "crisp",
+            "soft",
+            "rounded",
+            "pill"
+          ]
+        },
+        "motion": {
+          "type": "string",
+          "enum": [
+            "still",
+            "restrained",
+            "fluid",
+            "lively"
+          ]
+        },
+        "spaceBase": {
+          "type": "integer",
+          "enum": [
+            4,
+            8
+          ]
+        },
+        "logo": {
+          "type": "object",
+          "properties": {
+            "files": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  },
+                  "role": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "use": {
+                    "type": "string"
+                  },
+                  "file": {
+                    "type": "string"
+                  },
+                  "grounds": {
+                    "type": "array",
+                    "items": { "enum": ["light", "primary", "dark", "mono"] },
+                    "description": "The grounds this variant may sit on, when its name and use do not say: a logo that must not go on anything darker than 80% leaves out dark. The book draws it on these and names the variant made for the others."
+                  }
+                }
+              }
+            },
+            "clearSpace": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Expressed as a ratio of an element of the mark, so it scales."
+            },
+            "minSize": {
+              "type": "object",
+              "properties": {
+                "printMm": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "screenPx": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "misuse": {
+              "type": "array",
+              "description": "At least six, or people invent their own. A string still works; an object says why, and where the rule came from.",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "what"
+                    ],
+                    "properties": {
+                      "what": {
+                        "type": "string"
+                      },
+                      "why": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "A prohibition without a reason is one people route around."
+                      },
+                      "source": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "real",
+                          "standard",
+                          null
+                        ],
+                        "description": "real: it happened to this brand. standard: it is a general rule."
+                      },
+                      "image": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "A path to a drawing of the misuse. Drawn beats described."
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "favicon": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "minSizes": {
+              "type": "array",
+              "description": "Per variant, with the basis. A minimum with no basis is a number somebody guessed.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "variant"
+                ],
+                "properties": {
+                  "variant": {
+                    "type": "string"
+                  },
+                  "printMm": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "screenPx": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "basis": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "What fails first below this, e.g. the counters in the a fill at 300dpi."
+                  }
+                }
+              }
+            },
+            "placement": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Where it sits and what it aligns to, on each surface it appears on."
+            },
+            "colourways": {
+              "type": "array",
+              "description": "Approved colour treatments of the mark. Each is a MAPPING from an ink the mark was drawn in to a role in the palette, never a set of fixed colours, so a colourway follows the palette instead of freezing a copy of it. Written by `brandi logo colour approve`, which refuses without a master somebody approved and a resolved palette: the silhouette is approved first, and a colourway may not carry meaning the silhouette cannot carry alone.",
+              "items": {
+                "type": "object",
+                "required": ["id", "regions"],
+                "properties": {
+                  "id": { "type": "string" },
+                  "name": { "type": ["string", "null"] },
+                  "ground": {
+                    "type": ["string", "null"],
+                    "description": "The palette role of the surface this treatment is drawn for, e.g. neutral.paper."
+                  },
+                  "regions": {
+                    "type": "array",
+                    "description": "One entry per painted region of the master. A region is an ink the mark was actually drawn in, not a node.",
+                    "items": {
+                      "type": "object",
+                      "required": ["ink", "role"],
+                      "properties": {
+                        "region": { "type": ["string", "null"], "description": "The region's handle, e.g. region-1, largest first." },
+                        "ink": { "type": "string", "description": "The colour this region carries in the master. The key into the drawing, not a colour decision." },
+                        "role": { "type": "string", "description": "The palette role it is painted in, e.g. brand.solid. The colour decision." }
+                      }
+                    }
+                  },
+                  "file": { "type": ["string", "null"], "description": "The rendition derived from the mapping. Derived, so it can be rebuilt and must never be hand-edited." },
+                  "approvedBy": {
+                    "type": ["string", "null"],
+                    "description": "Null means nobody approved it, and it stays null until somebody did."
+                  },
+                  "approvedOn": { "type": ["string", "null"] }
+                }
+              }
+            },
+            "cover": {
+              "type": "object",
+              "description": "The variant the brand's own cover puts straight on its colour. The book's cover draws it there, with no paper card under it.",
+              "properties": {
+                "variant": { "type": "string", "description": "A variant's name, as identity.logo.variants records it." }
+              }
+            },
+            "monochrome": {
+              "type": "object",
+              "description": "One-colour behaviour, which is what embroidery, foil, etching and a fax get.",
+              "properties": {
+                "rule": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "knockout": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "What happens to the counters when it is reversed out."
+                },
+                "minStrokeMm": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "rationale": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The story the mark tells, in a paragraph. Shown beside the logo in the brand book."
+            },
+            "cobranding": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "description": "How the mark sits beside a partner logo. Without this the book shows a placeholder page that says the rule is still to be decided.",
+              "properties": {
+                "rule": {
+                  "type": "string"
+                },
+                "alignment": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "What aligns to what, e.g. the partner's cap height to the x-height of the wordmark."
+                },
+                "gap": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The space between the two, as an element of the mark."
+                },
+                "partnerMax": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The most a partner logo may ever be, relative to the mark."
+                }
+              }
+            }
+          }
+        },
+        "imagery": {
+          "type": "object",
+          "properties": {
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "treatment": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "dos": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "donts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "shotList": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "shot": {
+                    "type": "string"
+                  },
+                  "why": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "surface": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Where this one is destined, which sets its crop and orientation."
+                  }
+                }
+              },
+              "description": "What to actually go and photograph. Generated from the direction when absent."
+            },
+            "rights": {
+              "type": "object",
+              "properties": {
+                "ownership": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "modelReleases": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "licenceExpiry": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "stockPolicy": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "iconography": {
+          "type": "object",
+          "properties": {
+            "style": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "grid": {
+              "type": "integer"
+            },
+            "strokePx": {
+              "type": "number"
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "starterSet": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The licensed set the first icons come from, and its licence, until bespoke ones exist."
+            }
+          }
+        },
+        "signatureMoves": {
+          "type": "array",
+          "description": "The two or three things that make work recognisable with the wordmark covered. Each needs a primitive somebody can build, and the sites it appears on.",
+          "items": {
+            "type": "object",
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "primitive": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "The buildable thing: a shape, a crop rule, a grid behaviour, a motion."
+              },
+              "howItWorks": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "useSites": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Eight or more, or it is a flourish rather than a system."
+              },
+              "brokenConvention": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "The rule it deliberately breaks. A move that breaks nothing is a decoration."
+              }
+            }
+          }
+        },
+        "motionPrinciple": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "What motion means here, in one sentence, beyond the stance enum."
+        },
+        "motionSignature": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "description": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "durationMs": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "easing": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "mockups": {
+          "type": "array",
+          "description": "Brand artwork composited onto real photographs. Placement is READ off a grid by somebody looking at the picture, never computed: artwork placed on estimated coordinates lands on the grass beside the thing.",
+          "items": {
+            "type": "object",
+            "required": [
+              "photo",
+              "surfaces"
+            ],
+            "properties": {
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "What this shows, e.g. the trailer, the shopfront."
+              },
+              "photo": {
+                "type": "string",
+                "description": "Path to the photograph, relative to the project. Must be a format a browser decodes: HEIC is not."
+              },
+              "rotate": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "enum": [
+                  0,
+                  90,
+                  180,
+                  270,
+                  null
+                ],
+                "description": "Applied before the corners are read, because a phone stores a photograph one way round and means another."
+              },
+              "caption": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "surfaces": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "corners"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "corners": {
+                      "type": "array",
+                      "minItems": 4,
+                      "maxItems": 4,
+                      "items": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "items": {
+                          "type": "number",
+                          "minimum": -50,
+                          "maximum": 150
+                        }
+                      },
+                      "description": "Four x,y percentages, clockwise from the surface's top left, read off the grid."
+                    },
+                    "aspect": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "Height over width of the artwork box. The panel's real proportions."
+                    },
+                    "blend": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "enum": [
+                        "multiply",
+                        "normal",
+                        "screen",
+                        null
+                      ],
+                      "description": "multiply for a wrap, a painted sign or print, which take the surface's shading. normal for a sticker or a backlit sign, which sit on top."
+                    },
+                    "opacity": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "artwork": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "What goes on the surface: either inline markup (an <svg>, or a <div> of type) or a path to an .svg, .png, .jpg or .webp relative to the project. Without it there is nothing to composite and `mockup build` refuses the mockup rather than writing an empty panel."
+                    },
+                    "reviewed": {
+                      "type": "boolean",
+                      "description": "True only when somebody rendered it and looked. Corners that have never been checked are corners somebody typed."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "media": {
+          "type": "array",
+          "description": "Generated photography, motion, sound and 3D that a person approved by name, written by `brandi media approve`. Every entry is a sample of the direction, not a record of the business, and the book labels it as generated. Logo sparks never appear here.",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "file",
+              "approvedBy"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "photo",
+                  "scene",
+                  "motion",
+                  "illustration",
+                  "icon",
+                  "sound",
+                  "voice",
+                  "object",
+                  "edit"
+                ]
+              },
+              "title": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "surface": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "file": {
+                "type": "string",
+                "description": "The approved file, relative to the project, under brand/media/approved/."
+              },
+              "preview": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "A small preview beside it, which is what the book embeds."
+              },
+              "model": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "modelName": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "jobId": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "The Higgsfield job, so the result can be traced."
+              },
+              "prompt": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "provenance": {
+                "type": "string",
+                "enum": [
+                  "generated"
+                ]
+              },
+              "approvedBy": {
+                "type": "string"
+              },
+              "approvedOn": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "illustration": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Only when the brand has illustration. Absent means the book omits the page rather than inventing a style.",
+          "properties": {
+            "style": {
+              "type": "string"
+            },
+            "themes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "dos": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "donts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "library": {
+              "type": "array",
+              "description": "The finished illustration library: files a person approved, recorded with `brandi illustration add`. The book prints them and the handover carries them.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "file"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "description": "Path from the project root."
+                  },
+                  "set": {
+                    "type": "string",
+                    "description": "The set or occasion it belongs to, for example Christmas."
+                  },
+                  "title": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The one line that says how this brand sounds, written by somebody. The trait names joined into a sentence is not a tone statement, and the book prints a bracketed placeholder rather than manufacture one."
+        },
+        "attributes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "notThis": {
+                "type": "string",
+                "description": "Required in practice. Warm means nothing; warm, not gushing, means something."
+              },
+              "doThis": {
+                "type": "string"
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Lines that demonstrate THIS trait. A line is only shown under a trait when it is recorded here; nothing is dealt out from the general examples."
+              }
+            }
+          }
+        },
+        "tone": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "situation": {
+                "type": "string"
+              },
+              "reader": {
+                "type": "string",
+                "description": "What the reader is feeling. Tone follows this, not the channel."
+              },
+              "sound": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "vocabulary": {
+          "type": "object",
+          "properties": {
+            "use": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "avoid": {
+              "description": "The guardian greps for these in real source files.",
+              "type": "array",
+              "items": {
+                "type": [
+                  "string",
+                  "object"
+                ]
+              }
+            },
+            "hardThings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "situation": {
+                    "type": "string"
+                  },
+                  "say": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "mechanics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "bad": {
+                "type": "string"
+              },
+              "good": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "boilerplate": {
+          "type": "object",
+          "description": "The same thing said at three lengths, because a directory listing, a press release and an about page all need it and none of them will write their own.",
+          "properties": {
+            "words25": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "words50": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "words100": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "elevatorPitch": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Said out loud, in one breath, by someone who works there."
+        },
+        "keyMessages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "audience",
+              "message"
+            ],
+            "properties": {
+              "audience": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "proof": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "What makes it believable. A message with no proof is a claim."
+              }
+            }
+          }
+        },
+        "tagline": {
+          "type": "object",
+          "properties": {
+            "line": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "usage": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Where it may appear, and where it may not."
+            },
+            "lockup": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Whether it locks to the mark, and at what relationship."
+            },
+            "locked": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "description": "false when the tagline is never locked to the mark: the book then shows it alone in headline position and draws no lockup. true draws the lockup whatever the sentence says. Absent, the lockup sentence is read for a refusal."
+            },
+            "translations": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "governance": {
+      "type": "object",
+      "properties": {
+        "decisions": {
+          "description": "What makes this document durable. Without it nobody can tell which rules are load-bearing.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "decision",
+              "rationale"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "decision": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "alternatives": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "owner": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "openQuestions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "question",
+              "whyItMatters"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "question": {
+                "type": "string"
+              },
+              "whyItMatters": {
+                "type": "string"
+              },
+              "assumedMeanwhile": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "whoCanAnswer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "changesIf": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "open",
+                  "answered",
+                  "dropped"
+                ]
+              }
+            }
+          }
+        },
+        "nonGoals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "What this system deliberately does not cover."
+        },
+        "antiPatterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "The specific habits that would make THIS brand look like everyone else. The book prints these when they are recorded; without them it falls back to the generic list, minus anything that would contradict the brand's own decisions."
+        },
+        "changeLog": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "trademark": {
+          "type": "object",
+          "description": "Status, not advice. The search is a lawyer's job and this records what they found.",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "unregistered",
+                "pending",
+                "registered",
+                "unknown",
+                null
+              ]
+            },
+            "marks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "mark": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "jurisdiction": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "number": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "classes": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "string",
+                        "number"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "notice": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The symbol to use and where, e.g. TM on first prominent use."
+            },
+            "usage": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "How third parties may refer to the brand."
+            }
+          }
+        },
+        "colophon": {
+          "type": "object",
+          "properties": {
+            "madeBy": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "contact": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Who to ask when this book does not answer the question."
+            },
+            "approvedBy": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reviewDate": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

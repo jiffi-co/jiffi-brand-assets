@@ -6,3 +6,9 @@ dist/
 *.log
 .vscode/
 .idea/
+
+# brandi working output
+brand/.publish/
+product/starter/.next/
+product/rounds/**/screens/
+.DS_Store

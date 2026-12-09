@@ -1,0 +1,89 @@
+{
+ "artboards": [
+  {
+   "file": "Main.dc.html",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1600,
+   "page": "proof"
+  },
+  {
+   "file": "Mobile.dc.html",
+   "x": 1520,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "proof"
+  },
+  {
+   "file": "Product.dc.html",
+   "x": 1990,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "page": "proof"
+  },
+  {
+   "file": "Print.dc.html",
+   "x": 0,
+   "y": 1720,
+   "w": 794,
+   "h": 1123,
+   "page": "proof",
+   "print": "fixed"
+  },
+  {
+   "file": "Poster.dc.html",
+   "x": 874,
+   "y": 1720,
+   "w": 794,
+   "h": 1123,
+   "page": "proof",
+   "print": "fixed"
+  },
+  {
+   "file": "Card.dc.html",
+   "x": 1748,
+   "y": 1720,
+   "w": 336,
+   "h": 192,
+   "page": "proof",
+   "print": "fixed"
+  },
+  {
+   "file": "Signage.dc.html",
+   "x": 2164,
+   "y": 1720,
+   "w": 1200,
+   "h": 400,
+   "page": "proof"
+  },
+  {
+   "file": "Merch.dc.html",
+   "x": 1748,
+   "y": 2240,
+   "w": 1080,
+   "h": 1080,
+   "page": "proof"
+  },
+  {
+   "file": "MockuponetimeonamonitorintheJiffioffice.dc.html",
+   "x": 3510,
+   "y": 0,
+   "w": 1400,
+   "h": 1072,
+   "page": "proof"
+  }
+ ],
+ "pages": [
+  {
+   "id": "proof",
+   "name": "Proof"
+  }
+ ],
+ "launch": {
+  "view": "canvas",
+  "page": "proof"
+ }
+}
