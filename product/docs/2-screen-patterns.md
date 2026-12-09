@@ -108,10 +108,10 @@ Connecting systems and first-run configuration.
 
 | Kind | Character | Example |
 | --- | --- | --- |
-| Nothing yet (first use) | `building` or `reading` | "No clients yet." **Add client** **Import from Xero** |
-| No results | `inspecting` | "No invoices match these filters." **Clear filters** |
-| All done | `calm` | "All caught up. Nothing is waiting on you." |
-| Could not load | `chaos` | "We couldn't load timesheets. Deputy is not responding." **Try again** |
+| Nothing yet (first use) | Clarity | "No clients yet." **Add client** **Import from Xero** |
+| No results | Clarity | "No invoices match these filters." **Clear filters** |
+| All done | Clarity | "All caught up. Nothing is waiting on you." |
+| Could not load | Chaos | "We couldn't load timesheets. Deputy is not responding." **Try again** |
 
 Use `page` size when the empty thing is the whole page, `section` inside a card or pane, `compact` in narrow places. Inside a table, the empty state replaces the rows and keeps the header and toolbar.
 
@@ -131,9 +131,9 @@ Use `page` size when the empty thing is the whole page, `section` inside a card 
 | A failed save on a long form | ErrorSummary at the top, linking to each Field error |
 | One card or section | Alert (`danger`) with Try again, the rest of the page working |
 | A source behind the page | Banner (`warning`) under the header, and the last good data stays, marked with its time |
-| The whole page | EmptyState `page` with `chaos` and a way out |
-| No access | EmptyState with `clarity`, who can grant access, and a link back |
-| Not found | EmptyState with `inspecting` and a link to the list it belonged to |
+| The whole page | EmptyState `page` with Chaos and a way out |
+| No access | EmptyState with Clarity, who can grant access, and a link back |
+| Not found | EmptyState with Clarity and a link to the list it belonged to |
 | Offline | Banner (`neutral`): changes will save when the connection is back |
 
 ## Feedback, from lightest to heaviest

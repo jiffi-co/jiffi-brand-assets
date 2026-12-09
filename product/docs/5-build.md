@@ -15,7 +15,7 @@ Tested together in October 2026: Next.js 16.4 (with Cache Components and Partial
    `npx shadcn@4.21.4 add alert avatar badge card chart checkbox command dialog dropdown-menu field input kbd label progress select separator sheet sidebar skeleton sonner switch table tabs textarea tooltip --yes --overwrite`
 3. Copy everything in `starter/` over the app. It replaces `app/globals.css`, `app/layout.tsx`, the components above and `hooks/use-mobile.ts`, and adds the Jiffi composites, the page-level states and `tools/build_globals.py`.
 4. Copy `fonts/Satoshi-Variable.woff2` and `fonts/Simula-Book.woff2` from this system into `app/fonts/`. Simula is licensed to Jiffi for Jiffi work only.
-5. Copy the character stills you use from the Characters asset group into `public/characters/`, names unchanged (`components/jiffi/empty-state.tsx` lists the eight it maps to poses), and `clarity-calm-64.png` from App icons for the favicon.
+5. Nothing to copy for the characters: the Character component inlines the brand's 2D drawings (3D stills only if this product asked for them; see Chaos and Clarity in the product). Copy `clarity-calm-64.png` from App icons for the favicon.
 6. Delete the template's `app/page.tsx`. Pages go in a route group whose layout holds the shell, `app/(app)/layout.tsx`, so the rail stays mounted between pages; sign-in and anything else without the rail lives outside the group.
 7. Set the product's name in `lib/product.ts`. Keep the title template in the root layout: a template in a route group's layout misses the page beside it and the 404.
 8. `npm run build` and `npx eslint .` should pass with no changes, and `next dev` should show no warnings.

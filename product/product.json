@@ -133,12 +133,13 @@
     },
     {
       "id": "pd5",
-      "decision": "Character states use the template's 3D stills: welcome=clarity, working, done=success, caught-up=calm, needs-person and could-not-load=chaos, nothing-found=inspecting, help=reading",
-      "why": "Template 4-characters.md poses mapped onto the kit's eight states",
+      "decision": "Characters are the brand's 2D drawings by default: Clarity standing for welcome, working, done, caught-up, nothing-found and help; Chaos standing for needs-person and could-not-load. The template's 3D stills (product/brand/characters/*.webp) are used only when someone asks for them for a specific surface, recorded as its own decision",
+      "why": "Joseph, 10 Dec 2026: revert to 2D and make 2D the brand default, with 3D on request only. The 2D drawings are the brand's own artwork (Born), match the illustration library and the logo's flat hand, and weigh about 3 KB against 10 to 17 KB per still",
       "alternatives": [
-        "Flat brand SVGs"
+        "The template's 3D stills as the default (the 9 Dec run's choice)",
+        "3D on product screens, 2D for email and print only"
       ],
-      "by": "decided by the run"
+      "by": "Joseph, 10 Dec 2026"
     },
     {
       "id": "pd6",
@@ -191,14 +192,14 @@
     "character": {
       "name": "Chaos and Clarity",
       "poses": {
-        "welcome": "brand/characters/clarity.webp",
-        "working": "brand/characters/working.webp",
-        "done": "brand/characters/success.webp",
-        "caught-up": "brand/characters/calm.webp",
-        "needs-person": "brand/characters/chaos.webp",
-        "nothing-found": "brand/characters/inspecting.webp",
-        "could-not-load": "brand/characters/chaos.webp",
-        "help": "brand/characters/reading.webp"
+        "welcome": "../characters/svg/clarity-standing.svg",
+        "working": "../characters/svg/clarity-standing.svg",
+        "done": "../characters/svg/clarity-standing.svg",
+        "caught-up": "../characters/svg/clarity-standing.svg",
+        "needs-person": "../characters/svg/chaos-standing.svg",
+        "nothing-found": "../characters/svg/clarity-standing.svg",
+        "could-not-load": "../characters/svg/chaos-standing.svg",
+        "help": "../characters/svg/clarity-standing.svg"
       }
     }
   },
