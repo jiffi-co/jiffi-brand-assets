@@ -16,3 +16,4 @@ product/.cache/
 product/rounds/*/pages/
 product/rounds/*/*/shots/
 product/rounds/*/axe-pages.json
+product/.publish/
