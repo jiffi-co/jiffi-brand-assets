@@ -1,0 +1,1376 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<!--
+  Specification sheet, generated from the resolved system.
+  Every value here is measured. Do not hand-edit.
+-->
+<x-dc>
+<helmet>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Simula:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=Satoshi:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap">
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+    body {
+      background: #FCFCFD;
+      color: #303033;
+      font-family: 'Satoshi', system-ui, sans-serif;
+      font-synthesis: none;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet { padding: 56px 56px 72px; display: flex; flex-direction: column; gap: 48px; }
+    .sheet__head { display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #303033; padding-bottom: 14px; }
+    .sheet__title { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+    .sheet__sub { color: #6F7075; font-size: 13px; max-width: 62ch; margin: 0; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #6F7075;
+    }
+    .block { display: flex; flex-direction: column; gap: 18px; }
+    .block__title { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #DCDCDF; padding-bottom: 8px; }
+    .block__title h2 { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+    .block__note { color: #6F7075; font-size: 12px; max-width: 70ch; margin: 0; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .grid { display: grid; gap: 2px; }
+
+  </style>
+</helmet>
+<div class="sheet">
+  <div class="sheet__head">
+    <span class="eyebrow">Jiffi / colour</span>
+    <h1 class="sheet__title">Colour system</h1>
+    <p class="sheet__sub">Step 9 is the brand colour itself. Steps 1 to 8 are surfaces and borders, 11 and 12 are text. Build with the semantic tokens, not these raw steps: reaching past the semantic layer is how a design system stops being one.</p>
+  </div>
+  <div class="block">
+    <div class="block__title">
+      <h2>Light</h2>
+      <span class="eyebrow">12 steps per family</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">brand</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(18.79% 0.096 279.85)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FCFCFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FCFCFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #F7F8FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F7F8FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #F0F1FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F0F1FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #E8EBFE; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E8EBFE</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #E0E3FC; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E0E3FC</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #D6DAF9; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D6DAF9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #CACEF3; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#CACEF3</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #B6BBEB; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#B6BBEB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #0F063C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0F063C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #0A0033; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0A0033</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #676B9F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#676B9F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #2C2E46; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2C2E46</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">neutral</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(18.79% 0.01 279.85)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FCFCFD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FCFCFD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #F8F8F9; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F8F8F9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #F2F2F4; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F2F2F4</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #ECECEE; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#ECECEE</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #E4E5E7; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E4E5E7</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #DCDCDF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#DCDCDF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #D0D1D4; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D0D1D4</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #BEBFC4; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#BEBFC4</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #121318; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#121318</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #0C0C11; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0C0C11</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #6F7075; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#6F7075</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #303033; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#303033</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">accent1</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(69.44% 0.1614 258.09)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FBFDFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FBFDFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #F5F9FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F5F9FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #EBF3FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#EBF3FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #E1EDFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E1EDFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #D6E6FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D6E6FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #C8DEFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#C8DEFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #B5D3FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#B5D3FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #98C1FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#98C1FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #599CFF; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#599CFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #4C92F9; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4C92F9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #396FBF; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#396FBF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #183053; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#183053</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">accent2</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(95.6% 0.1292 103.83)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FDFDF8; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FDFDF8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #FAF9F0; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FAF9F0</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #F5F4E3; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F5F4E3</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #EFEED5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#EFEED5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #E9E7C7; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E9E7C7</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #E2DFB5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E2DFB5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #D8D49F; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D8D49F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #C9C37D; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#C9C37D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #FFF58A; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFF58A</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #F6EB79; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F6EB79</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #7B7210; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#7B7210</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #353108; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#353108</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">danger</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.02% 0.096 27.05)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FFFCFB; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFFCFB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #FFF6F5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFF6F5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #FFEEEC; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFEEEC</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #FEE6E3; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FEE6E3</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #FBDDD9; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FBDDD9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #F7D2CD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F7D2CD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #F1C5BF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F1C5BF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #E8AFA8; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E8AFA8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #AC635B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#AC635B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #A45951; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#A45951</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #9A5D56; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#9A5D56</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #442824; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#442824</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">warning</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(77.98% 0.0956 78.17)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FEFCF9; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FEFCF9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #FCF8F1; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FCF8F1</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #FAF1E5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FAF1E5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #F6EAD9; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F6EAD9</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #F2E3CC; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F2E3CC</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #ECDABE; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#ECDABE</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #E4CEAC; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E4CEAC</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #D7BB8F; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D7BB8F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #D9B06F; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D9B06F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #D1A661; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D1A661</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #8A6A35; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#8A6A35</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #3C2E16; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#3C2E16</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">success</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.02% 0.0964 147.9)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FAFDFB; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FAFDFB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #F4FAF5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F4FAF5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #EAF6EB; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#EAF6EB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #E1F2E2; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E1F2E2</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #D6ECD8; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D6ECD8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #CAE5CD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#CAE5CD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #BBDBBE; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#BBDBBE</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #A3CCA7; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#A3CCA7</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #508A59; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#508A59</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #44824F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#44824F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #4E7D54; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4E7D54</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #213624; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#213624</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">info</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.04% 0.0953 244.56)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #FBFDFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FBFDFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #F3F9FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F3F9FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #E8F4FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E8F4FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #DEEFFD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#DEEFFD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #D3E8FB; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D3E8FB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #C6E0F7; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#C6E0F7</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #B5D5F1; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#B5D5F1</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #9BC5E8; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#9BC5E8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #4580AF; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4580AF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #3877A8; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#3877A8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #45759C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#45759C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #1D3345; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1D3345</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+  <div class="block">
+    <div class="block__title"><h2>Contrast, light</h2><span class="eyebrow">measured, not assumed</span></div>
+    <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+      <thead>
+        <tr class="eyebrow" style="text-align: left;">
+          <th style="padding-bottom: 6px; font-weight: 400;">Pairing</th>
+          <th style="padding-bottom: 6px; font-weight: 400;">Values</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">WCAG 2.2</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">APCA</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">Required</th>
+        </tr>
+      </thead>
+      <tbody style="color: #303033;">
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Body text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #303033; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #303033 on #FCFCFD
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">12.83:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc 97.74</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Secondary text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #6F7075; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #6F7075 on #FCFCFD
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">4.82:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc 72.48</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Body text on a card</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #303033; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #303033 on #FCFCFD
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">12.83:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc 97.74</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Brand text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #676B9F; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #676B9F on #FCFCFD
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">4.90:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc 72.93</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Focus ring on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #0F063C; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #0F063C on #FCFCFD
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">18.43:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc 103.16</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Label on the brand fill (normal text)</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #FFFFFF; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #FFFFFF on #0F063C
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">18.89:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -107.04</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="block">
+    <div class="block__title">
+      <h2>Dark</h2>
+      <span class="eyebrow">12 steps per family</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">brand</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(18.79% 0.096 279.85)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #111113; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#111113</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #18191D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#18191D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #20212C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#20212C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #272937; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#272937</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #2E3044; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2E3044</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #373951; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#373951</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #454766; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#454766</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #5B5E88; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#5B5E88</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #0F063C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0F063C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #150D46; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#150D46</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #A9AFE8; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#A9AFE8</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #E9EBFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E9EBFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">neutral</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(18.79% 0.01 279.85)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #111111; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#111111</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #191919; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#191919</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #222223; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#222223</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #2A2A2B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2A2A2B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #323234; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#323234</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #3B3B3E; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#3B3B3E</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #4A4A4D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4A4A4D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #616266; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#616266</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #121318; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#121318</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #191A1F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#191A1F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #B3B4BA; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#B3B4BA</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #ECECF0; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#ECECF0</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">accent1</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(69.44% 0.1614 258.09)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #0F1115; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0F1115</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #141920; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#141920</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #192332; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#192332</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #1D2B3F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1D2B3F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #21324C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#21324C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #253C5D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#253C5D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #2C4A78; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2C4A78</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #3762A2; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#3762A2</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #599CFF; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#599CFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #6BA6FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#6BA6FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #85B6FF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#85B6FF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #E2EEFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E2EEFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">accent2</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(95.6% 0.1292 103.83)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #12110E; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#12110E</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #1A1913; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1A1913</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #242314; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#242314</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #2D2B15; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2D2B15</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #363315; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#363315</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #413D16; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#413D16</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #514C1A; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#514C1A</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #6B641E; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#6B641E</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #FFF58A; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFF58A</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #FFF9B1; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFF9B1</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #C0B861; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#C0B861</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #F3EFC3; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#F3EFC3</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">danger</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.02% 0.096 27.05)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #131010; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#131010</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #1D1717; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1D1717</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #2B1F1D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2B1F1D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #362523; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#362523</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #422B29; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#422B29</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #503330; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#503330</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #643F3B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#643F3B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #85534D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#85534D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #AC635B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#AC635B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #B86A62; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#B86A62</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #E4A198; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E4A198</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #FFE6E3; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FFE6E3</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">warning</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(77.98% 0.0956 78.17)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #12110F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#12110F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #1B1914; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1B1914</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #272118; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#272118</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #31291B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#31291B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #3C301E; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#3C301E</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #483922; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#483922</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #5A4729; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#5A4729</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #775E34; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#775E34</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #D9B06F; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D9B06F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #E5B974; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#E5B974</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #D1AE78; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#D1AE78</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #FDEACD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#FDEACD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">success</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.02% 0.0964 147.9)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #101210; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#101210</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #161A16; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#161A16</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #1C251D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1C251D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #212E23; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#212E23</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #263728; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#263728</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #2C422F; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#2C422F</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #37523A; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#37523A</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #476D4C; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#476D4C</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #508A59; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#508A59</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #569460; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#569460</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #91C397; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#91C397</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #DAF5DD; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#DAF5DD</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+  <div class="block" style="gap: 8px;">
+    <div style="display: flex; align-items: baseline; gap: 12px;">
+      <span class="eyebrow">info</span>
+      <span class="mono" style="font-size: 11px; opacity: 0.6;">oklch(58.04% 0.0953 244.56)</span>
+    </div>
+    <div class="grid" style="grid-template-columns: repeat(12, minmax(0, 1fr));">
+      <div style="background: #0F1113; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">1</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#0F1113</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">app-background</span>
+      </div>
+      <div style="background: #151A1D; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">2</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#151A1D</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">subtle-background</span>
+      </div>
+      <div style="background: #1B232B; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">3</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1B232B</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background</span>
+      </div>
+      <div style="background: #1F2C37; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">4</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#1F2C37</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-hover</span>
+      </div>
+      <div style="background: #233442; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">5</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#233442</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">ui-background-active</span>
+      </div>
+      <div style="background: #283E50; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">6</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#283E50</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-subtle</span>
+      </div>
+      <div style="background: #324D65; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">7</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#324D65</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border</span>
+      </div>
+      <div style="background: #406686; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">8</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#406686</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">border-hover</span>
+      </div>
+      <div style="background: #4580AF; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">9</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4580AF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid</span>
+      </div>
+      <div style="background: #4B89BB; color: #FFFFFF; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">10</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#4B89BB</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">solid-hover</span>
+      </div>
+      <div style="background: #88BAE5; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">11</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#88BAE5</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-low</span>
+      </div>
+      <div style="background: #DEEFFF; color: #000000; padding: 14px 10px 12px; display: flex; flex-direction: column; gap: 2px; min-height: 92px;">
+        <span class="mono" style="font-size: 10px; opacity: 0.72;">12</span>
+        <span class="mono" style="font-size: 11px; margin-top: auto;">#DEEFFF</span>
+        <span style="font-size: 9px; opacity: 0.72; line-height: 1.25;">text-high</span>
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+  <div class="block">
+    <div class="block__title"><h2>Contrast, dark</h2><span class="eyebrow">measured, not assumed</span></div>
+    <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+      <thead>
+        <tr class="eyebrow" style="text-align: left;">
+          <th style="padding-bottom: 6px; font-weight: 400;">Pairing</th>
+          <th style="padding-bottom: 6px; font-weight: 400;">Values</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">WCAG 2.2</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">APCA</th>
+          <th style="padding-bottom: 6px; font-weight: 400; text-align: right;">Required</th>
+        </tr>
+      </thead>
+      <tbody style="color: #303033;">
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Body text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #ECECF0; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #ECECF0 on #111111
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">16.03:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -95.16</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Secondary text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #B3B4BA; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #B3B4BA on #111111
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">9.13:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -61.4</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Body text on a card</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #ECECF0; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #ECECF0 on #191919
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">14.92:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -94.44</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Brand text on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #A9AFE8; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #A9AFE8 on #111111
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">8.98:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -60.59</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Focus ring on page</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #A9AFE8; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #A9AFE8 on #111111
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">8.98:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -60.59</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+        <tr>
+          <td style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">Label on the brand fill (normal text)</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+            <span style="display: inline-block; width: 11px; height: 11px; background: #FFFFFF; border: 1px solid #DCDCDF; vertical-align: -1px;"></span>
+            #FFFFFF on #0F063C
+          </td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">18.89:1</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right;">Lc -107.04</td>
+          <td class="mono" style="padding: 7px 0; border-bottom: 1px solid #DCDCDF; text-align: right; color: #4E7D54;">PASS</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="block">
+    <div class="block__title"><h2>Colour vision</h2><span class="eyebrow">simulated</span></div>
+    <p class="block__note">Roughly one in twelve men has a colour vision deficiency. Success and danger sit close together for the red-green types, which is exactly why status must never be carried by colour alone: every status needs an icon and a word as well.</p>
+    <div style="display: flex; flex-direction: column; gap: 6px;">
+      <div style="display: flex; gap: 14px;">
+        <span style="width: 110px; flex: none;"></span>
+        <div class="grid" style="grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1; gap: 2px;">
+        <span class="eyebrow" style="text-align: center;">brand</span>
+        <span class="eyebrow" style="text-align: center;">danger</span>
+        <span class="eyebrow" style="text-align: center;">warning</span>
+        <span class="eyebrow" style="text-align: center;">success</span>
+        <span class="eyebrow" style="text-align: center;">info</span>
+        </div>
+      </div>
+    <div style="display: flex; align-items: center; gap: 14px;">
+      <span class="eyebrow" style="width: 110px; flex: none;">as designed</span>
+      <div class="grid" style="grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1; gap: 2px;">
+        <div style="background: #0F063C; height: 40px;"></div>
+        <div style="background: #AC635B; height: 40px;"></div>
+        <div style="background: #D9B06F; height: 40px;"></div>
+        <div style="background: #508A59; height: 40px;"></div>
+        <div style="background: #4580AF; height: 40px;"></div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px;">
+      <span class="eyebrow" style="width: 110px; flex: none;">protanopia</span>
+      <div class="grid" style="grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1; gap: 2px;">
+        <div style="background: #00133E; height: 40px;"></div>
+        <div style="background: #736E5A; height: 40px;"></div>
+        <div style="background: #C0B06A; height: 40px;"></div>
+        <div style="background: #8B8156; height: 40px;"></div>
+        <div style="background: #6B81B1; height: 40px;"></div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px;">
+      <span class="eyebrow" style="width: 110px; flex: none;">deuteranopia</span>
+      <div class="grid" style="grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1; gap: 2px;">
+        <div style="background: #000F3B; height: 40px;"></div>
+        <div style="background: #857D5A; height: 40px;"></div>
+        <div style="background: #CABA71; height: 40px;"></div>
+        <div style="background: #837B5C; height: 40px;"></div>
+        <div style="background: #5D76AE; height: 40px;"></div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px;">
+      <span class="eyebrow" style="width: 110px; flex: none;">tritanopia</span>
+      <div class="grid" style="grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1; gap: 2px;">
+        <div style="background: #001621; height: 40px;"></div>
+        <div style="background: #BA5961; height: 40px;"></div>
+        <div style="background: #E8A4A0; height: 40px;"></div>
+        <div style="background: #47887D; height: 40px;"></div>
+        <div style="background: #008B90; height: 40px;"></div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+
+}
+</script>
+</body>
+</html>

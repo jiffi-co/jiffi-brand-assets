@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: inputs, 1 of 3</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: inputs</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 1 of 3</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Checkbox" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Checkbox</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A choice saved with a form.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Unchecked, checked, some selected and disabled</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Checkbox" label="Email the [client] a copy"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="Attach the receipt" default-checked="{{c0_yes}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="All invoices on this page" description="2 of 5 selected" indeterminate="{{c0_yes}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="Send a payment reminder" description="Reminders are off for this [client]." disabled="{{c0_yes}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="Copy the bookkeeper in" disabled="{{c0_yes}}" default-checked="{{c0_yes}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Required, with a description and an error</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Checkbox" label="I have checked the bank details" description="We pay into this account from the next pay run." required="{{c0_yes}}" error="Tick this to confirm the bank details"></x-import></div></div>
+</section>
+<section data-board-section="Combobox" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Combobox</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One option from a long or searchable list, including options fetched as the person types. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Typed to filter, and a value</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Supplier" hint="20 suppliers. Type part of a name.">
+<x-import component-from-global-scope="Jiffi.Combobox" placeholder="Type a [supplier] name" options="{{c1_suppliers}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Category">
+<x-import component-from-global-scope="Jiffi.Combobox" default-value="Travel" name="category" options="{{c1_categories}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Assign to">
+<x-import component-from-global-scope="Jiffi.Combobox" icon="User" placeholder="Type a name" options="{{c1_people}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes, invalid and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Region">
+<x-import component-from-global-scope="Jiffi.Combobox" size="sm" default-value="Metro" options="{{c1_regions}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Team">
+<x-import component-from-global-scope="Jiffi.Combobox" default-value="Kitchen" options="{{c1_teams}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Supplier">
+<x-import component-from-global-scope="Jiffi.Combobox" size="lg" placeholder="Type a [supplier] name" options="{{c1_suppliers}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Cost centre" error="Choose a cost centre from the list">
+<x-import component-from-global-scope="Jiffi.Combobox" options="{{c1_categories}}" placeholder="Type a cost centre"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Account" hint="Set by finance when the account was opened.">
+<x-import component-from-global-scope="Jiffi.Combobox" disabled="{{c1_yes}}" default-value="Rent" options="{{c1_categories}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Outside a Field, named by aria-label</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Combobox" aria-label="Filter by supplier" icon="Search" placeholder="Type a [supplier] name" options="{{c1_suppliers}}" style="display: block; width: 280px;"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a card that clips</h3><div style="display: block;"><div data-card="" style="box-sizing: border-box; width: 300px; height: 112px; overflow: hidden; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface);">
+<x-import component-from-global-scope="Jiffi.Field" label="Supplier">
+<x-import component-from-global-scope="Jiffi.Combobox" placeholder="Type a [supplier] name" options="{{c1_suppliers}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Options the product fetches as the person types</h3><div style="display: block;"><div style="width: 300px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Client" hint="The product searches its clients as you type.">
+<x-import component-from-global-scope="Jiffi.Combobox" filter="{{c1_no}}" options="{{c1_found}}" on-input-change="{{c1_findClients}}" on-change="{{c1_clearClients}}" name="client" placeholder="Type a [client] name"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn open for a design: filtered, nothing matched, and searching</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: 100%; height: 240px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Approver">
+<x-import component-from-global-scope="Jiffi.Combobox" open="{{c1_yes}}" query="ha" default-value="harriet" options="{{c1_people}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Expense type">
+<x-import component-from-global-scope="Jiffi.Combobox" open="{{c1_yes}}" query="parking" options="{{c1_categories}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Customer">
+<x-import component-from-global-scope="Jiffi.Combobox" open="{{c1_yes}}" query="mar" loading="{{c1_yes}}" filter="{{c1_no}}" options="{{c1_none}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="DatePicker" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">DatePicker</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A date, typed in the market's format or chosen from a calendar. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty, filled, and between two dates</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Due date" hint="The invoice is due on this day.">
+<x-import component-from-global-scope="Jiffi.DatePicker" ></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Start date">
+<x-import component-from-global-scope="Jiffi.DatePicker" default-value="2026-11-02" name="start"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Delivery date" hint="Any day in November from the 2nd to the 27th.">
+<x-import component-from-global-scope="Jiffi.DatePicker" min="2026-11-02" max="2026-11-27"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes, invalid and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="From">
+<x-import component-from-global-scope="Jiffi.DatePicker" size="sm" default-value="2026-10-05"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Review date">
+<x-import component-from-global-scope="Jiffi.DatePicker" size="lg" default-value="2026-12-14"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Date of birth" error="Enter a date as dd/mm/yyyy">
+<x-import component-from-global-scope="Jiffi.DatePicker" ></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Payment date" hint="Set by the payment run.">
+<x-import component-from-global-scope="Jiffi.DatePicker" disabled="{{c2_yes}}" default-value="2026-10-30"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn open for a design</h3><div style="display: block;"><div style="width: 300px; height: 404px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Visit date">
+<x-import component-from-global-scope="Jiffi.DatePicker" open="{{c2_yes}}" default-value="2026-10-21"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="DateRangePicker" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">DateRangePicker</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A period for a report: two dates, typed or picked on a calendar, and said in words. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A compared period, empty, and a first day only</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Report period">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" default-value="{{c3_october}}" compare="previous" name="report"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Leave" hint="Your first and last days away.">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" ></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Stay">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" default-value="{{c3_arriving}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Sales period">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" default-value="{{c3_quarter}}" compare="year"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Named periods</h3><div style="display: block;"><div style="width: 400px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Period">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" presets="{{c3_presets}}" default-value="{{c3_october}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Small, invalid and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Week">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" size="sm" default-value="{{c3_week}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Promotion" error="A promotion runs for 14 days at most. Choose an earlier last day.">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" default-value="{{c3_promo}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Billing period" hint="Set by your plan.">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" disabled="{{c3_yes}}" default-value="{{c3_october}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn open for a design, with named periods</h3><div style="display: block;"><div style="width: 400px; height: 410px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Reporting period">
+<x-import component-from-global-scope="Jiffi.DateRangePicker" open="{{c3_yes}}" presets="{{c3_presets}}" default-value="{{c3_october}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="Field" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Field</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One control with its label above it, an optional marker, a hint and an error, wired together.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Label, hint and the optional marker</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Invoice email" hint="Invoices and receipts go here.">
+<x-import component-from-global-scope="Jiffi.TextInput" type="email" autocomplete="email" placeholder="[name]@example.com"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Purchase order" optional="{{c4_yes}}">
+<x-import component-from-global-scope="Jiffi.TextInput" id="purchase-order" placeholder="[PO-1042]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Legal name" required="{{c4_yes}}" hint="As it appears on the [business] registration.">
+<x-import component-from-global-scope="Jiffi.TextInput" autocomplete="organization"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Error, read-only and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="ABN" error="Enter an ABN with 11 digits">
+<x-import component-from-global-scope="Jiffi.TextInput" inputmode="numeric" default-value="51 824 753"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Payroll ID" hint="Set in [payroll system]. Change it there.">
+<x-import component-from-global-scope="Jiffi.TextInput" readonly="{{c4_yes}}" default-value="[PR-20391]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Cost centre" hint="Only finance can change this.">
+<x-import component-from-global-scope="Jiffi.TextInput" disabled="{{c4_yes}}" default-value="[Operations]"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Any control, found inside its wrapper</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Category" hint="Sets the account it posts to.">
+<x-import component-from-global-scope="Jiffi.Select" placeholder="Choose a [category]" options="{{c4_categories}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Quantity" hint="From 1 to 99.">
+<x-import component-from-global-scope="Jiffi.NumberInput" min="{{c4_one}}" max="{{c4_ninetyNine}}" default-value="{{c4_three}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Reference" hint="Plain markup, wired by the Field." required="{{c4_yes}}">
+<div data-plain=""><input class="h-9 w-full min-w-0 rounded-control border border-line-control bg-surface px-3 type-body text-text placeholder:text-text-subtle focus-visible:border-focus focus-visible:shadow-[0_0_0_1px_var(--focus)] focus-visible:outline-hidden" placeholder="[INV-0042]"></div>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Checked when the person leaves the field</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Mobile" hint="10 digits, starting 04." error="{{c4_mobileError}}">
+<x-import component-from-global-scope="Jiffi.TextInput" type="tel" inputmode="numeric" autocomplete="tel" on-blur="{{c4_checkMobile}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Postcode">
+<x-import component-from-global-scope="Jiffi.TextInput" inputmode="numeric" autocomplete="postal-code"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="FileDrop" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">FileDrop</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A drop zone with a real button, so keyboard, screen-reader and touch users never depend on dragging.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Several files, and one</h3><div style="display: block;"><div style="display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop the [bank statements] here" description="CSV or XLSX, up to 20 MB each" accept=".csv,.xlsx" multiple="{{c5_yes}}" on-files="{{c5_addStatements}}"></x-import>
+<p data-added="" style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; color: var(--text-muted);">{{c5_added}}</p>
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop the signed [contract] here" description="PDF, up to 10 MB" accept=".pdf" max-size="{{c5_tenMB}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Dragged over, an error, and narrow</h3><div style="display: block;"><div style="display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px 24px; width: 100%;">
+<div style="display: grid; gap: 16px;">
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop the [bank statements] here" description="CSV or XLSX, up to 20 MB each" accept=".csv,.xlsx" multiple="{{c5_yes}}" drag-over="{{c5_yes}}"></x-import>
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop the [bank statements] here" description="CSV or XLSX, up to 20 MB each" accept=".csv,.xlsx" multiple="{{c5_yes}}" error="[march-statement].csv is 24 MB. Split it by month, or export it without attachments."></x-import>
+</div>
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop a [receipt] here" description="JPG, PNG or PDF" accept="image/jpeg,image/png,.pdf" browse-label="Choose a receipt"></x-import>
+</div></div></div>
+</section>
+<section data-board-section="FileList" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">FileList</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The files after a drop: each with its name, size, progress and a way to remove it. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Uploading, uploaded, failed and waiting</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.FileList" files="{{c6_files}}" on-remove="{{c6_removeFile}}" on-retry="{{c6_retryFile}}" label="Bank statements"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under a FileDrop, 360px wide, with a long name and an unknown length</h3><div style="display: block;"><div style="display: grid; gap: 12px; width: 360px;">
+<x-import component-from-global-scope="Jiffi.FileDrop" title="Drop [delivery photos] here" description="JPG, PNG or PDF, up to 20 MB each" accept="image/jpeg,image/png,.pdf" multiple="{{c6_yes}}"></x-import>
+<x-import component-from-global-scope="Jiffi.FileList" files="{{c6_narrowFiles}}" on-remove="{{c6_removeNarrow}}" on-retry="{{c6_retryNarrow}}" label="Delivery photos"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.FileList" files="{{c6_none}}" empty="No statements added yet. Drop them above." style="display: block; width: 360px;"></x-import></div></div>
+</section>
+<section data-board-section="MultiSelect" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">MultiSelect</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Several options, shown as removable tokens: assignees, categories, people to invite. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Tokens, colours, and empty</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Assignees" hint="Everyone here gets a reminder.">
+<x-import component-from-global-scope="Jiffi.MultiSelect" default-value="{{c7_assigned}}" name="assignees" options="{{c7_people}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Categories">
+<x-import component-from-global-scope="Jiffi.MultiSelect" default-value="{{c7_picked}}" options="{{c7_categories}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Invite">
+<x-import component-from-global-scope="Jiffi.MultiSelect" placeholder="Type a name" options="{{c7_people}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes, many tokens, invalid and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Teams">
+<x-import component-from-global-scope="Jiffi.MultiSelect" size="sm" default-value="{{c7_teams}}" options="{{c7_teamOptions}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Topics" hint="Wraps onto new lines as it grows.">
+<x-import component-from-global-scope="Jiffi.MultiSelect" default-value="{{c7_topics}}" options="{{c7_topicOptions}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Reviewers">
+<x-import component-from-global-scope="Jiffi.MultiSelect" size="lg" placeholder="Type a name" options="{{c7_people}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Approvers" error="Choose at least one approver">
+<x-import component-from-global-scope="Jiffi.MultiSelect" placeholder="Type a name" options="{{c7_people}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Locations" hint="Set by the account owner.">
+<x-import component-from-global-scope="Jiffi.MultiSelect" disabled="{{c7_yes}}" default-value="{{c7_locations}}" options="{{c7_locationOptions}}"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn open for a design</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: 100%; height: 300px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Owners">
+<x-import component-from-global-scope="Jiffi.MultiSelect" open="{{c7_yes}}" default-value="{{c7_assigned}}" options="{{c7_people}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Watchers">
+<x-import component-from-global-scope="Jiffi.MultiSelect" open="{{c7_yes}}" query="ha" default-value="{{c7_watching}}" options="{{c7_people}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":7379}}'>
+class Component extends DCLogic {
+  state = {"c1":{"found":[]},"c4":{"mobileError":""},"c5":{"added":"No statements added yet."},"c6":{"files":[{"id":"march","name":"[march-statement].csv","size":2516582.4,"status":"uploading","progress":45},{"id":"february","name":"[february-statement].csv","size":1992294.4,"status":"done"},{"id":"january","name":"[january-statement].csv","size":3250585.6,"status":"failed","error":"The connection dropped. Retry, or remove the file and choose it again."},{"id":"receipts","name":"[receipts-q3].pdf","size":839680,"status":"queued"}],"narrowFiles":[{"id":"photo","name":"[delivery-docket-2026-10-27-front-and-back].jpg","size":4404019.2,"status":"uploading","progress":70},{"id":"scan","name":"[signed-contract].pdf","size":655360,"status":"failed","error":"The file is 24 MB. Split it, or export it without images."},{"id":"notes","name":"[site-notes].pdf","status":"uploading"}]}};
+  renderVals() {
+    const vals = Object.assign({"c0_yes":true,"c1_suppliers":["[Alpine Linen Hire]","[Bayside Seafood]","[Blue Gum Dairy]","[Coastal Cleaning Co]","[Corner Store Wholesale]","[Eastside Butchers]","[Fernvale Eggs]","[Golden Crust Flour]","[Harbour Street Bakery]","[Harbourside Produce]","[Hart and Sons Meats]","[Ironbark Coffee]","[Kingfisher Packaging]","[Lighthouse Beverages]","[Marlow Gas and Electric]","[Northern Rivers Fruit]","[Paperbark Print]","[Redgum Firewood]","[Saltbush Spices]","[Wattle Waste Services]"],"c1_categories":["Travel","Meals","Equipment","Software","Stock","Repairs","Rent","Utilities","Insurance","Training","Subscriptions","Fuel","Uniforms","Cleaning","Marketing","Bank fees"],"c1_people":[{"value":"amira","label":"[Amira Haddad]","description":"Kitchen lead","icon":"User"},{"value":"ben","label":"[Ben Okafor]","description":"Front of house","icon":"User"},{"value":"harriet","label":"[Harriet Lee]","description":"Finance","icon":"User"},{"value":"hamish","label":"[Hamish Grant]","description":"Owner","icon":"User"},{"value":"priya","label":"[Priya Raman]","description":"Deliveries","icon":"User","disabled":true}],"c1_regions":["Metro","Regional","Remote"],"c1_teams":["Kitchen","Front of house","Deliveries","Office"],"c1_yes":true,"c1_no":false,"c1_none":[],"c2_yes":true,"c3_october":{"from":"2026-10-01","to":"2026-10-31"},"c3_arriving":{"from":"2026-11-03"},"c3_quarter":{"from":"2026-07-01","to":"2026-09-30"},"c3_presets":[{"label":"This month","from":"2026-10-01","to":"2026-10-31"},{"label":"Last month","from":"2026-09-01","to":"2026-09-30"},{"label":"Last 30 days","from":"2026-09-28","to":"2026-10-27"},{"label":"This quarter","from":"2026-10-01","to":"2026-12-31"},{"label":"Last financial year","from":"2025-07-01","to":"2026-06-30"}],"c3_week":{"from":"2026-10-26","to":"2026-11-01"},"c3_promo":{"from":"2026-11-10","to":"2026-11-30"},"c3_yes":true,"c4_yes":true,"c4_categories":["Travel","Meals","Equipment","Software"],"c4_one":1,"c4_ninetyNine":99,"c4_three":3,"c5_yes":true,"c5_tenMB":10485760,"c6_yes":true,"c6_none":[],"c7_people":[{"value":"amira","label":"[Amira Haddad]","description":"Kitchen lead"},{"value":"ben","label":"[Ben Okafor]","description":"Front of house"},{"value":"chloe","label":"[Chloe Martin]","description":"Front of house"},{"value":"harriet","label":"[Harriet Lee]","description":"Finance"},{"value":"hamish","label":"[Hamish Grant]","description":"Owner"},{"value":"jun","label":"[Jun Park]","description":"Deliveries"},{"value":"lena","label":"[Lena Novak]","description":"Kitchen"},{"value":"priya","label":"[Priya Raman]","description":"On leave until [3 November]","disabled":true},{"value":"tom","label":"[Tom Walsh]","description":"Kitchen"}],"c7_categories":[{"value":"travel","label":"Travel","color":1},{"value":"meals","label":"Meals","color":2},{"value":"equipment","label":"Equipment","color":3},{"value":"software","label":"Software","color":4},{"value":"stock","label":"Stock","color":5},{"value":"repairs","label":"Repairs","color":6}],"c7_assigned":["amira","harriet"],"c7_picked":["travel","software","stock"],"c7_teams":["Kitchen"],"c7_teamOptions":["Kitchen","Front of house","Deliveries"],"c7_topics":["Rosters","Payroll","Leave","Stock","Suppliers","Training"],"c7_topicOptions":["Rosters","Payroll","Leave","Stock","Suppliers","Invoices","Training","Safety","Maintenance","Events"],"c7_locations":["[Fitzroy]","[Brunswick]"],"c7_locationOptions":["[Fitzroy]","[Brunswick]","[Carlton]"],"c7_yes":true,"c7_watching":["harriet"]}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c1", (self) => ({ found: self.state.found, clearClients: () => self.setState({ found: [] }), findClients: (text) => setTimeout(() => self.setState({ found: text.trim() ? ["[Andy Moreau]","[Anika Shah]","[Brandon Lee]","[Danielle Ford]","[Evan Brooks]","[Hannah Kim]","[Ian Walsh]","[Joanna Pike]","[Mandy Cole]","[Nathan Price]","[Olivia Grant]","[Priya Nair]","[Rosa Diaz]","[Sam Okafor]","[Uma Patel]","[Victor Hale]"].filter((c) => c.toLowerCase().includes(text.trim().toLowerCase())).slice(0, 5) : [] }), 120) }));
+    scoped("c4", (self) => ({ mobileError: self.state.mobileError, checkMobile: (event) => self.setState({ mobileError: /^04\d{8}$/.test(event.target.value.replace(/\s/g, "")) ? "" : "Enter a mobile number with 10 digits, starting 04" }) }));
+    scoped("c5", (self) => ({ added: self.state.added, addStatements: (files) => self.setState({ added: "Added " + files.map((f) => f.name).join(", ") }) }));
+    scoped("c6", (self) => ({ files: self.state.files, narrowFiles: self.state.narrowFiles, removeFile: (id) => self.setState({ files: self.state.files.filter((f) => f.id !== id) }), retryFile: (id) => self.setState({ files: self.state.files.map((f) => (f.id === id ? Object.assign({}, f, { status: "uploading", progress: 0, error: undefined }) : f)) }), removeNarrow: (id) => self.setState({ narrowFiles: self.state.narrowFiles.filter((f) => f.id !== id) }), retryNarrow: (id) => self.setState({ narrowFiles: self.state.narrowFiles.map((f) => (f.id === id ? Object.assign({}, f, { status: "uploading", progress: 0, error: undefined }) : f)) }) }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

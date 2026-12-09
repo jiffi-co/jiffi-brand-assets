@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: data, 3 of 5</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: data</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 3 of 5</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="List" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">List</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A column of ListRows: records on phones, inboxes, queues, and the left pane of list and detail.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Boxed and divided, the default</h3><div style="display: block;"><div class="max-w-xl"><x-import component-from-global-scope="Jiffi.List" items="{{c0_inbox}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Inside a card, the card is the box</h3><div style="display: block;"><div class="max-w-md"><x-import component-from-global-scope="Jiffi.Card" title="Waiting on you" description="Oldest first." flush="{{c0_yes}}"><x-import component-from-global-scope="Jiffi.List" items="{{c0_waiting}}"></x-import></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Unboxed, in a pane</h3><div style="display: block;"><div class="max-w-md"><x-import component-from-global-scope="Jiffi.List" items="{{c0_notes}}" boxed="{{c0_no}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading</h3><div style="display: block;"><div class="flex max-w-3xl flex-wrap items-start gap-6"><div class="w-80"><x-import component-from-global-scope="Jiffi.List" loading="{{c0_yes}}"></x-import></div><div class="w-80"><x-import component-from-global-scope="Jiffi.List" loading="{{c0_yes}}" loading-leading="avatar"></x-import></div></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty</h3><div style="display: block;"><div class="max-w-md"><x-import component-from-global-scope="Jiffi.List" items="{{c0_none}}" empty="Nothing is waiting on you."></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Could not load</h3><div style="display: block;"><div class="max-w-md"><x-import component-from-global-scope="Jiffi.List" items="{{c0_none}}" error="{{c0_down}}" on-retry="{{c0_retry}}"></x-import></div>
+<p data-slot="example-status" class="type-meta text-text-muted">{{c0_retriedLine}}</p></div></div>
+</section>
+<section data-board-section="ListRow" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">ListRow</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One record in a List: a lead, a bold title, a meta line, and a trailing badge, value or chevron.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Lead, title, meta, and a badge, a value or a chevron</h3><div style="display: block;"><div class="max-w-xl"><x-import component-from-global-scope="Jiffi.List" items="{{c1_anatomy}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The open row, beside its record</h3><div style="display: block;"><div style="width: 520px"><x-import component-from-global-scope="Jiffi.List" items="{{c1_queue}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a wide list, long text is cut and shows in full on hover and focus</h3><div style="display: block;"><div style="width: 520px"><x-import component-from-global-scope="Jiffi.List" items="{{c1_long}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 480px of list it wraps, and the badge moves under the text</h3><div style="display: block;"><div style="width: 360px"><x-import component-from-global-scope="Jiffi.List" items="{{c1_long}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">An action at the end stays pressable</h3><div style="display: block;"><div class="max-w-xl"><x-import component-from-global-scope="Jiffi.List" items="{{c1_withAction}}"></x-import></div>
+<p data-slot="example-status" class="type-meta text-text-muted">{{c1_approvedLine}}</p></div></div>
+</section>
+<section data-board-section="MetricCard" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">MetricCard</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A headline figure: its label, the value, a delta with its comparison, an optional trend and a footnote.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A row of figures</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Net revenue" value="{{c2_revenue}}" format="compact-currency" delta="{{c2_d62}}" context="vs last month" trend="{{c2_revenueTrend}}" trend-label="Up most weeks since [April]" hint="Paid invoices less refunds and credit notes, before GST." footnote="Excludes invoices still in draft."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Overdue invoices" value="{{c2_overdue}}" format="compact-currency" delta="{{c2_dm12}}" good-when="down" context="vs last month" footnote="Unpaid 30 days or more after the due date."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Collected on time" value="{{c2_rate}}" format="percent" delta="{{c2_d18}}" delta-format="points" context="vs last quarter" footnote="Paid by the due date, this quarter."></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One hero in a row</h3><div style="display: block;"><div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Hours worked this week" value="{{c2_hours}}" format="hours" hero="{{c2_yes}}" delta="{{c2_d4}}" context="vs last week" trend="{{c2_hoursTrend}}" trend-label="Steady across the last eight weeks" footnote="Approved timesheets only."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Overtime" value="{{c2_overtime}}" format="hours" delta="{{c2_dm9}}" good-when="down" context="vs last week"></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Shifts with nobody" value="{{c2_gaps}}" delta="{{c2_zero}}" good-when="down" context="vs last week"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, unavailable, and no data</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Net revenue" state="loading" format="compact-currency"></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Cash in the bank" state="unavailable" unavailable-text="[Bank feed] is not responding. Last answered at 9:42 am."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Jobs this week" state="unavailable" unavailable-label="Not synced" unavailable-text="[Scheduling system] has not answered since 9:15 am."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Refunds this month" value="{{c2_nothing}}" format="currency" footnote="No refunds have synced from [the payments system] yet."></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A figure in words, and a number given as text</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Sites trading now" value="7 of 8" context="vs yesterday" footnote="[Northside] closed for a refit."></x-import>
+<x-import component-from-global-scope="Jiffi.MetricCard" label="Orders today" value="1240" delta="{{c2_d3}}" context="vs yesterday"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The hint open, for a design</h3><div style="display: block;"><div style="padding-top: 72px; width: 300px;"><x-import component-from-global-scope="Jiffi.MetricCard" label="Net revenue" value="{{c2_revenue}}" format="compact-currency" delta="{{c2_d62}}" context="vs last month" hint="Paid invoices less refunds and credit notes, before GST." hint-open="{{c2_yes}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a narrow card the figure shrinks</h3><div style="display: block;"><div style="width: 184px;"><x-import component-from-global-scope="Jiffi.MetricCard" label="Overdue invoices" value="{{c2_overdue}}" format="compact-currency" delta="{{c2_dm12}}" good-when="down" context="vs last month"></x-import></div></div></div>
+</section>
+<section data-board-section="Pagination" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Pagination</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The footer of a long table: where you are, in words, with previous and next.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a table footer</h3><div style="display: block;"><div class="max-w-2xl rounded-md border border-line bg-surface-subtle px-4 py-3"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_tablePage}}" total="{{c3_t312}}" on-page="{{c3_setTablePage}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The last page</h3><div style="display: block;"><div class="max-w-2xl"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_p125}}" total="{{c3_t3120}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Everything on one page</h3><div style="display: block;"><div class="max-w-2xl"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_p1}}" total="{{c3_t7}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">No results</h3><div style="display: block;"><div class="max-w-2xl"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_p1}}" total="{{c3_t0}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A search that finds nothing</h3><div style="display: block;"><div class="max-w-2xl"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_p1}}" total="{{c3_t0}}" empty="No jobs match “boiler”"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow footer</h3><div style="display: block;"><div style="width: 260px"><x-import component-from-global-scope="Jiffi.Pagination" page="{{c3_p2}}" total="{{c3_t3120}}"></x-import></div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":5944}}'>
+class Component extends DCLogic {
+  state = {"c0":{"retried":0},"c1":{"approved":""},"c3":{"page":1}};
+  renderVals() {
+    const vals = Object.assign({"c0_inbox":[{"id":"1","avatar":"[Priya Nair]","title":"[Priya Nair]","meta":"Timesheet for [3 to 9 June] · [38.5 h]","badge":{"label":"Needs you","tone":"highlight"},"href":"#inbox-1","unread":true},{"id":"2","avatar":"[Marcus Chen]","title":"[Marcus Chen]","meta":"Leave from [14 July] · [3] days","badge":{"label":"Needs you","tone":"highlight"},"href":"#inbox-2"},{"id":"3","icon":"Receipt","title":"Invoice [1042]","meta":"[Harbour Physio] · due [Friday]","trailing":"[$4,280.00]","href":"#inbox-3"},{"id":"4","icon":"Receipt","title":"Invoice [1039]","meta":"[Coastal Dental] · paid [2 June]","badge":{"label":"Paid","tone":"success"},"href":"#inbox-4"}],"c0_waiting":[{"id":"w1","avatar":"[Priya Nair]","title":"[Priya Nair]","meta":"Timesheet · waiting [2] days","badge":{"label":"Needs you","tone":"highlight"},"href":"#waiting-1"},{"id":"w2","avatar":"[Ana Silva]","title":"[Ana Silva]","meta":"Expense claim · [$86.40]","badge":{"label":"Needs you","tone":"highlight"},"href":"#waiting-2"},{"id":"w3","icon":"CalendarClock","title":"Tomorrow's roster","meta":"[2] shifts have nobody on them","chevron":true,"href":"#waiting-3"}],"c0_yes":true,"c0_notes":[{"id":"n1","icon":"Info","title":"Pay day moves to [Wednesday]","meta":"The bank is closed on [Thursday 25 April]."},{"id":"n2","icon":"ShieldCheck","title":"Two-step sign in is on","meta":"Turned on by [Sam Lee] on [3 June]."}],"c0_no":false,"c0_none":[],"c0_down":{"title":"We couldn't load your queue.","description":"[Payroll system] is not responding. The rest of this page still works."},"c1_anatomy":[{"id":"t1","avatar":"[Priya Nair]","title":"[Priya Nair]","meta":"Timesheet for [3 to 9 June] · [38.5 h]","badge":{"label":"Needs you","tone":"highlight"},"unread":true,"href":"#timesheet-priya"},{"id":"i1","icon":"Receipt","title":"Invoice [1042]","meta":"[Harbour Physio] · due [Friday]","trailing":"[$4,280.00]","chevron":true,"href":"#invoice-1042"},{"id":"l1","avatar":"[Sam Lee]","title":"[Sam Lee]","meta":"Leave from [14 July] · [3] days","badge":{"label":"Approved","tone":"success"},"href":"#leave-sam"},{"id":"n1","icon":"Bell","title":"Payroll closes on [Thursday]","meta":"Anything approved after 5 pm goes in the next pay run."}],"c1_queue":[{"id":"q1","avatar":"[Priya Nair]","title":"[Priya Nair]","meta":"Timesheet · [38.5 h] · waiting [2] days","badge":{"label":"Needs you","tone":"highlight"},"href":"#queue-priya"},{"id":"q2","avatar":"[Marcus Chen]","title":"[Marcus Chen]","meta":"Timesheet · [41 h] · [3 h] overtime","badge":{"label":"Overtime","tone":"warning"},"href":"#queue-marcus","selected":true},{"id":"q3","avatar":"[Ana Silva]","title":"[Ana Silva]","meta":"Timesheet · [36 h]","badge":{"label":"Ready","tone":"info"},"href":"#queue-ana"}],"c1_long":[{"id":"s1","icon":"FileText","title":"Superannuation guarantee statement for [Harbour Physio Pty Ltd], [April to June]","meta":"Lodged by [Sam Lee] · due [28 July] · [12] staff","badge":{"label":"Needs approval","tone":"highlight"},"href":"#statement-1"},{"id":"s2","icon":"FileText","title":"BAS for [April to June]","meta":"Drafted by the assistant · [3] questions","badge":{"label":"Draft","tone":"ai"},"href":"#statement-2"},{"id":"s4","icon":"Receipt","title":"Invoice [1047] for [Bayside Dental]","meta":"Sent [4 June] · due [30 June]","trailing":"[$880.00]","href":"#statement-4"},{"id":"s3","icon":"Receipt","title":"Invoice [1046] for [Hillcrest Pharmacy]","meta":"Sent [3 June] · due [28 June]","badge":{"label":"Waiting on finance approval","tone":"warning"},"trailing":"[$12,640.75]","chevron":true,"href":"#statement-3"}],"c2_revenue":18240,"c2_revenueTrend":[12.1,13.4,12.8,14.9,15.2,16.8,16.1,17.2,18.24],"c2_d62":6.2,"c2_overdue":4310,"c2_dm12":-12,"c2_rate":87.5,"c2_d18":1.8,"c2_hours":1284.5,"c2_yes":true,"c2_d4":4.1,"c2_hoursTrend":[1198,1240,1222,1263,1251,null,1270,1284.5],"c2_overtime":46.25,"c2_dm9":-9.4,"c2_gaps":3,"c2_zero":0,"c2_nothing":null,"c2_d3":3.2,"c3_t312":312,"c3_p125":125,"c3_t3120":3120,"c3_p1":1,"c3_t7":7,"c3_t0":0,"c3_p2":2}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ retry: () => self.setState({ retried: self.state.retried + 1 }),
+  retriedLine: self.state.retried ? "Tried again " + self.state.retried + (self.state.retried === 1 ? " time." : " times.") : "Not tried again yet." }));
+    scoped("c1", (self) => ({ withAction: [
+    {
+      id: "a1",
+      avatar: "[Priya Nair]",
+      title: "[Priya Nair]",
+      meta: "Timesheet for [3 to 9 June] · [38.5 h]",
+      href: "#approve-priya",
+      action: window.React.createElement(window.Jiffi.Button, { size: "sm", icon: "Check", onClick: () => self.setState({ approved: "[Priya Nair]" }) }, "Approve"),
+    },
+    { id: "a2", avatar: "[Ana Silva]", title: "[Ana Silva]", meta: "Timesheet for [3 to 9 June] · [36 h]", href: "#approve-ana", badge: { label: "Approved", tone: "success" } },
+  ],
+  approvedLine: self.state.approved ? "Approved " + self.state.approved + "." : "Nothing approved yet." }));
+    scoped("c3", (self) => ({ tablePage: self.state.page,
+  setTablePage: (page) => self.setState({ page }) }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

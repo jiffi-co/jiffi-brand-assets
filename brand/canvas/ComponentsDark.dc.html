@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<!--
+  Specification sheet, generated from the resolved system.
+-->
+<x-dc>
+<helmet>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Simula:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=Satoshi:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap">
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+    body {
+      background: #111111;
+      color: #ECECF0;
+      font-family: 'Satoshi', system-ui, sans-serif;
+      font-synthesis: none;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet { padding: 56px 56px 72px; display: flex; flex-direction: column; gap: 48px; }
+    .sheet__head { display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #ECECF0; padding-bottom: 14px; }
+    .sheet__title { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+    .sheet__sub { color: #B3B4BA; font-size: 13px; max-width: 62ch; margin: 0; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #B3B4BA;
+    }
+    .block { display: flex; flex-direction: column; gap: 18px; }
+    .block__title { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #3B3B3E; padding-bottom: 8px; }
+    .block__title h2 { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+    .block__note { color: #B3B4BA; font-size: 12px; max-width: 70ch; margin: 0; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .grid { display: grid; gap: 2px; }
+
+  </style>
+</helmet>
+<div class="sheet">
+  <div class="sheet__head">
+    <span class="eyebrow">Jiffi / components, dark</span>
+    <h1 class="sheet__title">Components and states</h1>
+    <p class="sheet__sub">Every control is drawn in every state it can reach. A component documented only at rest is a component nobody can build, and the states are where a design system either holds together or does not.</p>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Buttons</h2><span class="eyebrow">3 emphases, 6 states</span></div>
+    <p class="block__note">The primary fill is the brand colour itself: a white label on it reaches Lc -107.04, comfortably past the Lc 60 a button label needs, so nothing had to be adjusted.</p>
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <span class="eyebrow" style="width: 90px; flex: none;">primary</span>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #0F063C; color: #FFFFFF; border: 1px solid transparent;">Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">rest</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #150F44; color: #FFFFFF; border: 1px solid transparent;">Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">hover</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #150F44; color: #FFFFFF; border: 1px solid transparent; transform: translateY(1px);">Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">active</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #0F063C; color: #FFFFFF; border: 1px solid transparent; outline: 2px solid #A9AFE8; outline-offset: 2px;">Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">focus</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #222223; color: #616266; border: 1px solid transparent; cursor: not-allowed;">Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">disabled</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span role="button" aria-busy="true" style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #0F063C; color: #FFFFFF; border: 1px solid transparent; cursor: progress;"><span style="width: 13px; height: 13px; flex: none; border-radius: 9999px; border: 2px solid #FFFFFF; border-top-color: transparent; opacity: .85; display: inline-block;"></span>Get started</span><span class="mono" style="font-size: 10px; opacity: 0.55;">loading</span></div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <span class="eyebrow" style="width: 90px; flex: none;">secondary</span>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #191919; color: #ECECF0; border: 1px solid #4A4A4D;">Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">rest</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #2A2A2B; color: #ECECF0; border: 1px solid #616266;">Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">hover</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #323234; color: #ECECF0; border: 1px solid #616266; transform: translateY(1px);">Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">active</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #191919; color: #ECECF0; border: 1px solid #4A4A4D; outline: 2px solid #A9AFE8; outline-offset: 2px;">Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">focus</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #191919; color: #616266; border: 1px solid #3B3B3E; cursor: not-allowed;">Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">disabled</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span role="button" aria-busy="true" style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #191919; color: #B3B4BA; border: 1px solid #4A4A4D; cursor: progress;"><span style="width: 13px; height: 13px; flex: none; border-radius: 9999px; border: 2px solid #B3B4BA; border-top-color: transparent; opacity: .85; display: inline-block;"></span>Learn more</span><span class="mono" style="font-size: 10px; opacity: 0.55;">loading</span></div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <span class="eyebrow" style="width: 90px; flex: none;">quiet</span>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: transparent; color: #A9AFE8; border: 1px solid transparent;">Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">rest</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #20212C; color: #A9AFE8; border: 1px solid transparent;">Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">hover</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: #272937; color: #A9AFE8; border: 1px solid transparent;">Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">active</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: transparent; color: #A9AFE8; border: 1px solid transparent; outline: 2px solid #A9AFE8; outline-offset: 2px;">Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">focus</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: transparent; color: #616266; border: 1px solid transparent; cursor: not-allowed;">Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">disabled</span></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;"><span role="button" aria-busy="true" style="font-family: 'Satoshi', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1; padding: 0 16px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; background: transparent; color: #B3B4BA; border: 1px solid transparent; cursor: progress;"><span style="width: 13px; height: 13px; flex: none; border-radius: 9999px; border: 2px solid #B3B4BA; border-top-color: transparent; opacity: .85; display: inline-block;"></span>Skip</span><span class="mono" style="font-size: 10px; opacity: 0.55;">loading</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Fields</h2><span class="eyebrow">4 states</span></div>
+    <p class="block__note">Errors say what happened and what to do. They do not apologise, and they never say "invalid input".</p>
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;">
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <label style="font-size: 12px; font-weight: 500; color: #ECECF0;">Email address</label>
+        <div style="border: 1px solid #4A4A4D; background: #191919; border-radius: 6px; height: 40px; display: flex; align-items: center; padding: 0 12px; font-size: 14px; color: #ECECF0;">jane@example.com</div>
+        <span style="font-size: 11px; color: #B3B4BA;">We only use this to send your receipt.</span>
+        <span class="mono" style="font-size: 10px; opacity: 0.55;">rest</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <label style="font-size: 12px; font-weight: 500; color: #ECECF0;">Email address</label>
+        <div style="border: 1px solid #A9AFE8; background: #191919; outline: 2px solid #A9AFE8; outline-offset: 1px; border-radius: 6px; height: 40px; display: flex; align-items: center; padding: 0 12px; font-size: 14px; color: #ECECF0;">jane@example.com</div>
+        <span style="font-size: 11px; color: #B3B4BA;">We only use this to send your receipt.</span>
+        <span class="mono" style="font-size: 10px; opacity: 0.55;">focus</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <label style="font-size: 12px; font-weight: 500; color: #ECECF0;">Email address</label>
+        <div style="border: 1px solid #643F3B; background: #191919; border-radius: 6px; height: 40px; display: flex; align-items: center; padding: 0 12px; font-size: 14px; color: #ECECF0;">jane.example.com</div>
+        <span style="font-size: 11px; color: #E4A198; display: inline-flex; align-items: center; gap: 5px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E4A198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L14.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>That address is missing an @ symbol.</span>
+        <span class="mono" style="font-size: 10px; opacity: 0.55;">error</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <label style="font-size: 12px; font-weight: 500; color: #616266;">Email address</label>
+        <div style="border: 1px solid #3B3B3E; background: #222223; border-radius: 6px; height: 40px; display: flex; align-items: center; padding: 0 12px; font-size: 14px; color: #616266;">jane@example.com</div>
+        <span style="font-size: 11px; color: #616266;">Sign in to change this.</span>
+        <span class="mono" style="font-size: 10px; opacity: 0.55;">disabled</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Waiting</h2><span class="eyebrow">the state everyone forgets</span></div>
+    <p class="block__note">Anything that fetches has a state between pressed and done. Show the shape of what is coming, not a spinner over an empty page: a skeleton keeps the layout still, so nothing jumps when the content lands. Never animate faster than 1.5s, and honour <span class="mono">prefers-reduced-motion</span> by holding the shapes still rather than removing them.</p>
+    <div style="display: flex; flex-direction: column; gap: 10px;" aria-busy="true">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="width: 34px; height: 34px; flex: none; border-radius: 6px; background: #222223;"></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 6px;">
+          <span style="height: 10px; width: 100%; border-radius: 4.5px; background: #222223;"></span>
+          <span style="height: 8px; width: 55%; border-radius: 4.5px; background: #222223; opacity: .7;"></span>
+        </span>
+        <span class="mono" style="font-size: 10px; color: #B3B4BA; flex: none;">aria-busy="true"</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="width: 34px; height: 34px; flex: none; border-radius: 6px; background: #222223;"></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 6px;">
+          <span style="height: 10px; width: 82%; border-radius: 4.5px; background: #222223;"></span>
+          <span style="height: 8px; width: 45%; border-radius: 4.5px; background: #222223; opacity: .7;"></span>
+        </span>
+        
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="width: 34px; height: 34px; flex: none; border-radius: 6px; background: #222223;"></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 6px;">
+          <span style="height: 10px; width: 64%; border-radius: 4.5px; background: #222223;"></span>
+          <span style="height: 8px; width: 35%; border-radius: 4.5px; background: #222223; opacity: .7;"></span>
+        </span>
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Status</h2><span class="eyebrow">icon plus word, always</span></div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
+      <div style="display: flex; align-items: flex-start; gap: 10px; background: #2B1F1D; border: 1px solid #643F3B; border-radius: 6px; padding: 12px 14px;">
+        <span style="flex: none; line-height: 0; padding-top: 1px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E4A198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L14.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></span>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <strong style="color: #E4A198; font-size: 13px;">Danger</strong>
+          <span style="color: #B3B4BA; font-size: 12px;">Carried by an icon and a word, never by colour alone.</span>
+        </div>
+      </div>
+      <div style="display: flex; align-items: flex-start; gap: 10px; background: #272118; border: 1px solid #5A4729; border-radius: 6px; padding: 12px 14px;">
+        <span style="flex: none; line-height: 0; padding-top: 1px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D1AE78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L14.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></span>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <strong style="color: #D1AE78; font-size: 13px;">Warning</strong>
+          <span style="color: #B3B4BA; font-size: 12px;">Carried by an icon and a word, never by colour alone.</span>
+        </div>
+      </div>
+      <div style="display: flex; align-items: flex-start; gap: 10px; background: #1C251D; border: 1px solid #37523A; border-radius: 6px; padding: 12px 14px;">
+        <span style="flex: none; line-height: 0; padding-top: 1px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#91C397" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <strong style="color: #91C397; font-size: 13px;">Success</strong>
+          <span style="color: #B3B4BA; font-size: 12px;">Carried by an icon and a word, never by colour alone.</span>
+        </div>
+      </div>
+      <div style="display: flex; align-items: flex-start; gap: 10px; background: #1B232B; border: 1px solid #324D65; border-radius: 6px; padding: 12px 14px;">
+        <span style="flex: none; line-height: 0; padding-top: 1px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#88BAE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <strong style="color: #88BAE5; font-size: 13px;">Info</strong>
+          <span style="color: #B3B4BA; font-size: 12px;">Carried by an icon and a word, never by colour alone.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Surface and elevation</h2><span class="eyebrow">5 levels</span></div>
+    <p class="block__note">Shadows are tinted with the brand hue at very low chroma. A pure black shadow over a coloured surface reads as dirt rather than depth.</p>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; padding: 8px 0 24px;">
+      <div style="width: 168px; background: #191919; border: 1px solid #3B3B3E; border-radius: 9px; box-shadow: none; padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+        <span class="eyebrow">none</span>
+        <span style="font-size: 11px; color: #B3B4BA; line-height: 1.4;">Flat. The default for most things</span>
+      </div>
+      <div style="width: 168px; background: #191919; border: 1px solid #3B3B3E; border-radius: 9px; box-shadow: 0 1px 2px rgb(23 24 45 / 0.06), 0 1px 1px rgb(23 24 45 / 0.04); padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+        <span class="eyebrow">sm</span>
+        <span style="font-size: 11px; color: #B3B4BA; line-height: 1.4;">A card that is merely not the page</span>
+      </div>
+      <div style="width: 168px; background: #191919; border: 1px solid #3B3B3E; border-radius: 9px; box-shadow: 0 2px 4px rgb(23 24 45 / 0.06), 0 4px 12px rgb(23 24 45 / 0.08); padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+        <span class="eyebrow">md</span>
+        <span style="font-size: 11px; color: #B3B4BA; line-height: 1.4;">Menus, popovers</span>
+      </div>
+      <div style="width: 168px; background: #191919; border: 1px solid #3B3B3E; border-radius: 9px; box-shadow: 0 4px 8px rgb(23 24 45 / 0.06), 0 12px 32px rgb(23 24 45 / 0.1); padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+        <span class="eyebrow">lg</span>
+        <span style="font-size: 11px; color: #B3B4BA; line-height: 1.4;">Dialogs</span>
+      </div>
+      <div style="width: 168px; background: #191919; border: 1px solid #3B3B3E; border-radius: 9px; box-shadow: 0 8px 16px rgb(23 24 45 / 0.08), 0 24px 64px rgb(23 24 45 / 0.12); padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+        <span class="eyebrow">xl</span>
+        <span style="font-size: 11px; color: #B3B4BA; line-height: 1.4;">One per screen, at most</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Radius and rhythm</h2><span class="eyebrow">soft</span></div>
+    <p class="block__note">The quiet default for product UI. A box nested inside another takes the outer radius minus the gap between them, or the inner corner looks too round.</p>
+    <div style="display: flex; gap: 14px; align-items: flex-end;">
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 0px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">none 0</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 3px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">xs 3</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 4.5px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">sm 4.5</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 6px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">md 6</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 9px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">lg 9</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 13.5px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">xl 13.5</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; align-items: center;">
+        <div style="width: 64px; height: 64px; background: #20212C; border: 1px solid #454766; border-radius: 21px;"></div>
+        <span class="mono" style="font-size: 10px; opacity: 0.6;">2xl 21</span>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+
+}
+</script>
+</body>
+</html>

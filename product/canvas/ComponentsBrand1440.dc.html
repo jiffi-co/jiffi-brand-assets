@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: brand</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: brand</h1>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Character" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Character</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The brand's character, marking a state: welcome, working, done, all caught up, nothing found, help.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The pack's poses</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><sc-if value="{{c0_hasCharacter}}"><div class="flex flex-wrap items-end gap-10">
+<div class="flex flex-col items-center gap-2"><x-import component-from-global-scope="Jiffi.Character" pose="welcome"></x-import><span class="type-meta text-text-muted">welcome</span></div>
+<div class="flex flex-col items-center gap-2"><x-import component-from-global-scope="Jiffi.Character" pose="working"></x-import><span class="type-meta text-text-muted">working</span></div>
+<div class="flex flex-col items-center gap-2"><x-import component-from-global-scope="Jiffi.Character" pose="done"></x-import><span class="type-meta text-text-muted">done</span></div>
+<div class="flex flex-col items-center gap-2"><x-import component-from-global-scope="Jiffi.Character" pose="nothing-found"></x-import><span class="type-meta text-text-muted">nothing-found</span></div>
+<div class="flex flex-col items-center gap-2"><x-import component-from-global-scope="Jiffi.Character" pose="help"></x-import><span class="type-meta text-text-muted">help, in one ink</span></div>
+</div></sc-if>
+<sc-if value="{{c0_noCharacter}}"><p class="type-body max-w-measure text-text-muted">{{c0_brandName}} has no character, so Character draws nothing, here or in the product. The words beside it carry each moment, as the examples below show.</p></sc-if></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In its moment</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex w-full max-w-md flex-col items-center gap-4 py-2 text-center">
+<x-import component-from-global-scope="Jiffi.Character" pose="nothing-found" size="{{c0_s120}}"></x-import>
+<div class="flex flex-col gap-1"><h2 class="type-heading-lg text-text-strong">No clients match [ruby]</h2><p class="type-body text-text-muted">Check the spelling, or clear the filters to see every client.</p></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Working, with its loop</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex items-center gap-4">
+<x-import component-from-global-scope="Jiffi.Character" pose="working" size="{{c0_s64}}" motion="{{c0_yes}}"></x-import>
+<div class="flex flex-col gap-0.5"><p class="type-label text-text-strong">Importing [1,204] timesheets from [the payroll system]</p><p class="type-meta text-text-muted">This usually takes about a minute. You can leave this page.</p></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A moment with no pose</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex items-center gap-4">
+<x-import component-from-global-scope="Jiffi.Character" pose="caught-up" size="{{c0_s64}}"></x-import>
+<div class="flex flex-col gap-0.5"><p class="type-label text-text-strong">All caught up</p><p class="type-meta text-text-muted">The pack has no pose for this moment, so the words carry it alone.</p></div>
+</div></div></div>
+</section>
+<section data-board-section="Logo" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Logo</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The brand's mark, from the master artwork: never set in type, never redrawn.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Renditions</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-stretch gap-4">
+<div class="flex flex-col items-start gap-3 rounded-md border border-line bg-surface p-5"><x-import component-from-global-scope="Jiffi.Logo"></x-import><span class="type-meta text-text-muted">auto, follows the theme</span></div>
+<div data-theme="light" class="flex flex-col items-start gap-3 rounded-md border border-line bg-surface p-5"><x-import component-from-global-scope="Jiffi.Logo" color="on-light"></x-import><span class="type-meta text-text-muted">on-light</span></div>
+<div data-theme="dark" class="dark flex flex-col items-start gap-3 rounded-md border border-line bg-surface p-5"><x-import component-from-global-scope="Jiffi.Logo" color="on-dark"></x-import><span class="type-meta text-text-muted">on-dark</span></div>
+<div class="flex flex-col items-start gap-3 rounded-md bg-brand p-5 text-on-brand"><x-import component-from-global-scope="Jiffi.Logo" color="ink"></x-import><span class="type-meta">ink, on the brand colour</span></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes and the minimum</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-end gap-10">
+<div class="flex flex-col items-start gap-2"><x-import component-from-global-scope="Jiffi.Logo" height="{{c1_h16}}"></x-import><span class="type-meta text-text-muted">16px, the minimum</span></div>
+<div class="flex flex-col items-start gap-2"><x-import component-from-global-scope="Jiffi.Logo" height="{{c1_h24}}"></x-import><span class="type-meta text-text-muted">24px, preferred</span></div>
+<div class="flex flex-col items-start gap-2"><x-import component-from-global-scope="Jiffi.Logo" height="{{c1_h40}}"></x-import><span class="type-meta text-text-muted">40px, sign-in</span></div>
+<div class="flex flex-col items-start gap-2"><x-import component-from-global-scope="Jiffi.Logo" height="{{c1_h10}}" id="logo-raised"></x-import><span class="type-meta text-text-muted">Asked for 10px, drawn at 16px</span></div>
+<div class="flex flex-col items-start gap-2"><x-import component-from-global-scope="Jiffi.Logo" mark="symbol" id="logo-symbol-own"></x-import><span class="type-meta text-text-muted">The symbol alone, at its own size</span></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Clear space</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex items-center gap-4">
+<div class="inline-flex rounded-xs bg-surface-sunken"><x-import component-from-global-scope="Jiffi.Logo" height="{{c1_h40}}" clearspace="{{c1_yes}}"></x-import></div>
+<span class="max-w-measure type-meta text-text-muted">A quarter of the logo's height on every side, kept by padding rather than inside the file</span>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the rail</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div data-rail-tile="" class="flex flex-col items-start gap-3 rounded-md bg-rail p-5"><x-import component-from-global-scope="Jiffi.Logo" color="rail"></x-import><span class="type-meta text-rail-muted">rail, follows the rail's tone</span></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Inside a link that names it</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><a href="#" aria-label="Product home" class="inline-flex rounded-xs"><x-import component-from-global-scope="Jiffi.Logo" title=""></x-import></a></div></div>
+</section>
+<section data-board-section="ProductLockup" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">ProductLockup</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The mark with the product's name, for the top of the rail, sign-in and product emails.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Inline and stacked</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-start gap-12">
+<x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]"></x-import>
+<x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]" layout="stacked" height="{{c2_h32}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">As one link</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]" href="#"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long name in the rail</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="w-60 rounded-lg border border-line bg-rail px-4 py-5"><x-import component-from-global-scope="Jiffi.ProductLockup" tone="rail" product="[Workforce planning and rostering]" href="#"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Ink, on a brand-coloured rail</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex rounded-lg bg-brand px-4 py-5 text-on-brand"><x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]" color="ink"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A product named for the brand: the mark alone</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.ProductLockup" product="{{c2_brandName}}" href="#"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-center gap-12">
+<x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]" height="{{c2_h16}}"></x-import>
+<x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]"></x-import>
+<x-import component-from-global-scope="Jiffi.ProductLockup" product="[Rosters]" height="{{c2_h32}}"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":2530}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_s120":120,"c0_s64":64,"c0_yes":true,"c1_h10":10,"c1_h16":16,"c1_h24":24,"c1_h40":40,"c1_yes":true,"c2_h32":32,"c2_h16":16}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ hasCharacter: Object.keys(window.Jiffi.BRAND.character?.poses ?? {}).length > 0,
+      noCharacter: !Object.keys(window.Jiffi.BRAND.character?.poses ?? {}).length,
+      brandName: window.Jiffi.BRAND.name }));
+    scoped("c2", (self) => ({ brandName: window.Jiffi.BRAND.name }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,4894 @@
+{
+  "meta": {
+    "builtBy": "brandi",
+    "spaceBase": 4,
+    "shape": "soft",
+    "shapeNote": "The quiet default for product UI.",
+    "motion": "restrained",
+    "motionNote": "Short, functional transitions. Nothing announces itself.",
+    "harmony": "explicit"
+  },
+  "palettes": {
+    "brand": {
+      "name": "brand",
+      "seed": "#0F063C",
+      "light": {
+        "name": "brand",
+        "mode": "light",
+        "seed": "#0F063C",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FCFCFF",
+            "oklch": "oklch(99.25% 0.0035 279.85)",
+            "L": 0.9925,
+            "C": 0.0035,
+            "h": 279.85
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#F7F8FF",
+            "oklch": "oklch(98% 0.0095 279.85)",
+            "L": 0.98,
+            "C": 0.0095,
+            "h": 279.85
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#F0F1FF",
+            "oklch": "oklch(96.2% 0.0182 279.85)",
+            "L": 0.962,
+            "C": 0.0182,
+            "h": 279.85
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#E8EBFE",
+            "oklch": "oklch(94.3% 0.0268 279.85)",
+            "L": 0.943,
+            "C": 0.0268,
+            "h": 279.85
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#E0E3FC",
+            "oklch": "oklch(92.1% 0.0345 279.85)",
+            "L": 0.921,
+            "C": 0.0345,
+            "h": 279.85
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#D6DAF9",
+            "oklch": "oklch(89.5% 0.0422 279.85)",
+            "L": 0.895,
+            "C": 0.0422,
+            "h": 279.85
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#CACEF3",
+            "oklch": "oklch(86% 0.0518 279.85)",
+            "L": 0.86,
+            "C": 0.0518,
+            "h": 279.85
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#B6BBEB",
+            "oklch": "oklch(80.5% 0.0672 279.85)",
+            "L": 0.805,
+            "C": 0.0672,
+            "h": 279.85
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#0F063C",
+            "oklch": "oklch(18.79% 0.096 279.85)",
+            "L": 0.1879,
+            "C": 0.096,
+            "h": 279.85
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#0A0033",
+            "oklch": "oklch(15.79% 0.0956 279.85)",
+            "L": 0.1579,
+            "C": 0.0956,
+            "h": 279.85
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#676B9F",
+            "oklch": "oklch(54.5% 0.0816 279.85)",
+            "L": 0.545,
+            "C": 0.0816,
+            "h": 279.85
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#2C2E46",
+            "oklch": "oklch(31% 0.0432 279.85)",
+            "L": 0.31,
+            "C": 0.0432,
+            "h": 279.85
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 18.89,
+          "apca": -107.04,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#0F063C",
+          "text": "#FFFFFF",
+          "lc": -107.04,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#0A0034",
+          "text": "#FFFFFF",
+          "lc": -107.32
+        },
+        "focusRing": {
+          "hex": "#0F063C",
+          "step": 9,
+          "ratio": 18.45
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#2C2E46",
+            "bg": "#FCFCFF",
+            "wcag": {
+              "ratio": 12.93,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 97.9,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#676B9F",
+            "bg": "#FCFCFF",
+            "wcag": {
+              "ratio": 4.91,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 73.02,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#B6BBEB",
+            "bg": "#FCFCFF",
+            "wcag": {
+              "ratio": 1.82,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 33.39,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#0F063C",
+            "bg": "#FCFCFF",
+            "wcag": {
+              "ratio": 18.45,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 103.25,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#0F063C",
+            "wcag": {
+              "ratio": 18.89,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -107.04,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#0F063C",
+            "bg": "#FCFCFF",
+            "wcag": {
+              "ratio": 18.45,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 103.25,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": []
+      },
+      "dark": {
+        "name": "brand",
+        "mode": "dark",
+        "seed": "#0F063C",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#111113",
+            "oklch": "oklch(17.8% 0.0048 279.85)",
+            "L": 0.178,
+            "C": 0.0048,
+            "h": 279.85
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#18191D",
+            "oklch": "oklch(21.3% 0.0096 279.85)",
+            "L": 0.213,
+            "C": 0.0096,
+            "h": 279.85
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#20212C",
+            "oklch": "oklch(25.3% 0.0192 279.85)",
+            "L": 0.253,
+            "C": 0.0192,
+            "h": 279.85
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#272937",
+            "oklch": "oklch(28.5% 0.0268 279.85)",
+            "L": 0.285,
+            "C": 0.0268,
+            "h": 279.85
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#2E3044",
+            "oklch": "oklch(31.7% 0.0345 279.85)",
+            "L": 0.317,
+            "C": 0.0345,
+            "h": 279.85
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#373951",
+            "oklch": "oklch(35.4% 0.0422 279.85)",
+            "L": 0.354,
+            "C": 0.0422,
+            "h": 279.85
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#454766",
+            "oklch": "oklch(41% 0.0518 279.85)",
+            "L": 0.41,
+            "C": 0.0518,
+            "h": 279.85
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#5B5E88",
+            "oklch": "oklch(49.7% 0.0672 279.85)",
+            "L": 0.497,
+            "C": 0.0672,
+            "h": 279.85
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#0F063C",
+            "oklch": "oklch(18.79% 0.096 279.85)",
+            "L": 0.1879,
+            "C": 0.096,
+            "h": 279.85
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#150D46",
+            "oklch": "oklch(21.79% 0.1008 279.85)",
+            "L": 0.2179,
+            "C": 0.1008,
+            "h": 279.85
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#A9AFE8",
+            "oklch": "oklch(77% 0.0816 279.85)",
+            "L": 0.77,
+            "C": 0.0816,
+            "h": 279.85
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#E9EBFF",
+            "oklch": "oklch(94.5% 0.0265 279.85)",
+            "L": 0.945,
+            "C": 0.0265,
+            "h": 279.85
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 18.89,
+          "apca": -107.04,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#0F063C",
+          "text": "#FFFFFF",
+          "lc": -107.04,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#150F44",
+          "text": "#FFFFFF",
+          "lc": -106.49
+        },
+        "focusRing": {
+          "hex": "#A9AFE8",
+          "step": 11,
+          "ratio": 8.97
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#E9EBFF",
+            "bg": "#111113",
+            "wcag": {
+              "ratio": 15.98,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.03,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#A9AFE8",
+            "bg": "#111113",
+            "wcag": {
+              "ratio": 8.97,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -60.58,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#5B5E88",
+            "bg": "#111113",
+            "wcag": {
+              "ratio": 3.05,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -20.56,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#0F063C",
+            "bg": "#111113",
+            "wcag": {
+              "ratio": 1,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 0,
+              "tier": "Lc <15",
+              "use": "not usable for anything a reader must perceive"
+            },
+            "verdict": "fail"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#0F063C",
+            "wcag": {
+              "ratio": 18.89,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -107.04,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#A9AFE8",
+            "bg": "#111113",
+            "wcag": {
+              "ratio": 8.97,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -60.58,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": [
+          "In dark mode the brand colour (#0F063C) has only 1.00:1 against the page background (#111113). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 11 for anything a reader must notice."
+        ]
+      }
+    },
+    "neutral": {
+      "name": "neutral",
+      "seed": "#121318",
+      "light": {
+        "name": "neutral",
+        "mode": "light",
+        "seed": "#121318",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FCFCFD",
+            "oklch": "oklch(99.25% 0.0005 279.85)",
+            "L": 0.9925,
+            "C": 0.0005,
+            "h": 279.85
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#F8F8F9",
+            "oklch": "oklch(98% 0.001 279.85)",
+            "L": 0.98,
+            "C": 0.001,
+            "h": 279.85
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#F2F2F4",
+            "oklch": "oklch(96.2% 0.002 279.85)",
+            "L": 0.962,
+            "C": 0.002,
+            "h": 279.85
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#ECECEE",
+            "oklch": "oklch(94.3% 0.0028 279.85)",
+            "L": 0.943,
+            "C": 0.0028,
+            "h": 279.85
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#E4E5E7",
+            "oklch": "oklch(92.1% 0.0036 279.85)",
+            "L": 0.921,
+            "C": 0.0036,
+            "h": 279.85
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#DCDCDF",
+            "oklch": "oklch(89.5% 0.0044 279.85)",
+            "L": 0.895,
+            "C": 0.0044,
+            "h": 279.85
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#D0D1D4",
+            "oklch": "oklch(86% 0.0054 279.85)",
+            "L": 0.86,
+            "C": 0.0054,
+            "h": 279.85
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#BEBFC4",
+            "oklch": "oklch(80.5% 0.0069 279.85)",
+            "L": 0.805,
+            "C": 0.0069,
+            "h": 279.85
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#121318",
+            "oklch": "oklch(18.79% 0.01 279.85)",
+            "L": 0.1879,
+            "C": 0.01,
+            "h": 279.85
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#0C0C11",
+            "oklch": "oklch(15.79% 0.0105 279.85)",
+            "L": 0.1579,
+            "C": 0.0105,
+            "h": 279.85
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#6F7075",
+            "oklch": "oklch(54.5% 0.0085 279.85)",
+            "L": 0.545,
+            "C": 0.0085,
+            "h": 279.85
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#303033",
+            "oklch": "oklch(31% 0.0045 279.85)",
+            "L": 0.31,
+            "C": 0.0045,
+            "h": 279.85
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 18.55,
+          "apca": -107.21,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#121318",
+          "text": "#FFFFFF",
+          "lc": -107.21,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#0C0C11",
+          "text": "#FFFFFF",
+          "lc": -107.64
+        },
+        "focusRing": {
+          "hex": "#121318",
+          "step": 9,
+          "ratio": 18.09
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#303033",
+            "bg": "#FCFCFD",
+            "wcag": {
+              "ratio": 12.83,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 97.74,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#6F7075",
+            "bg": "#FCFCFD",
+            "wcag": {
+              "ratio": 4.82,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.48,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#BEBFC4",
+            "bg": "#FCFCFD",
+            "wcag": {
+              "ratio": 1.79,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 32.69,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#121318",
+            "bg": "#FCFCFD",
+            "wcag": {
+              "ratio": 18.09,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 103.39,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#121318",
+            "wcag": {
+              "ratio": 18.55,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -107.21,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#121318",
+            "bg": "#FCFCFD",
+            "wcag": {
+              "ratio": 18.09,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 103.39,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": []
+      },
+      "dark": {
+        "name": "neutral",
+        "mode": "dark",
+        "seed": "#121318",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#111111",
+            "oklch": "oklch(17.8% 0.0005 279.85)",
+            "L": 0.178,
+            "C": 0.0005,
+            "h": 279.85
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#191919",
+            "oklch": "oklch(21.3% 0.001 279.85)",
+            "L": 0.213,
+            "C": 0.001,
+            "h": 279.85
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#222223",
+            "oklch": "oklch(25.3% 0.002 279.85)",
+            "L": 0.253,
+            "C": 0.002,
+            "h": 279.85
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#2A2A2B",
+            "oklch": "oklch(28.5% 0.0028 279.85)",
+            "L": 0.285,
+            "C": 0.0028,
+            "h": 279.85
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#323234",
+            "oklch": "oklch(31.7% 0.0036 279.85)",
+            "L": 0.317,
+            "C": 0.0036,
+            "h": 279.85
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#3B3B3E",
+            "oklch": "oklch(35.4% 0.0044 279.85)",
+            "L": 0.354,
+            "C": 0.0044,
+            "h": 279.85
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#4A4A4D",
+            "oklch": "oklch(41% 0.0054 279.85)",
+            "L": 0.41,
+            "C": 0.0054,
+            "h": 279.85
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#616266",
+            "oklch": "oklch(49.7% 0.0069 279.85)",
+            "L": 0.497,
+            "C": 0.0069,
+            "h": 279.85
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#121318",
+            "oklch": "oklch(18.79% 0.01 279.85)",
+            "L": 0.1879,
+            "C": 0.01,
+            "h": 279.85
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#191A1F",
+            "oklch": "oklch(21.79% 0.0105 279.85)",
+            "L": 0.2179,
+            "C": 0.0105,
+            "h": 279.85
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#B3B4BA",
+            "oklch": "oklch(77% 0.0085 279.85)",
+            "L": 0.77,
+            "C": 0.0085,
+            "h": 279.85
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#ECECF0",
+            "oklch": "oklch(94.5% 0.0045 279.85)",
+            "L": 0.945,
+            "C": 0.0045,
+            "h": 279.85
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 18.55,
+          "apca": -107.21,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#121318",
+          "text": "#FFFFFF",
+          "lc": -107.21,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#191A1F",
+          "text": "#FFFFFF",
+          "lc": -106.52
+        },
+        "focusRing": {
+          "hex": "#B3B4BA",
+          "step": 11,
+          "ratio": 9.13
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#ECECF0",
+            "bg": "#111111",
+            "wcag": {
+              "ratio": 16.03,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.16,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#B3B4BA",
+            "bg": "#111111",
+            "wcag": {
+              "ratio": 9.13,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -61.4,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#616266",
+            "bg": "#111111",
+            "wcag": {
+              "ratio": 3.1,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -20.89,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#121318",
+            "bg": "#111111",
+            "wcag": {
+              "ratio": 1.02,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 0,
+              "tier": "Lc <15",
+              "use": "not usable for anything a reader must perceive"
+            },
+            "verdict": "fail"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#121318",
+            "wcag": {
+              "ratio": 18.55,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -107.21,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#B3B4BA",
+            "bg": "#111111",
+            "wcag": {
+              "ratio": 9.13,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -61.4,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": [
+          "In dark mode the brand colour (#121318) has only 1.02:1 against the page background (#111111). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 11 for anything a reader must notice."
+        ]
+      }
+    },
+    "accent1": {
+      "name": "accent1",
+      "seed": "#599CFF",
+      "light": {
+        "name": "accent1",
+        "mode": "light",
+        "seed": "#599CFF",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FBFDFF",
+            "oklch": "oklch(99.25% 0.0035 258.09)",
+            "L": 0.9925,
+            "C": 0.0035,
+            "h": 258.09
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#F5F9FF",
+            "oklch": "oklch(98% 0.0094 258.09)",
+            "L": 0.98,
+            "C": 0.0094,
+            "h": 258.09
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#EBF3FF",
+            "oklch": "oklch(96.2% 0.018 258.09)",
+            "L": 0.962,
+            "C": 0.018,
+            "h": 258.09
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#E1EDFF",
+            "oklch": "oklch(94.3% 0.0273 258.09)",
+            "L": 0.943,
+            "C": 0.0273,
+            "h": 258.09
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#D6E6FF",
+            "oklch": "oklch(92.1% 0.0382 258.09)",
+            "L": 0.921,
+            "C": 0.0382,
+            "h": 258.09
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#C8DEFF",
+            "oklch": "oklch(89.5% 0.0513 258.09)",
+            "L": 0.895,
+            "C": 0.0513,
+            "h": 258.09
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#B5D3FF",
+            "oklch": "oklch(86% 0.0693 258.09)",
+            "L": 0.86,
+            "C": 0.0693,
+            "h": 258.09
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#98C1FF",
+            "oklch": "oklch(80.5% 0.0986 258.09)",
+            "L": 0.805,
+            "C": 0.0986,
+            "h": 258.09
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#599CFF",
+            "oklch": "oklch(69.44% 0.1614 258.09)",
+            "L": 0.6944,
+            "C": 0.1614,
+            "h": 258.09
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#4C92F9",
+            "oklch": "oklch(66.44% 0.1695 258.09)",
+            "L": 0.6644,
+            "C": 0.1695,
+            "h": 258.09
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#396FBF",
+            "oklch": "oklch(54.5% 0.1372 258.09)",
+            "L": 0.545,
+            "C": 0.1372,
+            "h": 258.09
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#183053",
+            "oklch": "oklch(31% 0.07 258.09)",
+            "L": 0.31,
+            "C": 0.07,
+            "h": 258.09
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 2.75,
+          "apca": -58.16,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#3778D8",
+          "text": "#FFFFFF",
+          "lc": -75.13,
+          "moved": 0.1127,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#2E6FCE",
+          "text": "#FFFFFF",
+          "lc": -78.97
+        },
+        "focusRing": {
+          "hex": "#4C92F9",
+          "step": 10,
+          "ratio": 3.03
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#183053",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 12.98,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 98.05,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#396FBF",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 4.9,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.9,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#98C1FF",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 1.81,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 33.13,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#599CFF",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 2.7,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 51.56,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "fail"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#599CFF",
+            "wcag": {
+              "ratio": 2.75,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -58.16,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "fail"
+          },
+          "focusOnApp": {
+            "fg": "#4C92F9",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 3.03,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 56.19,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": [
+          "In light mode the brand colour (#599CFF) has only 2.70:1 against the page background (#FBFDFF). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 10 for anything a reader must notice.",
+          "Text on the solid brand colour reaches only Lc -58.16, which is short of the Lc 60 a button label needs. Use #3778D8 for filled controls (#FFFFFF text, Lc -75.13) and keep #599CFF for large areas of colour."
+        ]
+      },
+      "dark": {
+        "name": "accent1",
+        "mode": "dark",
+        "seed": "#599CFF",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#0F1115",
+            "oklch": "oklch(17.8% 0.008 258.09)",
+            "L": 0.178,
+            "C": 0.008,
+            "h": 258.09
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#141920",
+            "oklch": "oklch(21.3% 0.0161 258.09)",
+            "L": 0.213,
+            "C": 0.0161,
+            "h": 258.09
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#192332",
+            "oklch": "oklch(25.3% 0.032 258.09)",
+            "L": 0.253,
+            "C": 0.032,
+            "h": 258.09
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#1D2B3F",
+            "oklch": "oklch(28.5% 0.042 258.09)",
+            "L": 0.285,
+            "C": 0.042,
+            "h": 258.09
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#21324C",
+            "oklch": "oklch(31.7% 0.052 258.09)",
+            "L": 0.317,
+            "C": 0.052,
+            "h": 258.09
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#253C5D",
+            "oklch": "oklch(35.4% 0.065 258.09)",
+            "L": 0.354,
+            "C": 0.065,
+            "h": 258.09
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#2C4A78",
+            "oklch": "oklch(41% 0.085 258.09)",
+            "L": 0.41,
+            "C": 0.085,
+            "h": 258.09
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#3762A2",
+            "oklch": "oklch(49.7% 0.113 258.09)",
+            "L": 0.497,
+            "C": 0.113,
+            "h": 258.09
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#599CFF",
+            "oklch": "oklch(69.44% 0.1614 258.09)",
+            "L": 0.6944,
+            "C": 0.1614,
+            "h": 258.09
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#6BA6FF",
+            "oklch": "oklch(72.44% 0.1439 258.09)",
+            "L": 0.7244,
+            "C": 0.1439,
+            "h": 258.09
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#85B6FF",
+            "oklch": "oklch(77% 0.118 258.09)",
+            "L": 0.77,
+            "C": 0.118,
+            "h": 258.09
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#E2EEFF",
+            "oklch": "oklch(94.5% 0.0263 258.09)",
+            "L": 0.945,
+            "C": 0.0263,
+            "h": 258.09
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 2.75,
+          "apca": -58.16,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#3778D8",
+          "text": "#FFFFFF",
+          "lc": -75.13,
+          "moved": 0.1127,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#4081E2",
+          "text": "#FFFFFF",
+          "lc": -71.11
+        },
+        "focusRing": {
+          "hex": "#599CFF",
+          "step": 9,
+          "ratio": 6.86
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#E2EEFF",
+            "bg": "#0F1115",
+            "wcag": {
+              "ratio": 16.11,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.5,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#85B6FF",
+            "bg": "#0F1115",
+            "wcag": {
+              "ratio": 9.12,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -61.43,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#3762A2",
+            "bg": "#0F1115",
+            "wcag": {
+              "ratio": 3.09,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -21.02,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#599CFF",
+            "bg": "#0F1115",
+            "wcag": {
+              "ratio": 6.86,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -48.43,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "AA"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#599CFF",
+            "wcag": {
+              "ratio": 2.75,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -58.16,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "fail"
+          },
+          "focusOnApp": {
+            "fg": "#599CFF",
+            "bg": "#0F1115",
+            "wcag": {
+              "ratio": 6.86,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -48.43,
+              "tier": "Lc 45+",
+              "use": "large headings only, 36px/400+"
+            },
+            "verdict": "AA"
+          }
+        },
+        "warnings": [
+          "Text on the solid brand colour reaches only Lc -58.16, which is short of the Lc 60 a button label needs. Use #3778D8 for filled controls (#FFFFFF text, Lc -75.13) and keep #599CFF for large areas of colour."
+        ]
+      }
+    },
+    "accent2": {
+      "name": "accent2",
+      "seed": "#FFF58A",
+      "light": {
+        "name": "accent2",
+        "mode": "light",
+        "seed": "#FFF58A",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FDFDF8",
+            "oklch": "oklch(99.25% 0.006 103.83)",
+            "L": 0.9925,
+            "C": 0.006,
+            "h": 103.83
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#FAF9F0",
+            "oklch": "oklch(98% 0.012 103.83)",
+            "L": 0.98,
+            "C": 0.012,
+            "h": 103.83
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#F5F4E3",
+            "oklch": "oklch(96.2% 0.022 103.83)",
+            "L": 0.962,
+            "C": 0.022,
+            "h": 103.83
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#EFEED5",
+            "oklch": "oklch(94.3% 0.032 103.83)",
+            "L": 0.943,
+            "C": 0.032,
+            "h": 103.83
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#E9E7C7",
+            "oklch": "oklch(92.1% 0.042 103.83)",
+            "L": 0.921,
+            "C": 0.042,
+            "h": 103.83
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#E2DFB5",
+            "oklch": "oklch(89.5% 0.055 103.83)",
+            "L": 0.895,
+            "C": 0.055,
+            "h": 103.83
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#D8D49F",
+            "oklch": "oklch(86% 0.0697 103.83)",
+            "L": 0.86,
+            "C": 0.0697,
+            "h": 103.83
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#C9C37D",
+            "oklch": "oklch(80.5% 0.0904 103.83)",
+            "L": 0.805,
+            "C": 0.0904,
+            "h": 103.83
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#FFF58A",
+            "oklch": "oklch(95.6% 0.1292 103.83)",
+            "L": 0.956,
+            "C": 0.1292,
+            "h": 103.83
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#F6EB79",
+            "oklch": "oklch(92.6% 0.1357 103.83)",
+            "L": 0.926,
+            "C": 0.1357,
+            "h": 103.83
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#7B7210",
+            "oklch": "oklch(54.5% 0.1098 103.83)",
+            "L": 0.545,
+            "C": 0.1098,
+            "h": 103.83
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#353108",
+            "oklch": "oklch(31% 0.0581 103.83)",
+            "L": 0.31,
+            "C": 0.0581,
+            "h": 103.83
+          }
+        ],
+        "onSolid": {
+          "color": "#000000",
+          "ratio": 18.68,
+          "apca": 98.09,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#FFF58A",
+          "text": "#000000",
+          "lc": 98.09,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#F5EB80",
+          "text": "#000000",
+          "lc": 92.29
+        },
+        "focusRing": {
+          "hex": "#7B7210",
+          "step": 11,
+          "ratio": 4.84
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#353108",
+            "bg": "#FDFDF8",
+            "wcag": {
+              "ratio": 12.91,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 98.02,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#7B7210",
+            "bg": "#FDFDF8",
+            "wcag": {
+              "ratio": 4.84,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.62,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#C9C37D",
+            "bg": "#FDFDF8",
+            "wcag": {
+              "ratio": 1.78,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 32.32,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#FFF58A",
+            "bg": "#FDFDF8",
+            "wcag": {
+              "ratio": 1.1,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 0,
+              "tier": "Lc <15",
+              "use": "not usable for anything a reader must perceive"
+            },
+            "verdict": "fail"
+          },
+          "textOnSolid": {
+            "fg": "#000000",
+            "bg": "#FFF58A",
+            "wcag": {
+              "ratio": 18.68,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 98.09,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#7B7210",
+            "bg": "#FDFDF8",
+            "wcag": {
+              "ratio": 4.84,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.62,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          }
+        },
+        "warnings": [
+          "In light mode the brand colour (#FFF58A) has only 1.10:1 against the page background (#FDFDF8). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 11 for anything a reader must notice."
+        ]
+      },
+      "dark": {
+        "name": "accent2",
+        "mode": "dark",
+        "seed": "#FFF58A",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#12110E",
+            "oklch": "oklch(17.8% 0.0064 103.83)",
+            "L": 0.178,
+            "C": 0.0064,
+            "h": 103.83
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#1A1913",
+            "oklch": "oklch(21.3% 0.0129 103.83)",
+            "L": 0.213,
+            "C": 0.0129,
+            "h": 103.83
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#242314",
+            "oklch": "oklch(25.3% 0.0258 103.83)",
+            "L": 0.253,
+            "C": 0.0258,
+            "h": 103.83
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#2D2B15",
+            "oklch": "oklch(28.5% 0.0361 103.83)",
+            "L": 0.285,
+            "C": 0.0361,
+            "h": 103.83
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#363315",
+            "oklch": "oklch(31.7% 0.0465 103.83)",
+            "L": 0.317,
+            "C": 0.0465,
+            "h": 103.83
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#413D16",
+            "oklch": "oklch(35.4% 0.0568 103.83)",
+            "L": 0.354,
+            "C": 0.0568,
+            "h": 103.83
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#514C1A",
+            "oklch": "oklch(41% 0.0697 103.83)",
+            "L": 0.41,
+            "C": 0.0697,
+            "h": 103.83
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#6B641E",
+            "oklch": "oklch(49.7% 0.0904 103.83)",
+            "L": 0.497,
+            "C": 0.0904,
+            "h": 103.83
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#FFF58A",
+            "oklch": "oklch(95.6% 0.1292 103.83)",
+            "L": 0.956,
+            "C": 0.1292,
+            "h": 103.83
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#FFF9B1",
+            "oklch": "oklch(97% 0.0906 103.83)",
+            "L": 0.97,
+            "C": 0.0906,
+            "h": 103.83
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#C0B861",
+            "oklch": "oklch(77% 0.1098 103.83)",
+            "L": 0.77,
+            "C": 0.1098,
+            "h": 103.83
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#F3EFC3",
+            "oklch": "oklch(94.5% 0.0581 103.83)",
+            "L": 0.945,
+            "C": 0.0581,
+            "h": 103.83
+          }
+        ],
+        "onSolid": {
+          "color": "#000000",
+          "ratio": 18.68,
+          "apca": 98.09,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#FFF58A",
+          "text": "#000000",
+          "lc": 98.09,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#FFFBCB",
+          "text": "#000000",
+          "lc": 102.35
+        },
+        "focusRing": {
+          "hex": "#FFF58A",
+          "step": 9,
+          "ratio": 16.79
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#F3EFC3",
+            "bg": "#12110E",
+            "wcag": {
+              "ratio": 16.13,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.66,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#C0B861",
+            "bg": "#12110E",
+            "wcag": {
+              "ratio": 9.23,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -62.05,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#6B641E",
+            "bg": "#12110E",
+            "wcag": {
+              "ratio": 3.12,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -21.15,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#FFF58A",
+            "bg": "#12110E",
+            "wcag": {
+              "ratio": 16.79,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -98.61,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textOnSolid": {
+            "fg": "#000000",
+            "bg": "#FFF58A",
+            "wcag": {
+              "ratio": 18.68,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 98.09,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#FFF58A",
+            "bg": "#12110E",
+            "wcag": {
+              "ratio": 16.79,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -98.61,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": []
+      }
+    }
+  },
+  "status": {
+    "danger": {
+      "name": "danger",
+      "seed": "#AC635B",
+      "light": {
+        "name": "danger",
+        "mode": "light",
+        "seed": "#AC635B",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FFFCFB",
+            "oklch": "oklch(99.25% 0.0036 27.05)",
+            "L": 0.9925,
+            "C": 0.0036,
+            "h": 27.05
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#FFF6F5",
+            "oklch": "oklch(98% 0.0096 27.05)",
+            "L": 0.98,
+            "C": 0.0096,
+            "h": 27.05
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#FFEEEC",
+            "oklch": "oklch(96.2% 0.0187 27.05)",
+            "L": 0.962,
+            "C": 0.0187,
+            "h": 27.05
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#FEE6E3",
+            "oklch": "oklch(94.3% 0.0268 27.05)",
+            "L": 0.943,
+            "C": 0.0268,
+            "h": 27.05
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#FBDDD9",
+            "oklch": "oklch(92.1% 0.0345 27.05)",
+            "L": 0.921,
+            "C": 0.0345,
+            "h": 27.05
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#F7D2CD",
+            "oklch": "oklch(89.5% 0.0422 27.05)",
+            "L": 0.895,
+            "C": 0.0422,
+            "h": 27.05
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#F1C5BF",
+            "oklch": "oklch(86% 0.0518 27.05)",
+            "L": 0.86,
+            "C": 0.0518,
+            "h": 27.05
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#E8AFA8",
+            "oklch": "oklch(80.5% 0.0672 27.05)",
+            "L": 0.805,
+            "C": 0.0672,
+            "h": 27.05
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#AC635B",
+            "oklch": "oklch(58.02% 0.096 27.05)",
+            "L": 0.5802,
+            "C": 0.096,
+            "h": 27.05
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#A45951",
+            "oklch": "oklch(55.02% 0.1008 27.05)",
+            "L": 0.5502,
+            "C": 0.1008,
+            "h": 27.05
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#9A5D56",
+            "oklch": "oklch(54.5% 0.0816 27.05)",
+            "L": 0.545,
+            "C": 0.0816,
+            "h": 27.05
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#442824",
+            "oklch": "oklch(31% 0.0432 27.05)",
+            "L": 0.31,
+            "C": 0.0432,
+            "h": 27.05
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.48,
+          "apca": -76.3,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#AC635B",
+          "text": "#FFFFFF",
+          "lc": -76.3,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#A25A53",
+          "text": "#FFFFFF",
+          "lc": -80.25
+        },
+        "focusRing": {
+          "hex": "#AC635B",
+          "step": 9,
+          "ratio": 4.39
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#442824",
+            "bg": "#FFFCFB",
+            "wcag": {
+              "ratio": 13.06,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 98.16,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#9A5D56",
+            "bg": "#FFFCFB",
+            "wcag": {
+              "ratio": 5.05,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 73.86,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#E8AFA8",
+            "bg": "#FFFCFB",
+            "wcag": {
+              "ratio": 1.85,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 34.31,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#AC635B",
+            "bg": "#FFFCFB",
+            "wcag": {
+              "ratio": 4.39,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 69.37,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#AC635B",
+            "wcag": {
+              "ratio": 4.48,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -76.3,
+              "tier": "Lc 75+",
+              "use": "body text at 18px/400 and above"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#AC635B",
+            "bg": "#FFFCFB",
+            "wcag": {
+              "ratio": 4.39,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 69.37,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": []
+      },
+      "dark": {
+        "name": "danger",
+        "mode": "dark",
+        "seed": "#AC635B",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#131010",
+            "oklch": "oklch(17.8% 0.0048 27.05)",
+            "L": 0.178,
+            "C": 0.0048,
+            "h": 27.05
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#1D1717",
+            "oklch": "oklch(21.3% 0.0096 27.05)",
+            "L": 0.213,
+            "C": 0.0096,
+            "h": 27.05
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#2B1F1D",
+            "oklch": "oklch(25.3% 0.0192 27.05)",
+            "L": 0.253,
+            "C": 0.0192,
+            "h": 27.05
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#362523",
+            "oklch": "oklch(28.5% 0.0268 27.05)",
+            "L": 0.285,
+            "C": 0.0268,
+            "h": 27.05
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#422B29",
+            "oklch": "oklch(31.7% 0.0345 27.05)",
+            "L": 0.317,
+            "C": 0.0345,
+            "h": 27.05
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#503330",
+            "oklch": "oklch(35.4% 0.0422 27.05)",
+            "L": 0.354,
+            "C": 0.0422,
+            "h": 27.05
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#643F3B",
+            "oklch": "oklch(41% 0.0518 27.05)",
+            "L": 0.41,
+            "C": 0.0518,
+            "h": 27.05
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#85534D",
+            "oklch": "oklch(49.7% 0.0672 27.05)",
+            "L": 0.497,
+            "C": 0.0672,
+            "h": 27.05
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#AC635B",
+            "oklch": "oklch(58.02% 0.096 27.05)",
+            "L": 0.5802,
+            "C": 0.096,
+            "h": 27.05
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#B86A62",
+            "oklch": "oklch(61.02% 0.1008 27.05)",
+            "L": 0.6102,
+            "C": 0.1008,
+            "h": 27.05
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#E4A198",
+            "oklch": "oklch(77% 0.0816 27.05)",
+            "L": 0.77,
+            "C": 0.0816,
+            "h": 27.05
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#FFE6E3",
+            "oklch": "oklch(94.5% 0.0275 27.05)",
+            "L": 0.945,
+            "C": 0.0275,
+            "h": 27.05
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.48,
+          "apca": -76.3,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#AC635B",
+          "text": "#FFFFFF",
+          "lc": -76.3,
+          "moved": 0,
+          "adjusted": false
+        },
+        "solidStrongHover": {
+          "hex": "#B66C64",
+          "text": "#FFFFFF",
+          "lc": -72.13
+        },
+        "focusRing": {
+          "hex": "#AC635B",
+          "step": 9,
+          "ratio": 4.23
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#FFE6E3",
+            "bg": "#131010",
+            "wcag": {
+              "ratio": 15.94,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -94.62,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#E4A198",
+            "bg": "#131010",
+            "wcag": {
+              "ratio": 8.88,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -60.04,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#85534D",
+            "bg": "#131010",
+            "wcag": {
+              "ratio": 3.01,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -20.24,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#AC635B",
+            "bg": "#131010",
+            "wcag": {
+              "ratio": 4.23,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -30.36,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "non-text only"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#AC635B",
+            "wcag": {
+              "ratio": 4.48,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -76.3,
+              "tier": "Lc 75+",
+              "use": "body text at 18px/400 and above"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#AC635B",
+            "bg": "#131010",
+            "wcag": {
+              "ratio": 4.23,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -30.36,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": []
+      }
+    },
+    "warning": {
+      "name": "warning",
+      "seed": "#D9B06F",
+      "light": {
+        "name": "warning",
+        "mode": "light",
+        "seed": "#D9B06F",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FEFCF9",
+            "oklch": "oklch(99.25% 0.0047 78.17)",
+            "L": 0.9925,
+            "C": 0.0047,
+            "h": 78.17
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#FCF8F1",
+            "oklch": "oklch(98% 0.0095 78.17)",
+            "L": 0.98,
+            "C": 0.0095,
+            "h": 78.17
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#FAF1E5",
+            "oklch": "oklch(96.2% 0.0191 78.17)",
+            "L": 0.962,
+            "C": 0.0191,
+            "h": 78.17
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#F6EAD9",
+            "oklch": "oklch(94.3% 0.0267 78.17)",
+            "L": 0.943,
+            "C": 0.0267,
+            "h": 78.17
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#F2E3CC",
+            "oklch": "oklch(92.1% 0.0344 78.17)",
+            "L": 0.921,
+            "C": 0.0344,
+            "h": 78.17
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#ECDABE",
+            "oklch": "oklch(89.5% 0.042 78.17)",
+            "L": 0.895,
+            "C": 0.042,
+            "h": 78.17
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#E4CEAC",
+            "oklch": "oklch(86% 0.0516 78.17)",
+            "L": 0.86,
+            "C": 0.0516,
+            "h": 78.17
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#D7BB8F",
+            "oklch": "oklch(80.5% 0.0669 78.17)",
+            "L": 0.805,
+            "C": 0.0669,
+            "h": 78.17
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#D9B06F",
+            "oklch": "oklch(77.98% 0.0956 78.17)",
+            "L": 0.7798,
+            "C": 0.0956,
+            "h": 78.17
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#D1A661",
+            "oklch": "oklch(74.98% 0.1004 78.17)",
+            "L": 0.7498,
+            "C": 0.1004,
+            "h": 78.17
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#8A6A35",
+            "oklch": "oklch(54.5% 0.0813 78.17)",
+            "L": 0.545,
+            "C": 0.0813,
+            "h": 78.17
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#3C2E16",
+            "oklch": "oklch(31% 0.043 78.17)",
+            "L": 0.31,
+            "C": 0.043,
+            "h": 78.17
+          }
+        ],
+        "onSolid": {
+          "color": "#000000",
+          "ratio": 10.39,
+          "apca": 64.75,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#EDC381",
+          "text": "#000000",
+          "lc": 75.1,
+          "moved": 0.0589,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#E3B978",
+          "text": "#000000",
+          "lc": 69.69
+        },
+        "focusRing": {
+          "hex": "#8A6A35",
+          "step": 11,
+          "ratio": 4.89
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#3C2E16",
+            "bg": "#FEFCF9",
+            "wcag": {
+              "ratio": 12.86,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 97.77,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#8A6A35",
+            "bg": "#FEFCF9",
+            "wcag": {
+              "ratio": 4.89,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.86,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#D7BB8F",
+            "bg": "#FEFCF9",
+            "wcag": {
+              "ratio": 1.8,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 32.93,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#D9B06F",
+            "bg": "#FEFCF9",
+            "wcag": {
+              "ratio": 1.97,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 37.5,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "textOnSolid": {
+            "fg": "#000000",
+            "bg": "#D9B06F",
+            "wcag": {
+              "ratio": 10.39,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 64.75,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#8A6A35",
+            "bg": "#FEFCF9",
+            "wcag": {
+              "ratio": 4.89,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.86,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          }
+        },
+        "warnings": [
+          "In light mode the brand colour (#D9B06F) has only 1.97:1 against the page background (#FEFCF9). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 11 for anything a reader must notice."
+        ]
+      },
+      "dark": {
+        "name": "warning",
+        "mode": "dark",
+        "seed": "#D9B06F",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#12110F",
+            "oklch": "oklch(17.8% 0.0047 78.17)",
+            "L": 0.178,
+            "C": 0.0047,
+            "h": 78.17
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#1B1914",
+            "oklch": "oklch(21.3% 0.0095 78.17)",
+            "L": 0.213,
+            "C": 0.0095,
+            "h": 78.17
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#272118",
+            "oklch": "oklch(25.3% 0.0191 78.17)",
+            "L": 0.253,
+            "C": 0.0191,
+            "h": 78.17
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#31291B",
+            "oklch": "oklch(28.5% 0.0267 78.17)",
+            "L": 0.285,
+            "C": 0.0267,
+            "h": 78.17
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#3C301E",
+            "oklch": "oklch(31.7% 0.0344 78.17)",
+            "L": 0.317,
+            "C": 0.0344,
+            "h": 78.17
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#483922",
+            "oklch": "oklch(35.4% 0.042 78.17)",
+            "L": 0.354,
+            "C": 0.042,
+            "h": 78.17
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#5A4729",
+            "oklch": "oklch(41% 0.0516 78.17)",
+            "L": 0.41,
+            "C": 0.0516,
+            "h": 78.17
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#775E34",
+            "oklch": "oklch(49.7% 0.0669 78.17)",
+            "L": 0.497,
+            "C": 0.0669,
+            "h": 78.17
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#D9B06F",
+            "oklch": "oklch(77.98% 0.0956 78.17)",
+            "L": 0.7798,
+            "C": 0.0956,
+            "h": 78.17
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#E5B974",
+            "oklch": "oklch(80.98% 0.1004 78.17)",
+            "L": 0.8098,
+            "C": 0.1004,
+            "h": 78.17
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#D1AE78",
+            "oklch": "oklch(77% 0.0813 78.17)",
+            "L": 0.77,
+            "C": 0.0813,
+            "h": 78.17
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#FDEACD",
+            "oklch": "oklch(94.5% 0.043 78.17)",
+            "L": 0.945,
+            "C": 0.043,
+            "h": 78.17
+          }
+        ],
+        "onSolid": {
+          "color": "#000000",
+          "ratio": 10.39,
+          "apca": 64.75,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#EDC381",
+          "text": "#000000",
+          "lc": 75.1,
+          "moved": 0.0589,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#F7CD8A",
+          "text": "#000000",
+          "lc": 80.61
+        },
+        "focusRing": {
+          "hex": "#D9B06F",
+          "step": 9,
+          "ratio": 9.34
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#FDEACD",
+            "bg": "#12110F",
+            "wcag": {
+              "ratio": 16.02,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.19,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#D1AE78",
+            "bg": "#12110F",
+            "wcag": {
+              "ratio": 9.02,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -60.88,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#775E34",
+            "bg": "#12110F",
+            "wcag": {
+              "ratio": 3.09,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -20.88,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#D9B06F",
+            "bg": "#12110F",
+            "wcag": {
+              "ratio": 9.34,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -62.66,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "textOnSolid": {
+            "fg": "#000000",
+            "bg": "#D9B06F",
+            "wcag": {
+              "ratio": 10.39,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 64.75,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "focusOnApp": {
+            "fg": "#D9B06F",
+            "bg": "#12110F",
+            "wcag": {
+              "ratio": 9.34,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -62.66,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          }
+        },
+        "warnings": []
+      }
+    },
+    "success": {
+      "name": "success",
+      "seed": "#508A59",
+      "light": {
+        "name": "success",
+        "mode": "light",
+        "seed": "#508A59",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FAFDFB",
+            "oklch": "oklch(99.25% 0.0048 147.9)",
+            "L": 0.9925,
+            "C": 0.0048,
+            "h": 147.9
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#F4FAF5",
+            "oklch": "oklch(98% 0.0096 147.9)",
+            "L": 0.98,
+            "C": 0.0096,
+            "h": 147.9
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#EAF6EB",
+            "oklch": "oklch(96.2% 0.0192 147.9)",
+            "L": 0.962,
+            "C": 0.0192,
+            "h": 147.9
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#E1F2E2",
+            "oklch": "oklch(94.3% 0.027 147.9)",
+            "L": 0.943,
+            "C": 0.027,
+            "h": 147.9
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#D6ECD8",
+            "oklch": "oklch(92.1% 0.0347 147.9)",
+            "L": 0.921,
+            "C": 0.0347,
+            "h": 147.9
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#CAE5CD",
+            "oklch": "oklch(89.5% 0.0424 147.9)",
+            "L": 0.895,
+            "C": 0.0424,
+            "h": 147.9
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#BBDBBE",
+            "oklch": "oklch(86% 0.0521 147.9)",
+            "L": 0.86,
+            "C": 0.0521,
+            "h": 147.9
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#A3CCA7",
+            "oklch": "oklch(80.5% 0.0675 147.9)",
+            "L": 0.805,
+            "C": 0.0675,
+            "h": 147.9
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#508A59",
+            "oklch": "oklch(58.02% 0.0964 147.9)",
+            "L": 0.5802,
+            "C": 0.0964,
+            "h": 147.9
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#44824F",
+            "oklch": "oklch(55.02% 0.1013 147.9)",
+            "L": 0.5502,
+            "C": 0.1013,
+            "h": 147.9
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#4E7D54",
+            "oklch": "oklch(54.5% 0.082 147.9)",
+            "L": 0.545,
+            "C": 0.082,
+            "h": 147.9
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#213624",
+            "oklch": "oklch(31% 0.0434 147.9)",
+            "L": 0.31,
+            "C": 0.0434,
+            "h": 147.9
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.1,
+          "apca": -73.53,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#4D8656",
+          "text": "#FFFFFF",
+          "lc": -75.27,
+          "moved": 0.0116,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#447D4E",
+          "text": "#FFFFFF",
+          "lc": -79.2
+        },
+        "focusRing": {
+          "hex": "#508A59",
+          "step": 9,
+          "ratio": 4
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#213624",
+            "bg": "#FAFDFB",
+            "wcag": {
+              "ratio": 12.68,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 97.49,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#4E7D54",
+            "bg": "#FAFDFB",
+            "wcag": {
+              "ratio": 4.68,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 71.47,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#A3CCA7",
+            "bg": "#FAFDFB",
+            "wcag": {
+              "ratio": 1.74,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 31.33,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#508A59",
+            "bg": "#FAFDFB",
+            "wcag": {
+              "ratio": 4,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 66.36,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#508A59",
+            "wcag": {
+              "ratio": 4.1,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -73.53,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#508A59",
+            "bg": "#FAFDFB",
+            "wcag": {
+              "ratio": 4,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 66.36,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": []
+      },
+      "dark": {
+        "name": "success",
+        "mode": "dark",
+        "seed": "#508A59",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#101210",
+            "oklch": "oklch(17.8% 0.0048 147.9)",
+            "L": 0.178,
+            "C": 0.0048,
+            "h": 147.9
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#161A16",
+            "oklch": "oklch(21.3% 0.0096 147.9)",
+            "L": 0.213,
+            "C": 0.0096,
+            "h": 147.9
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#1C251D",
+            "oklch": "oklch(25.3% 0.0192 147.9)",
+            "L": 0.253,
+            "C": 0.0192,
+            "h": 147.9
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#212E23",
+            "oklch": "oklch(28.5% 0.027 147.9)",
+            "L": 0.285,
+            "C": 0.027,
+            "h": 147.9
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#263728",
+            "oklch": "oklch(31.7% 0.0347 147.9)",
+            "L": 0.317,
+            "C": 0.0347,
+            "h": 147.9
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#2C422F",
+            "oklch": "oklch(35.4% 0.0424 147.9)",
+            "L": 0.354,
+            "C": 0.0424,
+            "h": 147.9
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#37523A",
+            "oklch": "oklch(41% 0.0521 147.9)",
+            "L": 0.41,
+            "C": 0.0521,
+            "h": 147.9
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#476D4C",
+            "oklch": "oklch(49.7% 0.0675 147.9)",
+            "L": 0.497,
+            "C": 0.0675,
+            "h": 147.9
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#508A59",
+            "oklch": "oklch(58.02% 0.0964 147.9)",
+            "L": 0.5802,
+            "C": 0.0964,
+            "h": 147.9
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#569460",
+            "oklch": "oklch(61.02% 0.1013 147.9)",
+            "L": 0.6102,
+            "C": 0.1013,
+            "h": 147.9
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#91C397",
+            "oklch": "oklch(77% 0.082 147.9)",
+            "L": 0.77,
+            "C": 0.082,
+            "h": 147.9
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#DAF5DD",
+            "oklch": "oklch(94.5% 0.0434 147.9)",
+            "L": 0.945,
+            "C": 0.0434,
+            "h": 147.9
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.1,
+          "apca": -73.53,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#4D8656",
+          "text": "#FFFFFF",
+          "lc": -75.27,
+          "moved": 0.0116,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#568F5F",
+          "text": "#FFFFFF",
+          "lc": -71.14
+        },
+        "focusRing": {
+          "hex": "#508A59",
+          "step": 9,
+          "ratio": 4.59
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#DAF5DD",
+            "bg": "#101210",
+            "wcag": {
+              "ratio": 16.21,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -96.18,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#91C397",
+            "bg": "#101210",
+            "wcag": {
+              "ratio": 9.37,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -62.93,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#476D4C",
+            "bg": "#101210",
+            "wcag": {
+              "ratio": 3.19,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -21.84,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#508A59",
+            "bg": "#101210",
+            "wcag": {
+              "ratio": 4.59,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -33.09,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "AA"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#508A59",
+            "wcag": {
+              "ratio": 4.1,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -73.53,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#508A59",
+            "bg": "#101210",
+            "wcag": {
+              "ratio": 4.59,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -33.09,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "AA"
+          }
+        },
+        "warnings": []
+      }
+    },
+    "info": {
+      "name": "info",
+      "seed": "#4580AF",
+      "light": {
+        "name": "info",
+        "mode": "light",
+        "seed": "#4580AF",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#FBFDFF",
+            "oklch": "oklch(99.25% 0.0037 244.56)",
+            "L": 0.9925,
+            "C": 0.0037,
+            "h": 244.56
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#F3F9FF",
+            "oklch": "oklch(98% 0.0095 244.56)",
+            "L": 0.98,
+            "C": 0.0095,
+            "h": 244.56
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#E8F4FF",
+            "oklch": "oklch(96.2% 0.019 244.56)",
+            "L": 0.962,
+            "C": 0.019,
+            "h": 244.56
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#DEEFFD",
+            "oklch": "oklch(94.3% 0.0267 244.56)",
+            "L": 0.943,
+            "C": 0.0267,
+            "h": 244.56
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#D3E8FB",
+            "oklch": "oklch(92.1% 0.0343 244.56)",
+            "L": 0.921,
+            "C": 0.0343,
+            "h": 244.56
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#C6E0F7",
+            "oklch": "oklch(89.5% 0.0419 244.56)",
+            "L": 0.895,
+            "C": 0.0419,
+            "h": 244.56
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#B5D5F1",
+            "oklch": "oklch(86% 0.0515 244.56)",
+            "L": 0.86,
+            "C": 0.0515,
+            "h": 244.56
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#9BC5E8",
+            "oklch": "oklch(80.5% 0.0667 244.56)",
+            "L": 0.805,
+            "C": 0.0667,
+            "h": 244.56
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#4580AF",
+            "oklch": "oklch(58.04% 0.0953 244.56)",
+            "L": 0.5804,
+            "C": 0.0953,
+            "h": 244.56
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#3877A8",
+            "oklch": "oklch(55.04% 0.1001 244.56)",
+            "L": 0.5504,
+            "C": 0.1001,
+            "h": 244.56
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#45759C",
+            "oklch": "oklch(54.5% 0.081 244.56)",
+            "L": 0.545,
+            "C": 0.081,
+            "h": 244.56
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#1D3345",
+            "oklch": "oklch(31% 0.0429 244.56)",
+            "L": 0.31,
+            "C": 0.0429,
+            "h": 244.56
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.23,
+          "apca": -74.55,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#447FAE",
+          "text": "#FFFFFF",
+          "lc": -75,
+          "moved": 0.0017,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#3B76A4",
+          "text": "#FFFFFF",
+          "lc": -78.97
+        },
+        "focusRing": {
+          "hex": "#4580AF",
+          "step": 9,
+          "ratio": 4.15
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#1D3345",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 12.78,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 97.83,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#45759C",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 4.81,
+              "AA": true,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 72.51,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AA"
+          },
+          "borderOnApp": {
+            "fg": "#9BC5E8",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 1.78,
+              "AA": false,
+              "AAA": false,
+              "nonText": false,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 32.54,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "fail"
+          },
+          "solidOnApp": {
+            "fg": "#4580AF",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 4.15,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 67.69,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#4580AF",
+            "wcag": {
+              "ratio": 4.23,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -74.55,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#4580AF",
+            "bg": "#FBFDFF",
+            "wcag": {
+              "ratio": 4.15,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": 67.69,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": []
+      },
+      "dark": {
+        "name": "info",
+        "mode": "dark",
+        "seed": "#4580AF",
+        "steps": [
+          {
+            "step": 1,
+            "role": "app-background",
+            "use": "Page background",
+            "hex": "#0F1113",
+            "oklch": "oklch(17.8% 0.0047 244.56)",
+            "L": 0.178,
+            "C": 0.0047,
+            "h": 244.56
+          },
+          {
+            "step": 2,
+            "role": "subtle-background",
+            "use": "Subtle page background, striped rows",
+            "hex": "#151A1D",
+            "oklch": "oklch(21.3% 0.0095 244.56)",
+            "L": 0.213,
+            "C": 0.0095,
+            "h": 244.56
+          },
+          {
+            "step": 3,
+            "role": "ui-background",
+            "use": "UI component background at rest",
+            "hex": "#1B232B",
+            "oklch": "oklch(25.3% 0.019 244.56)",
+            "L": 0.253,
+            "C": 0.019,
+            "h": 244.56
+          },
+          {
+            "step": 4,
+            "role": "ui-background-hover",
+            "use": "UI component background, hovered",
+            "hex": "#1F2C37",
+            "oklch": "oklch(28.5% 0.0267 244.56)",
+            "L": 0.285,
+            "C": 0.0267,
+            "h": 244.56
+          },
+          {
+            "step": 5,
+            "role": "ui-background-active",
+            "use": "UI component background, pressed or selected",
+            "hex": "#233442",
+            "oklch": "oklch(31.7% 0.0343 244.56)",
+            "L": 0.317,
+            "C": 0.0343,
+            "h": 244.56
+          },
+          {
+            "step": 6,
+            "role": "border-subtle",
+            "use": "Subtle borders and separators",
+            "hex": "#283E50",
+            "oklch": "oklch(35.4% 0.0419 244.56)",
+            "L": 0.354,
+            "C": 0.0419,
+            "h": 244.56
+          },
+          {
+            "step": 7,
+            "role": "border",
+            "use": "UI component border, focus ring",
+            "hex": "#324D65",
+            "oklch": "oklch(41% 0.0515 244.56)",
+            "L": 0.41,
+            "C": 0.0515,
+            "h": 244.56
+          },
+          {
+            "step": 8,
+            "role": "border-hover",
+            "use": "UI component border, hovered",
+            "hex": "#406686",
+            "oklch": "oklch(49.7% 0.0667 244.56)",
+            "L": 0.497,
+            "C": 0.0667,
+            "h": 244.56
+          },
+          {
+            "step": 9,
+            "role": "solid",
+            "use": "Solid background. This is the brand colour itself",
+            "hex": "#4580AF",
+            "oklch": "oklch(58.04% 0.0953 244.56)",
+            "L": 0.5804,
+            "C": 0.0953,
+            "h": 244.56
+          },
+          {
+            "step": 10,
+            "role": "solid-hover",
+            "use": "Solid background, hovered",
+            "hex": "#4B89BB",
+            "oklch": "oklch(61.04% 0.1001 244.56)",
+            "L": 0.6104,
+            "C": 0.1001,
+            "h": 244.56
+          },
+          {
+            "step": 11,
+            "role": "text-low",
+            "use": "Low-contrast text, secondary copy",
+            "hex": "#88BAE5",
+            "oklch": "oklch(77% 0.081 244.56)",
+            "L": 0.77,
+            "C": 0.081,
+            "h": 244.56
+          },
+          {
+            "step": 12,
+            "role": "text-high",
+            "use": "High-contrast text",
+            "hex": "#DEEFFF",
+            "oklch": "oklch(94.5% 0.0282 244.56)",
+            "L": 0.945,
+            "C": 0.0282,
+            "h": 244.56
+          }
+        ],
+        "onSolid": {
+          "color": "#FFFFFF",
+          "ratio": 4.23,
+          "apca": -74.55,
+          "metric": "apca"
+        },
+        "solidStrong": {
+          "hex": "#447FAE",
+          "text": "#FFFFFF",
+          "lc": -75,
+          "moved": 0.0017,
+          "adjusted": true
+        },
+        "solidStrongHover": {
+          "hex": "#4D88B8",
+          "text": "#FFFFFF",
+          "lc": -70.84
+        },
+        "focusRing": {
+          "hex": "#4580AF",
+          "step": 9,
+          "ratio": 4.47
+        },
+        "checks": {
+          "textHighOnApp": {
+            "fg": "#DEEFFF",
+            "bg": "#0F1113",
+            "wcag": {
+              "ratio": 16.12,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -95.47,
+              "tier": "Lc 90+",
+              "use": "any body text, including small"
+            },
+            "verdict": "AAA"
+          },
+          "textLowOnApp": {
+            "fg": "#88BAE5",
+            "bg": "#0F1113",
+            "wcag": {
+              "ratio": 9.19,
+              "AA": true,
+              "AAA": true,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -61.74,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "AAA"
+          },
+          "borderOnApp": {
+            "fg": "#406686",
+            "bg": "#0F1113",
+            "wcag": {
+              "ratio": 3.12,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -21.15,
+              "tier": "Lc 15+",
+              "use": "invisible to most readers; decorative only"
+            },
+            "verdict": "non-text only"
+          },
+          "solidOnApp": {
+            "fg": "#4580AF",
+            "bg": "#0F1113",
+            "wcag": {
+              "ratio": 4.47,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -32.12,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "non-text only"
+          },
+          "textOnSolid": {
+            "fg": "#FFFFFF",
+            "bg": "#4580AF",
+            "wcag": {
+              "ratio": 4.23,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -74.55,
+              "tier": "Lc 60+",
+              "use": "body text at 24px/400, or 18px/600"
+            },
+            "verdict": "non-text only"
+          },
+          "focusOnApp": {
+            "fg": "#4580AF",
+            "bg": "#0F1113",
+            "wcag": {
+              "ratio": 4.47,
+              "AA": false,
+              "AAA": false,
+              "nonText": true,
+              "size": "normal"
+            },
+            "apca": {
+              "lc": -32.12,
+              "tier": "Lc 30+",
+              "use": "non-text elements and disabled states only"
+            },
+            "verdict": "non-text only"
+          }
+        },
+        "warnings": []
+      }
+    }
+  },
+  "print": {
+    "profile": null,
+    "caveat": "CMYK here is an uncalibrated device conversion, which is a starting point and not a match. Confirm against a printed proof on the actual stock before anything is ordered.",
+    "swatches": [
+      {
+        "role": "brand.solid",
+        "hex": "#0F063C",
+        "cmyk": [
+          75,
+          90,
+          0,
+          76.5
+        ],
+        "cmykString": "75/90/0/77",
+        "computed": true,
+        "pantoneCoated": null,
+        "pantoneUncoated": null,
+        "ral": null,
+        "vinyl": null,
+        "thread": null,
+        "verified": false,
+        "note": null
+      },
+      {
+        "role": "accent1.solid",
+        "hex": "#599CFF",
+        "cmyk": [
+          65.1,
+          38.8,
+          0,
+          0
+        ],
+        "cmykString": "65/39/0/0",
+        "computed": true,
+        "pantoneCoated": null,
+        "pantoneUncoated": null,
+        "ral": null,
+        "vinyl": null,
+        "thread": null,
+        "verified": false,
+        "note": null
+      },
+      {
+        "role": "accent2.solid",
+        "hex": "#FFF58A",
+        "cmyk": [
+          0,
+          3.9,
+          45.9,
+          0
+        ],
+        "cmykString": "0/4/46/0",
+        "computed": true,
+        "pantoneCoated": null,
+        "pantoneUncoated": null,
+        "ral": null,
+        "vinyl": null,
+        "thread": null,
+        "verified": false,
+        "note": null
+      },
+      {
+        "role": "neutral.paper",
+        "hex": "#FCFCFD",
+        "cmyk": [
+          0.4,
+          0.4,
+          0,
+          0.8
+        ],
+        "cmykString": "0/0/0/1",
+        "computed": true,
+        "pantoneCoated": null,
+        "pantoneUncoated": null,
+        "ral": null,
+        "vinyl": null,
+        "thread": null,
+        "verified": false,
+        "note": null
+      },
+      {
+        "role": "neutral.ink",
+        "hex": "#303033",
+        "cmyk": [
+          5.9,
+          5.9,
+          0,
+          80
+        ],
+        "cmykString": "6/6/0/80",
+        "computed": true,
+        "pantoneCoated": null,
+        "pantoneUncoated": null,
+        "ral": null,
+        "vinyl": null,
+        "thread": null,
+        "verified": false,
+        "note": null
+      }
+    ]
+  },
+  "dataViz": {
+    "categorical": [
+      "#6B6DD0",
+      "#E88A39",
+      "#AC54A1",
+      "#5AABF2",
+      "#C34F4B"
+    ],
+    "sequential": [
+      "#FCFCFF",
+      "#F0F1FF",
+      "#E0E3FC",
+      "#CACEF3",
+      "#676B9F",
+      "#0F063C"
+    ],
+    "note": "A brand palette is built for hierarchy and a chart palette is built for discrimination. Categorical colours here are checked to stay apart under protanopia, deuteranopia and tritanopia, which the brand ramps are not."
+  },
+  "type": {
+    "fonts": {
+      "display": "Simula",
+      "body": "Satoshi",
+      "mono": null
+    },
+    "scale": {
+      "basePx": 16,
+      "baseMaxPx": 16,
+      "ratio": 1.25,
+      "ratioMax": 1.25,
+      "ratioName": "major-third",
+      "rootPx": 16,
+      "viewports": {
+        "minVw": 390,
+        "maxVw": 1280
+      },
+      "steps": [
+        {
+          "name": "xs",
+          "offset": -2,
+          "use": "Captions, helper text, badges",
+          "px": 12.8,
+          "maxPx": 12.8,
+          "rem": 0.8,
+          "lineHeight": 1.55,
+          "letterSpacing": "0.01em",
+          "clamp": "clamp(0.8rem, 0.8rem + 0vw, 0.8rem)"
+        },
+        {
+          "name": "sm",
+          "offset": -1,
+          "use": "Secondary UI text, labels",
+          "px": 14.31,
+          "maxPx": 14.31,
+          "rem": 0.8944,
+          "lineHeight": 1.55,
+          "letterSpacing": "0em",
+          "clamp": "clamp(0.8944rem, 0.8944rem + 0vw, 0.8944rem)"
+        },
+        {
+          "name": "base",
+          "offset": 0,
+          "use": "Body copy. Everything is measured from here",
+          "px": 16,
+          "maxPx": 16,
+          "rem": 1,
+          "lineHeight": 1.55,
+          "letterSpacing": "-0.006em",
+          "clamp": "clamp(1rem, 1rem + 0vw, 1rem)"
+        },
+        {
+          "name": "md",
+          "offset": 1,
+          "use": "Lead paragraphs, large UI text",
+          "px": 20,
+          "maxPx": 20,
+          "rem": 1.25,
+          "lineHeight": 1.476,
+          "letterSpacing": "-0.006em",
+          "clamp": "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+        },
+        {
+          "name": "lg",
+          "offset": 2,
+          "use": "Card and section headings",
+          "px": 25,
+          "maxPx": 25,
+          "rem": 1.5625,
+          "lineHeight": 1.402,
+          "letterSpacing": "-0.012em",
+          "clamp": "clamp(1.5625rem, 1.5625rem + 0vw, 1.5625rem)"
+        },
+        {
+          "name": "xl",
+          "offset": 3,
+          "use": "Sub-headings",
+          "px": 31.25,
+          "maxPx": 31.25,
+          "rem": 1.9531,
+          "lineHeight": 1.327,
+          "letterSpacing": "-0.012em",
+          "clamp": "clamp(1.9531rem, 1.9531rem + 0vw, 1.9531rem)"
+        },
+        {
+          "name": "2xl",
+          "offset": 4,
+          "use": "Page headings",
+          "px": 39.06,
+          "maxPx": 39.06,
+          "rem": 2.4413,
+          "lineHeight": 1.253,
+          "letterSpacing": "-0.017em",
+          "clamp": "clamp(2.4413rem, 2.4413rem + 0vw, 2.4413rem)"
+        },
+        {
+          "name": "3xl",
+          "offset": 5,
+          "use": "Hero headings",
+          "px": 48.83,
+          "maxPx": 48.83,
+          "rem": 3.0519,
+          "lineHeight": 1.179,
+          "letterSpacing": "-0.022em",
+          "clamp": "clamp(3.0519rem, 3.0519rem + 0vw, 3.0519rem)"
+        },
+        {
+          "name": "4xl",
+          "offset": 6,
+          "use": "Display, one per page at most",
+          "px": 61.04,
+          "maxPx": 61.04,
+          "rem": 3.815,
+          "lineHeight": 1.105,
+          "letterSpacing": "-0.022em",
+          "clamp": "clamp(3.815rem, 3.815rem + 0vw, 3.815rem)"
+        }
+      ],
+      "byName": {
+        "xs": {
+          "name": "xs",
+          "offset": -2,
+          "use": "Captions, helper text, badges",
+          "px": 12.8,
+          "maxPx": 12.8,
+          "rem": 0.8,
+          "lineHeight": 1.55,
+          "letterSpacing": "0.01em",
+          "clamp": "clamp(0.8rem, 0.8rem + 0vw, 0.8rem)"
+        },
+        "sm": {
+          "name": "sm",
+          "offset": -1,
+          "use": "Secondary UI text, labels",
+          "px": 14.31,
+          "maxPx": 14.31,
+          "rem": 0.8944,
+          "lineHeight": 1.55,
+          "letterSpacing": "0em",
+          "clamp": "clamp(0.8944rem, 0.8944rem + 0vw, 0.8944rem)"
+        },
+        "base": {
+          "name": "base",
+          "offset": 0,
+          "use": "Body copy. Everything is measured from here",
+          "px": 16,
+          "maxPx": 16,
+          "rem": 1,
+          "lineHeight": 1.55,
+          "letterSpacing": "-0.006em",
+          "clamp": "clamp(1rem, 1rem + 0vw, 1rem)"
+        },
+        "md": {
+          "name": "md",
+          "offset": 1,
+          "use": "Lead paragraphs, large UI text",
+          "px": 20,
+          "maxPx": 20,
+          "rem": 1.25,
+          "lineHeight": 1.476,
+          "letterSpacing": "-0.006em",
+          "clamp": "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+        },
+        "lg": {
+          "name": "lg",
+          "offset": 2,
+          "use": "Card and section headings",
+          "px": 25,
+          "maxPx": 25,
+          "rem": 1.5625,
+          "lineHeight": 1.402,
+          "letterSpacing": "-0.012em",
+          "clamp": "clamp(1.5625rem, 1.5625rem + 0vw, 1.5625rem)"
+        },
+        "xl": {
+          "name": "xl",
+          "offset": 3,
+          "use": "Sub-headings",
+          "px": 31.25,
+          "maxPx": 31.25,
+          "rem": 1.9531,
+          "lineHeight": 1.327,
+          "letterSpacing": "-0.012em",
+          "clamp": "clamp(1.9531rem, 1.9531rem + 0vw, 1.9531rem)"
+        },
+        "2xl": {
+          "name": "2xl",
+          "offset": 4,
+          "use": "Page headings",
+          "px": 39.06,
+          "maxPx": 39.06,
+          "rem": 2.4413,
+          "lineHeight": 1.253,
+          "letterSpacing": "-0.017em",
+          "clamp": "clamp(2.4413rem, 2.4413rem + 0vw, 2.4413rem)"
+        },
+        "3xl": {
+          "name": "3xl",
+          "offset": 5,
+          "use": "Hero headings",
+          "px": 48.83,
+          "maxPx": 48.83,
+          "rem": 3.0519,
+          "lineHeight": 1.179,
+          "letterSpacing": "-0.022em",
+          "clamp": "clamp(3.0519rem, 3.0519rem + 0vw, 3.0519rem)"
+        },
+        "4xl": {
+          "name": "4xl",
+          "offset": 6,
+          "use": "Display, one per page at most",
+          "px": 61.04,
+          "maxPx": 61.04,
+          "rem": 3.815,
+          "lineHeight": 1.105,
+          "letterSpacing": "-0.022em",
+          "clamp": "clamp(3.815rem, 3.815rem + 0vw, 3.815rem)"
+        }
+      },
+      "dropped": [
+        {
+          "name": "2xs",
+          "px": 11.45,
+          "reason": "below the 12px legibility floor"
+        }
+      ],
+      "warnings": []
+    },
+    "weights": [
+      {
+        "name": "regular",
+        "value": 400,
+        "use": "Body text, and everything that is not asking for attention"
+      },
+      {
+        "name": "medium",
+        "value": 500,
+        "use": "UI labels, buttons, table headers: emphasis without shouting"
+      },
+      {
+        "name": "bold",
+        "value": 700,
+        "use": "Display type and the one word in a sentence that carries it"
+      }
+    ],
+    "measure": {
+      "chars": 68,
+      "css": "68ch",
+      "approxPx": 544,
+      "comfortable": true,
+      "verdict": "within the comfortable range",
+      "source": "Bringhurst, The Elements of Typographic Style, 2.1.2"
+    },
+    "floors": {
+      "bodyScreenPx": 16,
+      "anyScreenPx": 12,
+      "bodyPrintPt": 12,
+      "targetMinPx": 24,
+      "targetComfortablePx": 44
+    }
+  },
+  "space": [
+    {
+      "name": "0",
+      "px": 0,
+      "rem": 0,
+      "onGrid": true
+    },
+    {
+      "name": "2",
+      "px": 2,
+      "rem": 0.125,
+      "onGrid": false
+    },
+    {
+      "name": "4",
+      "px": 4,
+      "rem": 0.25,
+      "onGrid": true
+    },
+    {
+      "name": "8",
+      "px": 8,
+      "rem": 0.5,
+      "onGrid": true
+    },
+    {
+      "name": "12",
+      "px": 12,
+      "rem": 0.75,
+      "onGrid": true
+    },
+    {
+      "name": "16",
+      "px": 16,
+      "rem": 1,
+      "onGrid": true
+    },
+    {
+      "name": "20",
+      "px": 20,
+      "rem": 1.25,
+      "onGrid": true
+    },
+    {
+      "name": "24",
+      "px": 24,
+      "rem": 1.5,
+      "onGrid": true
+    },
+    {
+      "name": "32",
+      "px": 32,
+      "rem": 2,
+      "onGrid": true
+    },
+    {
+      "name": "40",
+      "px": 40,
+      "rem": 2.5,
+      "onGrid": true
+    },
+    {
+      "name": "48",
+      "px": 48,
+      "rem": 3,
+      "onGrid": true
+    },
+    {
+      "name": "64",
+      "px": 64,
+      "rem": 4,
+      "onGrid": true
+    },
+    {
+      "name": "80",
+      "px": 80,
+      "rem": 5,
+      "onGrid": true
+    },
+    {
+      "name": "96",
+      "px": 96,
+      "rem": 6,
+      "onGrid": true
+    },
+    {
+      "name": "128",
+      "px": 128,
+      "rem": 8,
+      "onGrid": true
+    },
+    {
+      "name": "160",
+      "px": 160,
+      "rem": 10,
+      "onGrid": true
+    },
+    {
+      "name": "192",
+      "px": 192,
+      "rem": 12,
+      "onGrid": true
+    },
+    {
+      "name": "256",
+      "px": 256,
+      "rem": 16,
+      "onGrid": true
+    }
+  ],
+  "radius": [
+    {
+      "name": "none",
+      "px": 0
+    },
+    {
+      "name": "xs",
+      "px": 3
+    },
+    {
+      "name": "sm",
+      "px": 4.5
+    },
+    {
+      "name": "md",
+      "px": 6
+    },
+    {
+      "name": "lg",
+      "px": 9
+    },
+    {
+      "name": "xl",
+      "px": 13.5
+    },
+    {
+      "name": "2xl",
+      "px": 21
+    },
+    {
+      "name": "full",
+      "px": 9999
+    }
+  ],
+  "elevation": [
+    {
+      "name": "none",
+      "value": "none",
+      "use": "Flat. The default for most things"
+    },
+    {
+      "name": "sm",
+      "value": "0 1px 2px rgb(23 24 45 / 0.06), 0 1px 1px rgb(23 24 45 / 0.04)",
+      "use": "A card that is merely not the page"
+    },
+    {
+      "name": "md",
+      "value": "0 2px 4px rgb(23 24 45 / 0.06), 0 4px 12px rgb(23 24 45 / 0.08)",
+      "use": "Menus, popovers"
+    },
+    {
+      "name": "lg",
+      "value": "0 4px 8px rgb(23 24 45 / 0.06), 0 12px 32px rgb(23 24 45 / 0.1)",
+      "use": "Dialogs"
+    },
+    {
+      "name": "xl",
+      "value": "0 8px 16px rgb(23 24 45 / 0.08), 0 24px 64px rgb(23 24 45 / 0.12)",
+      "use": "One per screen, at most"
+    }
+  ],
+  "layout": {
+    "breakpoints": [
+      {
+        "name": "sm",
+        "px": 480,
+        "use": "Above a large phone. Two columns of small controls become possible."
+      },
+      {
+        "name": "md",
+        "px": 768,
+        "use": "Tablet portrait. A single column can become two."
+      },
+      {
+        "name": "lg",
+        "px": 1024,
+        "use": "Laptop. Sidebars and three-column grids hold."
+      },
+      {
+        "name": "xl",
+        "px": 1280,
+        "use": "Where the fluid type stops growing, so the layout stops with it."
+      }
+    ],
+    "contentMaxPx": 592,
+    "gutterPx": 24,
+    "note": "Breakpoints are a starting set. The real ones are wherever this layout breaks, and you find those by dragging the window rather than by naming devices."
+  },
+  "motion": {
+    "stance": "restrained",
+    "durations": [
+      {
+        "name": "instant",
+        "ms": 0,
+        "use": "Anything that must feel like a direct manipulation"
+      },
+      {
+        "name": "fast",
+        "ms": 90,
+        "use": "Hover, focus, small state changes"
+      },
+      {
+        "name": "base",
+        "ms": 150,
+        "use": "The default. Dropdowns, tooltips, toggles"
+      },
+      {
+        "name": "slow",
+        "ms": 240,
+        "use": "Panels, drawers, anything crossing the screen"
+      },
+      {
+        "name": "slower",
+        "ms": 360,
+        "use": "Page and route transitions. Rarely anything else"
+      }
+    ],
+    "easings": {
+      "standard": {
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "use": "Movement within the screen"
+      },
+      "enter": {
+        "value": "cubic-bezier(0, 0, 0, 1)",
+        "use": "Something arriving. Decelerates into place"
+      },
+      "exit": {
+        "value": "cubic-bezier(0.3, 0, 1, 1)",
+        "use": "Something leaving. Accelerates away"
+      },
+      "emphasis": {
+        "value": "cubic-bezier(0.3, 0, 0, 1.2)",
+        "use": "A single overshoot. One per screen at most"
+      }
+    }
+  },
+  "focus": {
+    "widthPx": 2,
+    "offsetPx": 2,
+    "note": "Outline, never a box-shadow: an outline follows the corner radius and stays visible in forced colours mode, where a box-shadow ring is removed. Anything that clips its overflow clips the outline too, so inside a scroll container give it a negative offset."
+  },
+  "semantic": {
+    "light": {
+      "surface.page": "{color.neutral.1}",
+      "surface.subtle": "{color.neutral.2}",
+      "surface.raised": "{color.neutral.1}",
+      "surface.sunken": "{color.neutral.2}",
+      "surface.overlay": "{color.neutral.1}",
+      "surface.inverted": "{color.neutral.12}",
+      "control.bg": "{color.neutral.3}",
+      "control.bg-hover": "{color.neutral.4}",
+      "control.bg-active": "{color.neutral.5}",
+      "border.subtle": "{color.neutral.6}",
+      "border.default": "{color.neutral.7}",
+      "border.strong": "{color.neutral.8}",
+      "text.primary": "{color.neutral.12}",
+      "text.secondary": "{color.neutral.11}",
+      "text.disabled": "{color.neutral.8}",
+      "text.inverted": "{color.neutral.1}",
+      "text.brand": "{color.brand.11}",
+      "text.link": "{color.brand.11}",
+      "accent.bg": "{color.brand.3}",
+      "accent.bg-hover": "{color.brand.4}",
+      "accent.border": "{color.brand.7}",
+      "accent.solid": "{color.brand.9}",
+      "accent.solid-hover": "{color.brand.10}",
+      "accent.text": "{color.brand.11}",
+      "focus.ring": "{color.brand.9}",
+      "danger.bg": "{color.danger.3}",
+      "danger.border": "{color.danger.7}",
+      "danger.solid": "{color.danger.9}",
+      "danger.text": "{color.danger.11}",
+      "warning.bg": "{color.warning.3}",
+      "warning.border": "{color.warning.7}",
+      "warning.solid": "{color.warning.9}",
+      "warning.text": "{color.warning.11}",
+      "success.bg": "{color.success.3}",
+      "success.border": "{color.success.7}",
+      "success.solid": "{color.success.9}",
+      "success.text": "{color.success.11}",
+      "info.bg": "{color.info.3}",
+      "info.border": "{color.info.7}",
+      "info.solid": "{color.info.9}",
+      "info.text": "{color.info.11}",
+      "accent.on-solid": "#FFFFFF",
+      "accent.solid-strong": "#0F063C"
+    },
+    "dark": {
+      "surface.page": "{color.neutral.1}",
+      "surface.subtle": "{color.neutral.2}",
+      "surface.raised": "{color.neutral.2}",
+      "surface.sunken": "{color.neutral.2}",
+      "surface.overlay": "{color.neutral.3}",
+      "surface.inverted": "{color.neutral.12}",
+      "control.bg": "{color.neutral.3}",
+      "control.bg-hover": "{color.neutral.4}",
+      "control.bg-active": "{color.neutral.5}",
+      "border.subtle": "{color.neutral.6}",
+      "border.default": "{color.neutral.7}",
+      "border.strong": "{color.neutral.8}",
+      "text.primary": "{color.neutral.12}",
+      "text.secondary": "{color.neutral.11}",
+      "text.disabled": "{color.neutral.8}",
+      "text.inverted": "{color.neutral.1}",
+      "text.brand": "{color.brand.11}",
+      "text.link": "{color.brand.11}",
+      "accent.bg": "{color.brand.3}",
+      "accent.bg-hover": "{color.brand.4}",
+      "accent.border": "{color.brand.7}",
+      "accent.solid": "{color.brand.9}",
+      "accent.solid-hover": "{color.brand.10}",
+      "accent.text": "{color.brand.11}",
+      "focus.ring": "{color.brand.11}",
+      "danger.bg": "{color.danger.3}",
+      "danger.border": "{color.danger.7}",
+      "danger.solid": "{color.danger.9}",
+      "danger.text": "{color.danger.11}",
+      "warning.bg": "{color.warning.3}",
+      "warning.border": "{color.warning.7}",
+      "warning.solid": "{color.warning.9}",
+      "warning.text": "{color.warning.11}",
+      "success.bg": "{color.success.3}",
+      "success.border": "{color.success.7}",
+      "success.solid": "{color.success.9}",
+      "success.text": "{color.success.11}",
+      "info.bg": "{color.info.3}",
+      "info.border": "{color.info.7}",
+      "info.solid": "{color.info.9}",
+      "info.text": "{color.info.11}",
+      "accent.on-solid": "#FFFFFF",
+      "accent.solid-strong": "#0F063C"
+    }
+  },
+  "audit": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 1,
+    "findings": [
+      {
+        "level": "info",
+        "area": "colour-vision.light",
+        "message": "Success and danger are hard to tell apart with a red-green colour vision deficiency.",
+        "fix": "This is expected for these hues. Never carry success or failure in colour alone: pair every status with an icon and a word."
+      },
+      {
+        "level": "info",
+        "area": "colour-vision.dark",
+        "message": "Success and danger are hard to tell apart with a red-green colour vision deficiency.",
+        "fix": "This is expected for these hues. Never carry success or failure in colour alone: pair every status with an icon and a word."
+      },
+      {
+        "level": "warn",
+        "area": "palette.dark",
+        "message": "In dark mode the brand colour (#0F063C) has only 1.00:1 against the page background (#111113). It cannot carry meaning on its own here. Pair it with a shape, a label, or step 11 for anything a reader must notice.",
+        "fix": null
+      },
+      {
+        "level": "info",
+        "area": "type",
+        "message": "The design canvas and the generated sheets can load fonts from Google Fonts and nowhere else.",
+        "fix": "Run `brandi fonts` to confirm Simula, Satoshi are actually served. A face that is not there renders as the fallback with no warning anywhere."
+      }
+    ]
+  }
+}

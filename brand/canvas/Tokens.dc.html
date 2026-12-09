@@ -1,0 +1,525 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<!--
+  Specification sheet, generated from the resolved system.
+-->
+<x-dc>
+<helmet>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Simula:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=Satoshi:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap">
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+    body {
+      background: #FCFCFD;
+      color: #303033;
+      font-family: 'Satoshi', system-ui, sans-serif;
+      font-synthesis: none;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet { padding: 56px 56px 72px; display: flex; flex-direction: column; gap: 48px; }
+    .sheet__head { display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #303033; padding-bottom: 14px; }
+    .sheet__title { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+    .sheet__sub { color: #6F7075; font-size: 13px; max-width: 62ch; margin: 0; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #6F7075;
+    }
+    .block { display: flex; flex-direction: column; gap: 18px; }
+    .block__title { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #DCDCDF; padding-bottom: 8px; }
+    .block__title h2 { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+    .block__note { color: #6F7075; font-size: 12px; max-width: 70ch; margin: 0; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .grid { display: grid; gap: 2px; }
+
+  </style>
+</helmet>
+<div class="sheet">
+  <div class="sheet__head">
+    <span class="eyebrow">Jiffi / tokens</span>
+    <h1 class="sheet__title">Semantic tokens</h1>
+    <p class="sheet__sub">These are the names to build with. Each swatch shows light on the left and dark on the right. If you find yourself reaching for a raw ramp step in a component, this layer is missing a token: add one here rather than working around it.</p>
+  </div>
+  <div style="columns: 3; column-gap: 36px;">
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">surface</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FCFCFD;"></span>
+          <span style="width: 14px; height: 14px; background: #111111;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-page</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FCFCFD</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #F8F8F9;"></span>
+          <span style="width: 14px; height: 14px; background: #191919;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-subtle</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#F8F8F9</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FCFCFD;"></span>
+          <span style="width: 14px; height: 14px; background: #191919;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-raised</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FCFCFD</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #F8F8F9;"></span>
+          <span style="width: 14px; height: 14px; background: #191919;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-sunken</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#F8F8F9</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FCFCFD;"></span>
+          <span style="width: 14px; height: 14px; background: #222223;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-overlay</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FCFCFD</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #303033;"></span>
+          <span style="width: 14px; height: 14px; background: #ECECF0;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--surface-inverted</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#303033</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">control</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #F2F2F4;"></span>
+          <span style="width: 14px; height: 14px; background: #222223;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--control-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#F2F2F4</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #ECECEE;"></span>
+          <span style="width: 14px; height: 14px; background: #2A2A2B;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--control-bg-hover</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#ECECEE</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #E4E5E7;"></span>
+          <span style="width: 14px; height: 14px; background: #323234;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--control-bg-active</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#E4E5E7</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">border</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #DCDCDF;"></span>
+          <span style="width: 14px; height: 14px; background: #3B3B3E;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--border-subtle</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#DCDCDF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #D0D1D4;"></span>
+          <span style="width: 14px; height: 14px; background: #4A4A4D;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--border-default</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#D0D1D4</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #BEBFC4;"></span>
+          <span style="width: 14px; height: 14px; background: #616266;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--border-strong</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#BEBFC4</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">text</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #303033;"></span>
+          <span style="width: 14px; height: 14px; background: #ECECF0;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-primary</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#303033</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #6F7075;"></span>
+          <span style="width: 14px; height: 14px; background: #B3B4BA;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-secondary</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#6F7075</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #BEBFC4;"></span>
+          <span style="width: 14px; height: 14px; background: #616266;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-disabled</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#BEBFC4</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FCFCFD;"></span>
+          <span style="width: 14px; height: 14px; background: #111111;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-inverted</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FCFCFD</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #676B9F;"></span>
+          <span style="width: 14px; height: 14px; background: #A9AFE8;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-brand</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#676B9F</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #676B9F;"></span>
+          <span style="width: 14px; height: 14px; background: #A9AFE8;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--text-link</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#676B9F</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">accent</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #F0F1FF;"></span>
+          <span style="width: 14px; height: 14px; background: #20212C;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#F0F1FF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #E8EBFE;"></span>
+          <span style="width: 14px; height: 14px; background: #272937;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-bg-hover</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#E8EBFE</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #CACEF3;"></span>
+          <span style="width: 14px; height: 14px; background: #454766;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-border</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#CACEF3</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #0F063C;"></span>
+          <span style="width: 14px; height: 14px; background: #0F063C;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#0F063C</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #0A0033;"></span>
+          <span style="width: 14px; height: 14px; background: #150D46;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-solid-hover</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#0A0033</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #676B9F;"></span>
+          <span style="width: 14px; height: 14px; background: #A9AFE8;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-text</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#676B9F</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FFFFFF;"></span>
+          <span style="width: 14px; height: 14px; background: #FFFFFF;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-on-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FFFFFF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #0F063C;"></span>
+          <span style="width: 14px; height: 14px; background: #0F063C;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--accent-solid-strong</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#0F063C</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">focus</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #0F063C;"></span>
+          <span style="width: 14px; height: 14px; background: #A9AFE8;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--focus-ring</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#0F063C</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">danger</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FFEEEC;"></span>
+          <span style="width: 14px; height: 14px; background: #2B1F1D;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--danger-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FFEEEC</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #F1C5BF;"></span>
+          <span style="width: 14px; height: 14px; background: #643F3B;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--danger-border</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#F1C5BF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #AC635B;"></span>
+          <span style="width: 14px; height: 14px; background: #AC635B;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--danger-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#AC635B</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #9A5D56;"></span>
+          <span style="width: 14px; height: 14px; background: #E4A198;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--danger-text</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#9A5D56</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">warning</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #FAF1E5;"></span>
+          <span style="width: 14px; height: 14px; background: #272118;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--warning-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#FAF1E5</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #E4CEAC;"></span>
+          <span style="width: 14px; height: 14px; background: #5A4729;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--warning-border</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#E4CEAC</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #D9B06F;"></span>
+          <span style="width: 14px; height: 14px; background: #D9B06F;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--warning-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#D9B06F</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #8A6A35;"></span>
+          <span style="width: 14px; height: 14px; background: #D1AE78;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--warning-text</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#8A6A35</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">success</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #EAF6EB;"></span>
+          <span style="width: 14px; height: 14px; background: #1C251D;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--success-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#EAF6EB</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #BBDBBE;"></span>
+          <span style="width: 14px; height: 14px; background: #37523A;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--success-border</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#BBDBBE</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #508A59;"></span>
+          <span style="width: 14px; height: 14px; background: #508A59;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--success-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#508A59</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #4E7D54;"></span>
+          <span style="width: 14px; height: 14px; background: #91C397;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--success-text</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#4E7D54</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; break-inside: avoid;">
+      <span class="eyebrow" style="border-bottom: 1px solid #DCDCDF; padding-bottom: 5px;">info</span>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #E8F4FF;"></span>
+          <span style="width: 14px; height: 14px; background: #1B232B;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--info-bg</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#E8F4FF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #B5D5F1;"></span>
+          <span style="width: 14px; height: 14px; background: #324D65;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--info-border</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#B5D5F1</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #4580AF;"></span>
+          <span style="width: 14px; height: 14px; background: #4580AF;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--info-solid</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#4580AF</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 3px 0;">
+        <span style="display: flex; flex: none; border: 1px solid #DCDCDF;">
+          <span style="width: 14px; height: 14px; background: #45759C;"></span>
+          <span style="width: 14px; height: 14px; background: #88BAE5;"></span>
+        </span>
+        <span class="mono" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;">--info-text</span>
+        <span class="mono" style="color: #6F7075; flex: none;">#45759C</span>
+      </div>
+    </div>
+  </div>
+  <div class="block">
+    <div class="block__title"><h2>Layout</h2><span class="eyebrow">breakpoints and the column</span></div>
+    <p class="block__note">Breakpoints are a starting set. The real ones are wherever this layout breaks, and you find those by dragging the window rather than by naming devices. A custom property cannot be used inside a media query, so these are numbers to type into one. <span class="mono">--content-max</span> is the measure plus a gutter each side, and it is the one to reference directly.</p>
+    <div style="display: flex; flex-direction: column; gap: 4px; font-size: 11px;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span class="mono" style="width: 92px; flex: none;">--bp-sm</span>
+        <span class="mono" style="width: 62px; flex: none; color: #6F7075;">480px</span>
+        <span style="width: 268px; flex: none; display: block;"><span style="display: block; height: 6px; width: 101px; background: #0F063C;"></span></span>
+        <span style="color: #6F7075;">Above a large phone. Two columns of small controls become possible.</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span class="mono" style="width: 92px; flex: none;">--bp-md</span>
+        <span class="mono" style="width: 62px; flex: none; color: #6F7075;">768px</span>
+        <span style="width: 268px; flex: none; display: block;"><span style="display: block; height: 6px; width: 161px; background: #0F063C;"></span></span>
+        <span style="color: #6F7075;">Tablet portrait. A single column can become two.</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span class="mono" style="width: 92px; flex: none;">--bp-lg</span>
+        <span class="mono" style="width: 62px; flex: none; color: #6F7075;">1024px</span>
+        <span style="width: 268px; flex: none; display: block;"><span style="display: block; height: 6px; width: 214px; background: #0F063C;"></span></span>
+        <span style="color: #6F7075;">Laptop. Sidebars and three-column grids hold.</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span class="mono" style="width: 92px; flex: none;">--bp-xl</span>
+        <span class="mono" style="width: 62px; flex: none; color: #6F7075;">1280px</span>
+        <span style="width: 268px; flex: none; display: block;"><span style="display: block; height: 6px; width: 268px; background: #0F063C;"></span></span>
+        <span style="color: #6F7075;">Where the fluid type stops growing, so the layout stops with it.</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; padding-top: 6px;">
+        <span class="mono" style="width: 92px; flex: none;">--content-max</span>
+        <span class="mono" style="width: 62px; flex: none; color: #6F7075;">592px</span>
+        <span style="width: 268px; flex: none;"></span>
+        <span style="color: #6F7075;">68 characters at 16px, plus a 24px gutter each side.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Scales</h2><span class="eyebrow">spacing, radius, motion</span></div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; font-size: 11px;">
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span class="eyebrow">space (4px base)</span>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-0</span><span style="height: 8px; width: 0px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">0</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-2</span><span style="height: 8px; width: 2px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">2</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-4</span><span style="height: 8px; width: 4px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">4</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-8</span><span style="height: 8px; width: 8px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">8</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-12</span><span style="height: 8px; width: 12px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">12</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-16</span><span style="height: 8px; width: 16px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">16</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-20</span><span style="height: 8px; width: 20px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">20</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-24</span><span style="height: 8px; width: 24px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">24</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-32</span><span style="height: 8px; width: 32px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">32</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-40</span><span style="height: 8px; width: 40px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">40</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-48</span><span style="height: 8px; width: 48px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">48</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-64</span><span style="height: 8px; width: 64px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">64</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-80</span><span style="height: 8px; width: 80px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">80</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-96</span><span style="height: 8px; width: 96px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">96</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-128</span><span style="height: 8px; width: 128px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">128</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-160</span><span style="height: 8px; width: 160px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">160</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-192</span><span style="height: 8px; width: 160px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">192</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 92px;">--space-256</span><span style="height: 8px; width: 160px; background: #0F063C;"></span><span class="mono" style="color: #6F7075;">256</span></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span class="eyebrow">radius</span>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-none</span><span class="mono" style="color: #6F7075;">0px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-xs</span><span class="mono" style="color: #6F7075;">3px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-sm</span><span class="mono" style="color: #6F7075;">4.5px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-md</span><span class="mono" style="color: #6F7075;">6px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-lg</span><span class="mono" style="color: #6F7075;">9px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-xl</span><span class="mono" style="color: #6F7075;">13.5px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-2xl</span><span class="mono" style="color: #6F7075;">21px</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 100px;">--radius-full</span><span class="mono" style="color: #6F7075;">9999px</span></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span class="eyebrow">motion (restrained)</span>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--duration-instant</span><span class="mono" style="color: #6F7075;">0ms</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--duration-fast</span><span class="mono" style="color: #6F7075;">90ms</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--duration-base</span><span class="mono" style="color: #6F7075;">150ms</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--duration-slow</span><span class="mono" style="color: #6F7075;">240ms</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--duration-slower</span><span class="mono" style="color: #6F7075;">360ms</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--ease-standard</span><span class="mono" style="color: #6F7075; font-size: 10px;">cubic-bezier(0.2, 0, 0, 1)</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--ease-enter</span><span class="mono" style="color: #6F7075; font-size: 10px;">cubic-bezier(0, 0, 0, 1)</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--ease-exit</span><span class="mono" style="color: #6F7075; font-size: 10px;">cubic-bezier(0.3, 0, 1, 1)</span></div>
+        <div style="display: flex; align-items: center; gap: 8px;"><span class="mono" style="width: 116px;">--ease-emphasis</span><span class="mono" style="color: #6F7075; font-size: 10px;">cubic-bezier(0.3, 0, 0, 1.2)</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: navigation, 3 of 3</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: navigation</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 3 of 3</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Stepper" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Stepper</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Progress through a short setup: finished steps take a check, the current step a ring.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a row, with finished steps to revisit</h3><div style="display: block;"><div data-current="{{c0_setupStep}}" style="display: contents;"><x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress" steps="{{c0_setup}}" current="{{c0_setupStep}}" on-step-click="{{c0_goToStep}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stacked, with descriptions</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Stepper" label="Payroll setup" orientation="vertical" steps="{{c0_payroll}}" current="{{c0_one}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A row in a narrow space stacks</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress, narrow" steps="{{c0_setup}}" current="{{c0_two}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Every step finished, inside a flex row</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress, finished" steps="{{c0_setup}}" current="{{c0_four}}"></x-import></div></div>
+</section>
+<section data-board-section="Tabs" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Tabs</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Sections of one page or record, with optional counts.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With counts, opened from the URL</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Tabs" label="Invoice sections" tabs="{{c1_invoiceTabs}}" value="{{c1_tab}}" on-change="{{c1_setTab}}">
+<p style="margin: 0; max-width: 34em;" data-tabs-panel-text="">{{c1_panelText}}</p>
+</x-import>
+<p style="margin: 12px 0 0; color: var(--text-muted);" data-tabs-output="">In the address: ?tab={{c1_tab}}</p></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With icons, the panel rendered by the page</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Tabs" label="Client sections" tabs="{{c1_iconTabs}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">When they do not fit, the row scrolls sideways</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Tabs" label="Settings sections" tabs="{{c1_manyTabs}}"></x-import></div></div>
+</section>
+<section data-board-section="Toolbar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Toolbar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One row of search, filters and view controls above a table or list, wrapping on narrow screens.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Filters, then the view controls at the far end</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n12}}" attention="{{c2_yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{c2_layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With rows selected, the bulk actions take the filters' place</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters, with a selection" selected-count="{{c2_selected}}" bulk-actions="{{c2_bulk}}" on-clear-selection="{{c2_clearSelection}}">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n12}}" attention="{{c2_yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{c2_layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sticking over a list that scrolls</h3><div style="display: block;"><div data-scroller="" style="height: 240px; overflow-y: auto; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-md);">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Job] filters, over a list">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n12}}" attention="{{c2_yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{c2_layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1040">[Job 1040]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1041">[Job 1041]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1042">[Job 1042]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1043">[Job 1043]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1044">[Job 1044]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1045">[Job 1045]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1046">[Job 1046]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1047">[Job 1047]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1048">[Job 1048]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1049">[Job 1049]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1050">[Job 1050]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1051">[Job 1051]</a></p>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a narrow space it wraps</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters, narrow">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n12}}" attention="{{c2_yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{c2_layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With no filters, the count until rows are selected</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Toolbar" label="[Issue] actions" summary="[12] issues" selected-count="{{c2_picked}}" bulk-actions="{{c2_assign}}" on-clear-selection="{{c2_clearPicked}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="Select all [issues]"></x-import></div></div>
+</section>
+<section data-board-section="WorkspaceSwitcher" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">WorkspaceSwitcher</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Choosing the account, workspace or client someone is working in, from the account button. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">At the foot of the rail</h3><div style="display: block;"><div style="padding-top: 150px;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block; width: 256px;" auto-height="{{c3_yes}}" product="[Front desk]" groups="{{c3_groups}}" account="{{c3_ui.railAccount}}"></x-import></div>
+<p style="margin: 12px 0 0; color: var(--text-muted);" data-switcher-output="">In the product: {{c3_ws}}</p></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Open, drawn for a design, below the button where nothing is under it</h3><div style="display: block;"><div style="padding-bottom: 300px;"><div style="box-sizing: border-box; width: 256px;" class="@container/rail rounded-rail border border-rail-line bg-rail p-2"><x-import component-from-global-scope="Jiffi.WorkspaceSwitcher" open="{{c3_yes}}" user="{{c3_user}}" workspaces="{{c3_workspaces}}" value="cove" items="{{c3_accountItems}}"></x-import></div></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the icons-only rail</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block;" collapsed="{{c3_yes}}" auto-height="{{c3_yes}}" product="[Front desk]" groups="{{c3_groups}}" account="{{c3_ui.collapsedAccount}}"></x-import></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":3472}}'>
+class Component extends DCLogic {
+  state = {"c0":{"setupStep":2},"c1":{"tab":"line-items"},"c2":{"selected":3,"picked":2},"c3":{"ws":"kestrel"}};
+  renderVals() {
+    const vals = Object.assign({"c0_setup":["Connect [accounting system]","Invite [your team]","Choose approvers","Send a test invoice"],"c0_one":1,"c0_payroll":[{"label":"Add [your business] details","description":"Name, address and tax number","href":"#business-details"},{"label":"Connect [the bank feed]","description":"We read balances and never move money"},{"label":"Invite [your team]","description":"They get an email to set a password"}],"c0_two":2,"c0_four":4,"c1_invoiceTabs":["Overview",{"label":"Line items","count":12},{"label":"Payments","count":3,"attention":true,"countLabel":"3 overdue"},"Activity"],"c1_iconTabs":[{"label":"Details","icon":"FileText"},{"label":"Invoices","icon":"Receipt","count":8},{"label":"Sites","icon":"MapPin","count":2},{"label":"History","icon":"History"}],"c1_manyTabs":["Profile","Notifications","Billing","Security","Integrations","Team","Data and privacy"],"c2_n12":12,"c2_n4":4,"c2_n31":31,"c2_yes":true,"c2_layouts":[{"value":"list","label":"List","icon":"List"},{"value":"board","label":"Board","icon":"Kanban"}],"c2_bulk":[{"label":"Send reminders","icon":"Send"},{"label":"Export","icon":"Download"}],"c2_assign":[{"label":"Assign","icon":"UserCheck"}],"c3_yes":true,"c3_groups":[{"items":[{"label":"Home","href":"#home","icon":"House"},{"label":"Bookings","href":"#bookings","icon":"Calendar","current":true}]}],"c3_user":{"name":"[Sam Lee]","role":"Owner"},"c3_workspaces":[{"value":"kestrel","name":"[Kestrel Maintenance]","role":"Owner"},{"value":"northside","name":"[Northside Air]","role":"Manager"},{"value":"cove","name":"[Cove Electrical]","role":"Staff"}],"c3_accountItems":[{"label":"Account settings","icon":"Settings"},{"label":"Sign out","icon":"LogOut"}]}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ setupStep: self.state.setupStep, goToStep: (i) => self.setState({ setupStep: i }) }));
+    scoped("c1", (self) => ({ tab: self.state.tab,
+    setTab: (value) => self.setState({ tab: value }),
+    panelText: ({
+      overview: "[Invoice 1042] for [Northside Dental], sent on [3 October] and due on [17 October].",
+      "line-items": "12 line items, from the March maintenance plan to a late fee.",
+      payments: "3 payments are overdue. The next reminder goes out on the due date.",
+      activity: "Opened twice by the client. Sent on [3 October].",
+    })[self.state.tab] }));
+    scoped("c2", (self) => ({ selected: self.state.selected, clearSelection: () => self.setState({ selected: 0 }), picked: self.state.picked, clearPicked: () => self.setState({ picked: 0 }) }));
+    scoped("c3", (self) => ({ ws: self.state.ws,
+    ui: (() => {
+      const h = React.createElement;
+      const items = [{ label: "Account settings", icon: "Settings" }, { label: "Sign out", icon: "LogOut" }];
+      const base = { user: {"name":"[Sam Lee]","role":"Owner"}, workspaces: [{"value":"kestrel","name":"[Kestrel Maintenance]","role":"Owner"},{"value":"northside","name":"[Northside Air]","role":"Manager"},{"value":"cove","name":"[Cove Electrical]","role":"Staff"}], items };
+      return {
+        railAccount: h(window.Jiffi.WorkspaceSwitcher, { ...base, value: self.state.ws, onChange: (ws) => self.setState({ ws }) }),
+        collapsedAccount: h(window.Jiffi.WorkspaceSwitcher, { ...base, value: "northside" }),
+      };
+    })() }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

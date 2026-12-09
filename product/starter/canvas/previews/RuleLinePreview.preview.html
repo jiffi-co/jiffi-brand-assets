@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>RuleLine</title>
+  <style>
+  x-dc { display: block; }
+  helmet { display: none; }
+  html, body { margin: 0; }
+  body > x-dc { width: 960px; min-height: 680px; overflow: hidden; }
+  body > [data-dc-root] { width: 960px; min-height: 680px; overflow: hidden; }
+</style>
+<script src="runtime/react.production.min.js"></script><script src="runtime/react-dom.production.min.js"></script><script src="runtime/dc-shim.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!-- preview of RuleLinePreview.dc.html -->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">RuleLine</h1>
+<section data-example="acted" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the item the rule changed</h2>
+<div style="display: block;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 560px;">
+<p class="type-label" style="margin: 0; color: var(--text-strong);">Reminder sent to [Northside Plumbing] for [Invoice 1042]</p>
+<x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" ></x-import>
+</div>
+</div>
+</section>
+<section data-example="since" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The rule changed or paused since: the line stays and says so</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%; align-items: start;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="changed"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="paused"></x-import></div>
+</div>
+</div>
+</section>
+<section data-example="failed" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Failed, with one Try again</h2>
+<div style="display: block;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 640px;">
+<p class="type-label" style="margin: 0; color: var(--text-strong);">Reminder for [Invoice 1047], [Kim's Cafe]</p>
+<x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="{{failState}}" step="sending the reminder" reason="Couldn't reach [email system]." on-retry="{{retry}}"></x-import>
+</div>
+</div>
+</section>
+<section data-example="in-steps" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In the steps log, when the rule ran steps</h2>
+<div style="display: block;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 640px;">
+<x-import component-from-global-scope="Jiffi.AISteps" steps="{{ruleSteps}}" default-open="{{yes}}" title="Sent [2] reminders"></x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":680}}'>
+class Component extends DCLogic {
+  state = {"fail":"failed"};
+  renderVals() {
+    return Object.assign({"yes":true}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { failState: self.state.fail,
+      retry: () => {
+        self.setState({ fail: "acted" })
+        setTimeout(() => self.setState({ fail: "failed" }), 1500)
+      },
+      ruleSteps: [
+        { label: "Found [2] invoices [14] days overdue", status: "done" },
+        { label: "Sent [2] reminders by [email system]", status: "done", detail: React.createElement(window.Jiffi.RuleLine, { rule: "[Chase overdue invoices]", href: "#rule-chase", approvedBy: "[Sam Lee]", approvedOn: "[3 March]" }) },
+      ] }; })());
+  }
+}
+</script>
+</body>
+</html>

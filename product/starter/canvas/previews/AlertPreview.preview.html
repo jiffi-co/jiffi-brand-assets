@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Alert</title>
+  <style>
+  x-dc { display: block; }
+  helmet { display: none; }
+  html, body { margin: 0; }
+  body > x-dc { width: 960px; min-height: 1090px; overflow: hidden; }
+  body > [data-dc-root] { width: 960px; min-height: 1090px; overflow: hidden; }
+</style>
+<script src="runtime/react.production.min.js"></script><script src="runtime/react-dom.production.min.js"></script><script src="runtime/dc-shim.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!-- preview of AlertPreview.dc.html -->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Alert</h1>
+<section data-example="tones" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Tones</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+<x-import component-from-global-scope="Jiffi.Alert" icon="Lock" title="Read only">You can view this pay run but not change it. Ask [Sam Lee] for edit access.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="info" title="Pay runs lock at 5 pm on Thursdays">Changes made after that go into next week's run.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="success" title="[Accounting system] connected">Invoices sync every [15] minutes. The last sync was at 9:40 am.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="Your [accounting system] connection expires in [3] days" actions="{{reconnect}}">After that, invoices stop syncing.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="danger" title="Overdue invoices could not load" actions="{{retry}}">[Accounting system] did not answer. Everything else on this page is up to date.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="ai" title="The assistant drafted [3] replies">Read them before they go. Nothing is sent until you press Send.</x-import>
+</div>
+</section>
+<section data-example="layout" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Actions under the text below 640px, beside it from 640px</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+<div style="width: 360px; max-width: 100%;">
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="[Source] is not responding" actions="{{retryBoth}}">Invoices below are from 9:42 am.</x-import>
+</div>
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="[Source] is not responding" actions="{{retryBoth}}">Invoices below are from 9:42 am.</x-import>
+</div>
+</section>
+<section data-example="dismissible" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Dismissible</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+<sc-if value="{{approvedShown}}"><x-import component-from-global-scope="Jiffi.Alert" tone="success" title="Pay run approved" on-dismiss="{{dismissApproved}}">[12] payslips go out at 5 pm today.</x-import></sc-if>
+<x-import component-from-global-scope="Jiffi.Button" icon="FileText">View payslips</x-import>
+</div>
+</section>
+<section data-example="on-load" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Already showing when the page loads</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" role="status" title="[Payroll system] is running slowly">Pay runs may take a few minutes to open. Everything else works as usual.</x-import>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":1090}}'>
+class Component extends DCLogic {
+  state = {"approvedDismissed":false};
+  renderVals() {
+    return Object.assign({"reconnect":[{"label":"Reconnect","icon":"RefreshCw"}],"retry":[{"label":"Try again","icon":"RotateCcw"}],"retryBoth":[{"label":"Try again","icon":"RotateCcw"},{"label":"View status","variant":"ghost"}]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { approvedShown: !self.state.approvedDismissed,
+      dismissApproved: () => self.setState({ approvedDismissed: true }) }; })());
+  }
+}
+</script>
+</body>
+</html>

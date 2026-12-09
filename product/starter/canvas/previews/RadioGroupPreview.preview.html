@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>RadioGroup</title>
+  <style>
+  x-dc { display: block; }
+  helmet { display: none; }
+  html, body { margin: 0; }
+  body > x-dc { width: 960px; min-height: 468px; overflow: hidden; }
+  body > [data-dc-root] { width: 960px; min-height: 468px; overflow: hidden; }
+</style>
+<script src="runtime/react.production.min.js"></script><script src="runtime/react-dom.production.min.js"></script><script src="runtime/dc-shim.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!-- preview of RadioGroupPreview.dc.html -->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">RadioGroup</h1>
+<section data-example="basics" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Side by side, and stacked with descriptions</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: 520px minmax(0, 1fr); gap: 24px 40px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.RadioGroup" legend="Pay run" name="frequency" options="{{frequencies}}" default-value="Fortnightly"></x-import>
+<x-import component-from-global-scope="Jiffi.RadioGroup" legend="When to send invoices" hint="You can change this for each [client]." name="sending" options="{{sending}}" default-value="approved"></x-import>
+</div>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A disabled option, an error, and stacked when narrow</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: 300px 260px 1fr; gap: 24px 40px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.RadioGroup" legend="Delivery" name="delivery" options="{{delivery}}" default-value="email"></x-import>
+<x-import component-from-global-scope="Jiffi.RadioGroup" legend="Account type" name="account" options="{{accounts}}" required="{{yes}}" error="Choose an account type"></x-import>
+<x-import component-from-global-scope="Jiffi.RadioGroup" legend="Reminder" name="reminder" options="{{reminders}}" default-value="After 7 days"></x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":468}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    return Object.assign({"frequencies":["Weekly","Fortnightly","Monthly"],"sending":[{"value":"approved","label":"As soon as they are approved","description":"Each invoice goes out on its own."},{"value":"daily","label":"Once a day","description":"One batch at 5 pm."},{"value":"manual","label":"When I send them","description":"Nothing goes out until you press Send."}],"delivery":[{"value":"post","label":"Post"},{"value":"email","label":"Email"},{"value":"courier","label":"Courier","description":"Not available for this address.","disabled":true}],"accounts":["Savings","Cheque"],"reminders":["Never","After 7 days","After 14 days"],"yes":true}, { theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

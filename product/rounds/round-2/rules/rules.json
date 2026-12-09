@@ -1,0 +1,119 @@
+{
+  "method": "single-context (reviewer ran as a subagent)",
+  "engine": "ui-ux-pro-max 2.15.0 scripts/search.py, --domain ux (forms, touch, feedback, navigation, accessibility); no style or palette generator used",
+  "round1": [
+    {
+      "id": "R1",
+      "severity": "High",
+      "verdict": "fixed",
+      "evidence": "text-input.tsx:34 and text-area.tsx:22 SECRET_FIELD_PROPS (autoComplete off, autoCapitalize none, autoCorrect off, spellCheck false), README props and rules; round-2 checks.json passes 'TextArea/TextInput: A secret field turns off autocomplete, autocapitalise, autocorrect and spellcheck'. Playwright on round-2 OnetimeStates390, 820 and 1440: all 5 'The password or secret' textareas and the 'Passphrase from the sender' input carry autocomplete=off, autocapitalize=none, autocorrect=off, spellcheck=false. Paste still unblocked."
+    },
+    {
+      "id": "R2",
+      "severity": "Medium",
+      "verdict": "fixed",
+      "evidence": "18 states on each OnetimeStates board, including /r/ nothing to send (textarea aria-invalid, described by 'Type the secret, or attach a file.' in a polite region), a file over 250 MB ('[site-backup].zip is over 250 MB. Choose a smaller one.', polite), encrypting and uploading (button 'Uploading 40%' aria-disabled + aria-busy, role=progressbar aria-valuenow=40), could not send (role=alert 'Could not send. Try again.', typed value kept), request used up, incomplete link. Shots: shots/s390-*.png"
+    },
+    {
+      "id": "R3",
+      "severity": "Medium",
+      "verdict": "fixed",
+      "evidence": "Every /r/, /v/, /f/ and incomplete-link section at 390, 820 and 1440 has only the lockup in its header (0 sections with My secrets, Sign in or Sign out)."
+    },
+    {
+      "id": "R4",
+      "severity": "Medium",
+      "verdict": "fixed",
+      "evidence": "OnetimeCreate390/820/1440: div.ot-modes role=group aria-label='Sharing mode' holding 3 anchors, Request aria-current=page; 0 radiogroups on any Onetime board. Tab path: Text, File, Request (current=page), each 44px on touch; the current one is marked by fill and border, not colour alone."
+    },
+    {
+      "id": "R5",
+      "severity": "Medium",
+      "verdict": "fixed",
+      "evidence": "file-drop.tsx maxSize: an oversize file is turned away before onFiles with '<name> is over <limit>. Choose a smaller one.' in the polite region; README rule 'Set maxSize whenever the description states a limit'; checks.json passes 'FileDrop: A file over maxSize is turned away naming the limit...'. Boards pass max-size 262144000 and the message reads '250 MB'. See N4 for an edge case."
+    },
+    {
+      "id": "R6",
+      "severity": "Low",
+      "verdict": "fixed",
+      "evidence": "No placeholder attribute on any Onetime board at any width. Shipped c914557: r/index.astro:43 and v/index.astro:44 placeholder undefined when selfHosted (but see N1 for two other fields)."
+    },
+    {
+      "id": "R7",
+      "severity": "Low",
+      "verdict": "fixed",
+      "evidence": "Create boards: visible 'Expires in' before the select; the combobox is aria-labelledby that text (shots/onetime-create-390.png). Shipped c914557 ShareOptions.astro:49-50 shows 'Expires in' and names the select the same."
+    },
+    {
+      "id": "R8",
+      "severity": "Low",
+      "verdict": "fixed",
+      "evidence": "My secrets with entries: 'Copy link: Xero admin password for [Harbour Foods]', 'Open the answer: MYOB login for [Coastal Physio]', 'Delete now: [breezy-moose]', 'Remove ... from this list'. New state 'delete now, confirming': dialog named 'Delete [breezy-moose] now?', 'can't be undone', buttons Keep it then 'Delete [breezy-moose]' (white on rgb(170,97,89), about 4.6:1)."
+    },
+    {
+      "id": "R9",
+      "severity": "Low",
+      "verdict": "accepted",
+      "evidence": "product.json decision pd7: required fields carry no visible marker, optional ones say '(optional)', with required and aria-required set by Field."
+    },
+    {
+      "id": "R10",
+      "severity": "Low",
+      "verdict": "open",
+      "evidence": "The board now builds the mode switch from page markup (div.ot-modes with plain anchors); Tabs and SegmentedControl READMEs still have no href, link mode or aria-current. The next product with sibling pages has no kit answer and will reach for SegmentedControl again."
+    },
+    {
+      "id": "R11",
+      "severity": "Low",
+      "verdict": "open",
+      "evidence": "grep -il copied over components/*/README.md and docs/2-screen-patterns.md: no copy-to-clipboard pattern. The Link ready board shows only the hint 'Already copied. Send it by email or chat.'; the 'Copied' confirmation and the auto-copy failure case are still not defined in the system."
+    }
+  ],
+  "findings": [
+    {
+      "id": "N1",
+      "severity": "Medium",
+      "title": "Shipped staff create page: the request message and the passphrase field are named only by aria-label, with the placeholder as the only visible label",
+      "status": "fixed",
+      "where": "onetime c914557 frontend/src/components/ShareOptions.astro:30-43 (#request-label 'What do you need?', #secretKey passphrase); not drawn on the Onetime boards",
+      "evidence": "#request-label has aria-label='What do you need?' and placeholder='For example, the Xero admin password', with no <label> and no visible text. #secretKey has aria-label and placeholder={t.passphrasePlaceholder} and no visible label. Once someone types, nothing on screen says what the field is. The request message is the text a client later sees under 'They wrote:', so it matters. ui-ux-pro-max ux 'Form Labels' (High: no placeholder-only inputs); docs/1-writing.md:132 and Field README: labels above fields, placeholders only as examples. The round-1 fix (R6) removed instruction placeholders from the /r/ and /v/ fields but missed these two. The Create boards draw 'Add a message' only as a closed ghost button, so the system has no drawn answer to copy (see N2). #secretKey also lacks autocorrect=off (it has autocapitalize=none and spellcheck=false), unlike the kit's secret prop. | Fixed after the review in onetime b2d766d: visible <label for> on #secretKey ('Passphrase') and #request-label ('What do you need?') in the self-hosted build, autocorrect off on the passphrase; verified in the built HTML (build/index.html, build/request-password-securely/index.html). Verified by the run, not by the reviewer: re-check in round 3.",
+      "owner": "Joseph Pons",
+      "class": "reference"
+    },
+    {
+      "id": "N2",
+      "severity": "Low",
+      "title": "The staff's own secret-entry screens are not drawn: Text and File create modes, and the opened 'Add a message' and passphrase options",
+      "status": "open",
+      "where": "canvas/OnetimeCreate390, 820, 1440 (Request mode only)",
+      "evidence": "Each Create board is one artboard in Request mode. Text mode is where staff paste a secret themselves (shipped NewMessageForm). File mode and the opened message and passphrase fields appear only in the reference shots (onetime-shots/create-signedin-*.png, file-form-*.png). Lower risk now that the kit has secret and maxSize, but these are the screens where N1's labels would have been caught.",
+      "owner": "Joseph Pons",
+      "class": "brand only"
+    },
+    {
+      "id": "N3",
+      "severity": "Low",
+      "title": "/v/ passphrase needed: the field comes before the heading that explains it, and no wrong-passphrase state is drawn",
+      "status": "open",
+      "where": "canvas/OnetimeStates* 'Secret link (/v/), passphrase needed'",
+      "evidence": "shots/s390-secret-link-v-passphrase-needed.png: 'Passphrase from the sender' and its field sit above the card that holds 'Someone sent you a secret' and Reveal the secret, so reading and focus order give the field before its context and the field is far from its button (WCAG 1.3.2 meaningful sequence; ui-ux-pro-max Forms: group a field with its action). The board matches the shipped layout (v/index.astro). The shipped 'Wrong passphrase. Check it with the person who sent the link, then try again.' alert has no state on the boards.",
+      "owner": "Joseph Pons",
+      "class": "reference"
+    },
+    {
+      "id": "N4",
+      "severity": "Low",
+      "title": "FileDrop with multiple: when one drop has a wrong-type file and an oversize file, the oversize one is dropped without being named",
+      "status": "open",
+      "where": "starter/components/system/file-drop.tsx take() (about lines 86-105)",
+      "evidence": "Code read: big = files that pass accept and exceed maxSize; right excludes them; setTurnedAway names only `wrong` whenever wrong.length > 0. So 'a.exe and big.pdf' reports only that a.exe is the wrong type, and big.pdf disappears silently. This contradicts the README ('turned away with the reason and the fix, never silently'). Single-file mode, which onetime uses, is unaffected because two files are refused first. Fix: name both groups in one message.",
+      "owner": "Joseph Pons",
+      "class": "kit"
+    }
+  ],
+  "checked_and_clean": [
+    "Fixes broke nothing found: secret fields keep 16px text and 44-48px touch height; FileDrop errors use the polite region present from load; the uploading button keeps focus (aria-disabled, not disabled) with aria-busy; could-not-send keeps the typed secret; the delete dialog names the item, says it cannot be undone, and puts Keep it before the destructive button.",
+    "Header touch targets unchanged: standalone links keep a 40px tap area on touch (round-1 hit test); the mode links are 44px.",
+    "No placeholders and no staff navigation on any client-facing state at 390, 820 or 1440."
+  ]
+}

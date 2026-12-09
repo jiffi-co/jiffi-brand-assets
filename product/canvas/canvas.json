@@ -1,0 +1,528 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 573,
+      "title": "Contents"
+    },
+    {
+      "file": "FoundationsColour1440.dc.html",
+      "x": 0,
+      "y": 1293,
+      "w": 1440,
+      "h": 4700,
+      "title": "Colour"
+    },
+    {
+      "file": "FoundationsColour1440Dark.dc.html",
+      "x": 1560,
+      "y": 1293,
+      "w": 1440,
+      "h": 4700,
+      "title": "Colour · dark"
+    },
+    {
+      "file": "FoundationsType1440.dc.html",
+      "x": 0,
+      "y": 6413,
+      "w": 1440,
+      "h": 1678,
+      "title": "Type"
+    },
+    {
+      "file": "FoundationsType1440Dark.dc.html",
+      "x": 1560,
+      "y": 6413,
+      "w": 1440,
+      "h": 1678,
+      "title": "Type · dark"
+    },
+    {
+      "file": "FoundationsShape1440.dc.html",
+      "x": 0,
+      "y": 8511,
+      "w": 1440,
+      "h": 2315,
+      "title": "Space, corners and depth"
+    },
+    {
+      "file": "FoundationsShape1440Dark.dc.html",
+      "x": 1560,
+      "y": 8511,
+      "w": 1440,
+      "h": 2315,
+      "title": "Space, corners and depth · dark"
+    },
+    {
+      "file": "FoundationsIcons1440.dc.html",
+      "x": 0,
+      "y": 11246,
+      "w": 1440,
+      "h": 2814,
+      "title": "Icons"
+    },
+    {
+      "file": "FoundationsIcons1440Dark.dc.html",
+      "x": 1560,
+      "y": 11246,
+      "w": 1440,
+      "h": 2814,
+      "title": "Icons · dark"
+    },
+    {
+      "file": "ComponentsFoundations1440.dc.html",
+      "x": 0,
+      "y": 14780,
+      "w": 1440,
+      "h": 844,
+      "title": "Components: foundations"
+    },
+    {
+      "file": "ComponentsFoundations1440Dark.dc.html",
+      "x": 1560,
+      "y": 14780,
+      "w": 1440,
+      "h": 844,
+      "title": "Components: foundations · dark"
+    },
+    {
+      "file": "ComponentsBrand1440.dc.html",
+      "x": 0,
+      "y": 16044,
+      "w": 1440,
+      "h": 2530,
+      "title": "Components: brand"
+    },
+    {
+      "file": "ComponentsBrand1440Dark.dc.html",
+      "x": 1560,
+      "y": 16044,
+      "w": 1440,
+      "h": 2530,
+      "title": "Components: brand · dark"
+    },
+    {
+      "file": "ComponentsActions1440.dc.html",
+      "x": 0,
+      "y": 18994,
+      "w": 1440,
+      "h": 3352,
+      "title": "Components: actions"
+    },
+    {
+      "file": "ComponentsActions1440Dark.dc.html",
+      "x": 1560,
+      "y": 18994,
+      "w": 1440,
+      "h": 3352,
+      "title": "Components: actions · dark"
+    },
+    {
+      "file": "ComponentsInputs1440.dc.html",
+      "x": 0,
+      "y": 22766,
+      "w": 1440,
+      "h": 7379,
+      "title": "Components: inputs, 1 of 3"
+    },
+    {
+      "file": "ComponentsInputs1440Dark.dc.html",
+      "x": 1560,
+      "y": 22766,
+      "w": 1440,
+      "h": 7379,
+      "title": "Components: inputs, 1 of 3 · dark"
+    },
+    {
+      "file": "ComponentsInputsNumberInput1440.dc.html",
+      "x": 0,
+      "y": 30565,
+      "w": 1440,
+      "h": 7033,
+      "title": "Components: inputs, 2 of 3"
+    },
+    {
+      "file": "ComponentsInputsNumberInput1440Dark.dc.html",
+      "x": 1560,
+      "y": 30565,
+      "w": 1440,
+      "h": 7033,
+      "title": "Components: inputs, 2 of 3 · dark"
+    },
+    {
+      "file": "ComponentsInputsTimePicker1440.dc.html",
+      "x": 0,
+      "y": 38018,
+      "w": 1440,
+      "h": 1177,
+      "title": "Components: inputs, 3 of 3"
+    },
+    {
+      "file": "ComponentsInputsTimePicker1440Dark.dc.html",
+      "x": 1560,
+      "y": 38018,
+      "w": 1440,
+      "h": 1177,
+      "title": "Components: inputs, 3 of 3 · dark"
+    },
+    {
+      "file": "ComponentsForms1440.dc.html",
+      "x": 0,
+      "y": 39615,
+      "w": 1440,
+      "h": 4305,
+      "title": "Components: forms"
+    },
+    {
+      "file": "ComponentsForms1440Dark.dc.html",
+      "x": 1560,
+      "y": 39615,
+      "w": 1440,
+      "h": 4305,
+      "title": "Components: forms · dark"
+    },
+    {
+      "file": "ComponentsStatus1440.dc.html",
+      "x": 0,
+      "y": 44340,
+      "w": 1440,
+      "h": 5446,
+      "title": "Components: status"
+    },
+    {
+      "file": "ComponentsStatus1440Dark.dc.html",
+      "x": 1560,
+      "y": 44340,
+      "w": 1440,
+      "h": 5446,
+      "title": "Components: status · dark"
+    },
+    {
+      "file": "ComponentsData1440.dc.html",
+      "x": 0,
+      "y": 50206,
+      "w": 1440,
+      "h": 5904,
+      "title": "Components: data, 1 of 5"
+    },
+    {
+      "file": "ComponentsData1440Dark.dc.html",
+      "x": 1560,
+      "y": 50206,
+      "w": 1440,
+      "h": 5904,
+      "title": "Components: data, 1 of 5 · dark"
+    },
+    {
+      "file": "ComponentsDataDataTable1440.dc.html",
+      "x": 0,
+      "y": 56530,
+      "w": 1440,
+      "h": 7494,
+      "title": "Components: data, 2 of 5"
+    },
+    {
+      "file": "ComponentsDataDataTable1440Dark.dc.html",
+      "x": 1560,
+      "y": 56530,
+      "w": 1440,
+      "h": 7494,
+      "title": "Components: data, 2 of 5 · dark"
+    },
+    {
+      "file": "ComponentsDataList1440.dc.html",
+      "x": 0,
+      "y": 64444,
+      "w": 1440,
+      "h": 5944,
+      "title": "Components: data, 3 of 5"
+    },
+    {
+      "file": "ComponentsDataList1440Dark.dc.html",
+      "x": 1560,
+      "y": 64444,
+      "w": 1440,
+      "h": 5944,
+      "title": "Components: data, 3 of 5 · dark"
+    },
+    {
+      "file": "ComponentsDataSchedule1440.dc.html",
+      "x": 0,
+      "y": 70808,
+      "w": 1440,
+      "h": 6556,
+      "title": "Components: data, 4 of 5"
+    },
+    {
+      "file": "ComponentsDataSchedule1440Dark.dc.html",
+      "x": 1560,
+      "y": 70808,
+      "w": 1440,
+      "h": 6556,
+      "title": "Components: data, 4 of 5 · dark"
+    },
+    {
+      "file": "ComponentsDataTimeline1440.dc.html",
+      "x": 0,
+      "y": 77784,
+      "w": 1440,
+      "h": 1383,
+      "title": "Components: data, 5 of 5"
+    },
+    {
+      "file": "ComponentsDataTimeline1440Dark.dc.html",
+      "x": 1560,
+      "y": 77784,
+      "w": 1440,
+      "h": 1383,
+      "title": "Components: data, 5 of 5 · dark"
+    },
+    {
+      "file": "ComponentsCharts1440.dc.html",
+      "x": 0,
+      "y": 79587,
+      "w": 1440,
+      "h": 7475,
+      "title": "Components: charts, 1 of 2"
+    },
+    {
+      "file": "ComponentsCharts1440Dark.dc.html",
+      "x": 1560,
+      "y": 79587,
+      "w": 1440,
+      "h": 7475,
+      "title": "Components: charts, 1 of 2 · dark"
+    },
+    {
+      "file": "ComponentsChartsLineChart1440.dc.html",
+      "x": 0,
+      "y": 87482,
+      "w": 1440,
+      "h": 5035,
+      "title": "Components: charts, 2 of 2"
+    },
+    {
+      "file": "ComponentsChartsLineChart1440Dark.dc.html",
+      "x": 1560,
+      "y": 87482,
+      "w": 1440,
+      "h": 5035,
+      "title": "Components: charts, 2 of 2 · dark"
+    },
+    {
+      "file": "ComponentsFeedback1440.dc.html",
+      "x": 0,
+      "y": 92937,
+      "w": 1440,
+      "h": 5846,
+      "title": "Components: feedback, 1 of 2"
+    },
+    {
+      "file": "ComponentsFeedback1440Dark.dc.html",
+      "x": 1560,
+      "y": 92937,
+      "w": 1440,
+      "h": 5846,
+      "title": "Components: feedback, 1 of 2 · dark"
+    },
+    {
+      "file": "ComponentsFeedbackNotificationCentre1440.dc.html",
+      "x": 0,
+      "y": 99203,
+      "w": 1440,
+      "h": 4494,
+      "title": "Components: feedback, 2 of 2"
+    },
+    {
+      "file": "ComponentsFeedbackNotificationCentre1440Dark.dc.html",
+      "x": 1560,
+      "y": 99203,
+      "w": 1440,
+      "h": 4494,
+      "title": "Components: feedback, 2 of 2 · dark"
+    },
+    {
+      "file": "ComponentsOverlays1440.dc.html",
+      "x": 0,
+      "y": 104117,
+      "w": 1440,
+      "h": 4923,
+      "title": "Components: overlays"
+    },
+    {
+      "file": "ComponentsOverlays1440Dark.dc.html",
+      "x": 1560,
+      "y": 104117,
+      "w": 1440,
+      "h": 4923,
+      "title": "Components: overlays · dark"
+    },
+    {
+      "file": "ComponentsNavigation1440.dc.html",
+      "x": 0,
+      "y": 109460,
+      "w": 1440,
+      "h": 6345,
+      "title": "Components: navigation, 1 of 3"
+    },
+    {
+      "file": "ComponentsNavigation1440Dark.dc.html",
+      "x": 1560,
+      "y": 109460,
+      "w": 1440,
+      "h": 6345,
+      "title": "Components: navigation, 1 of 3 · dark"
+    },
+    {
+      "file": "ComponentsNavigationOnboardingChecklist1440.dc.html",
+      "x": 0,
+      "y": 116225,
+      "w": 1440,
+      "h": 7218,
+      "title": "Components: navigation, 2 of 3"
+    },
+    {
+      "file": "ComponentsNavigationOnboardingChecklist1440Dark.dc.html",
+      "x": 1560,
+      "y": 116225,
+      "w": 1440,
+      "h": 7218,
+      "title": "Components: navigation, 2 of 3 · dark"
+    },
+    {
+      "file": "ComponentsNavigationStepper1440.dc.html",
+      "x": 0,
+      "y": 123863,
+      "w": 1440,
+      "h": 3472,
+      "title": "Components: navigation, 3 of 3"
+    },
+    {
+      "file": "ComponentsNavigationStepper1440Dark.dc.html",
+      "x": 1560,
+      "y": 123863,
+      "w": 1440,
+      "h": 3472,
+      "title": "Components: navigation, 3 of 3 · dark"
+    },
+    {
+      "file": "ComponentsAssistant1440.dc.html",
+      "x": 0,
+      "y": 127755,
+      "w": 1440,
+      "h": 6652,
+      "title": "Components: the assistant, 1 of 2"
+    },
+    {
+      "file": "ComponentsAssistant1440Dark.dc.html",
+      "x": 1560,
+      "y": 127755,
+      "w": 1440,
+      "h": 6652,
+      "title": "Components: the assistant, 1 of 2 · dark"
+    },
+    {
+      "file": "ComponentsAssistantAISteps1440.dc.html",
+      "x": 0,
+      "y": 134827,
+      "w": 1440,
+      "h": 6012,
+      "title": "Components: the assistant, 2 of 2"
+    },
+    {
+      "file": "ComponentsAssistantAISteps1440Dark.dc.html",
+      "x": 1560,
+      "y": 134827,
+      "w": 1440,
+      "h": 6012,
+      "title": "Components: the assistant, 2 of 2 · dark"
+    },
+    {
+      "file": "OnetimeCreate1440.dc.html",
+      "x": 0,
+      "y": 141559,
+      "w": 1440,
+      "h": 900,
+      "title": "Onetime · Create: ask someone for a secret, signed in",
+      "expand": "fill"
+    },
+    {
+      "file": "OnetimeCreate820.dc.html",
+      "x": 1520,
+      "y": 141559,
+      "w": 820,
+      "h": 1180,
+      "title": "Onetime · Create: ask someone for a secret, at 820"
+    },
+    {
+      "file": "OnetimeCreate390.dc.html",
+      "x": 2420,
+      "y": 141559,
+      "w": 390,
+      "h": 853,
+      "title": "Onetime · Create: ask someone for a secret, on a phone"
+    },
+    {
+      "file": "OnetimeStates1440.dc.html",
+      "x": 0,
+      "y": 142859,
+      "w": 1440,
+      "h": 6308,
+      "title": "Onetime · States: create page (signed out, link ready, answer arrived), request link (answering, nothing to send, file over 250 MB, uploading, could not send, sent, used up, incomplete link), secret link (reveal, passphrase, gone), download interrupted, and My secrets (first use, entries, confirming a delete)"
+    },
+    {
+      "file": "OnetimeStates820.dc.html",
+      "x": 0,
+      "y": 149415,
+      "w": 3520,
+      "h": 6606,
+      "title": "Onetime · States at 820: create page (signed out, link ready, answer arrived), request link (answering, nothing to send, file over 250 MB, uploading, could not send, sent, used up, incomplete link), secret link (reveal, passphrase, gone), download interrupted, and My secrets (first use, entries, confirming a delete)"
+    },
+    {
+      "file": "OnetimeStates390.dc.html",
+      "x": 0,
+      "y": 156141,
+      "w": 3400,
+      "h": 3691,
+      "title": "Onetime · States on a phone: create page (signed out, link ready, answer arrived), request link (answering, nothing to send, file over 250 MB, uploading, could not send, sent, used up, incomplete link), secret link (reveal, passphrase, gone), download interrupted, and My secrets (first use, entries, confirming a delete)"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "foundations",
+      "x": 0,
+      "y": 993,
+      "text": "Foundations · Jiffi SaaS template, light and dark",
+      "kind": "title1",
+      "maxW": 3000
+    },
+    {
+      "id": "components",
+      "x": 0,
+      "y": 14480,
+      "text": "Components · every variant and state, mounted live, light and dark",
+      "kind": "title1",
+      "maxW": 3000
+    },
+    {
+      "id": "onetime",
+      "x": 0,
+      "y": 141259,
+      "text": "Onetime · Jiffi Secure Share: the request screen and the states clients and staff meet, light only (sample names in brackets)",
+      "kind": "title1",
+      "maxW": 3520
+    }
+  ],
+  "designSystems": [
+    {
+      "title": "Jiffi SaaS template product system",
+      "namespace": "jiffi"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

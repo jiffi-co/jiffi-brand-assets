@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Tabs</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Tabs</h1>
+<section data-example="counts" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With counts, opened from the URL</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Tabs" label="Invoice sections" tabs="{{invoiceTabs}}" value="{{tab}}" on-change="{{setTab}}">
+<p style="margin: 0; max-width: 34em;" data-tabs-panel-text="">{{panelText}}</p>
+</x-import>
+<p style="margin: 12px 0 0; color: var(--text-muted);" data-tabs-output="">In the address: ?tab={{tab}}</p>
+</div>
+</section>
+<section data-example="icons" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With icons, the panel rendered by the page</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Tabs" label="Client sections" tabs="{{iconTabs}}"></x-import>
+</div>
+</section>
+<section data-example="overflow" style="display: flex; flex-direction: column; gap: 12px; width: 280px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">When they do not fit, the row scrolls sideways</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Tabs" label="Settings sections" tabs="{{manyTabs}}"></x-import>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":420}}'>
+class Component extends DCLogic {
+  state = {"tab":"line-items"};
+  renderVals() {
+    return Object.assign({"invoiceTabs":["Overview",{"label":"Line items","count":12},{"label":"Payments","count":3,"attention":true,"countLabel":"3 overdue"},"Activity"],"iconTabs":[{"label":"Details","icon":"FileText"},{"label":"Invoices","icon":"Receipt","count":8},{"label":"Sites","icon":"MapPin","count":2},{"label":"History","icon":"History"}],"manyTabs":["Profile","Notifications","Billing","Security","Integrations","Team","Data and privacy"]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { tab: self.state.tab,
+    setTab: (value) => self.setState({ tab: value }),
+    panelText: ({
+      overview: "[Invoice 1042] for [Northside Dental], sent on [3 October] and due on [17 October].",
+      "line-items": "12 line items, from the March maintenance plan to a late fee.",
+      payments: "3 payments are overdue. The next reminder goes out on the due date.",
+      activity: "Opened twice by the client. Sent on [3 October].",
+    })[self.state.tab] }; })());
+  }
+}
+</script>
+</body>
+</html>

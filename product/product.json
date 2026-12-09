@@ -1,0 +1,277 @@
+{
+  "name": "Jiffi SaaS template",
+  "productName": "Jiffi SaaS template",
+  "namespace": "jiffi",
+  "global": "Jiffi",
+  "locale": "en-AU",
+  "currency": "AUD",
+  "lang": "en-AU",
+  "platforms": [
+    "web"
+  ],
+  "purpose": "The starting point for every internal Jiffi product: ops consoles, business dashboards, award and payroll tools, client portals, setup apps, AI assistants, admin screens and client-facing tools such as onetime (1time.prod.jiffi.co).",
+  "positioning": "Turns the Jiffi brand into a calm, clear interface people can work in all day. The work is the loudest thing on screen; the brand shows up in a few deliberate places: the navy rail, the page title, the yellow highlight, and Chaos and Clarity at state changes.",
+  "evidence": [
+    {
+      "claim": "Roles, shapes, type roles and character rules",
+      "source": "Jiffi SaaS template Design System artifact (Jake Shelley), copied to Joseph's account 9 Dec 2026, project/README.md and tokens.css"
+    },
+    {
+      "claim": "Brand palette, type and shape rules",
+      "source": "jiffi-brand-assets brand/visual-system.md (Born, Sep 2025)"
+    }
+  ],
+  "roles": {
+    "primary": {
+      "light": "#0F063C",
+      "dark": "#599CFF"
+    },
+    "ink": {
+      "light": "#0F063C",
+      "dark": "#D5E6FF"
+    },
+    "canvas": {
+      "light": "#F4F4F4",
+      "dark": "#0F063C"
+    },
+    "highlight": {
+      "light": "#FFF58A",
+      "dark": "#FFF58A"
+    },
+    "rail": {
+      "light": "#0F063C",
+      "dark": "#09022E"
+    }
+  },
+  "displayForTitles": true,
+  "shape": {
+    "families": {
+      "press": {
+        "px": 9999,
+        "source": "brand/visual-system.md: pills are reserved for primary CTA buttons; template README: if it is a pill, you can press it"
+      },
+      "control": {
+        "px": 10,
+        "source": "Jiffi SaaS template tokens.css radius-control"
+      },
+      "card": {
+        "px": 12,
+        "source": "Jiffi SaaS template tokens.css radius-md; brand corners 8-12% of the short side"
+      },
+      "pane": {
+        "px": 20,
+        "source": "Jiffi SaaS template tokens.css radius-lg"
+      },
+      "frame": {
+        "px": 32,
+        "source": "Jiffi SaaS template tokens.css radius-xl (sign-in and onboarding frames)"
+      }
+    },
+    "action": "pill",
+    "shell": {
+      "form": "floating",
+      "source": "Jiffi SaaS template README: the inset navy rail, radius-lg, 12px from the canvas edges"
+    },
+    "moves": [
+      {
+        "name": "Chaos and Clarity at state changes",
+        "source": "template 4-characters.md",
+        "where": [
+          "EmptyState",
+          "LoadingState",
+          "sign-in",
+          "setup",
+          "help"
+        ]
+      },
+      {
+        "name": "Yellow highlight means look here",
+        "source": "template README Colour",
+        "where": [
+          "rail counts",
+          "Needs you badge",
+          "search matches",
+          "dark-theme focus"
+        ]
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "pd1",
+      "decision": "Adopt the Jiffi SaaS template as the product system and lift it, rather than design a new one",
+      "why": "It already applies the Born brand to product and has been through impeccable and ui-ux-pro-max; intake goal is that everything looks like it came from the same place",
+      "alternatives": [
+        "A fresh product system from the brand"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd2",
+      "decision": "Platforms: web only in this round",
+      "why": "Intake: onetime is desktop and mobile web; no native surface is planned",
+      "alternatives": [
+        "Add ios-ipados and android specs now"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd3",
+      "decision": "The lifted system publishes as experimental beside the live template, never over it",
+      "why": "product-system rule for an existing system; the live template is Jake's",
+      "alternatives": [],
+      "by": "the skill's rule"
+    },
+    {
+      "id": "pd4",
+      "decision": "Logo clear space set to half the wordmark's height",
+      "why": "The brand says 'the height of the i body'; the i body is about half the wordmark's height, measured by eye from the SVG",
+      "alternatives": [
+        "Leave the kit default"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd5",
+      "decision": "Character states use the template's 3D stills: welcome=clarity, working, done=success, caught-up=calm, needs-person and could-not-load=chaos, nothing-found=inspecting, help=reading",
+      "why": "Template 4-characters.md poses mapped onto the kit's eight states",
+      "alternatives": [
+        "Flat brand SVGs"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd6",
+      "decision": "onetime is light theme only",
+      "why": "The shipped product has no dark mode; adding one is out of scope for this run",
+      "alternatives": [
+        "Draw dark twins"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd7",
+      "decision": "Required fields carry no visible marker; optional fields say \"(optional)\" after the label",
+      "why": "Most fields in these products are required, so marking the few optional ones says the same thing with less noise (the GOV.UK convention). Field sets required and aria-required on every required control, so a screen reader still hears it. Recorded here because product.json accepted takes detector findings only, and the rules review (R9) raised it as an unrecorded deviation",
+      "alternatives": [
+        "Mark every required field with an asterisk and a legend"
+      ],
+      "by": "decided by the run"
+    },
+    {
+      "id": "pd8",
+      "decision": "Onetime's link card keeps the success character beside its title (Link ready, and Your secret has arrived)",
+      "why": "It is an outcome screen in the shipped build (pages/request.md asks for success Clarity there), the only character on the screen, and it marks a finish, not decoration. 4-characters.md now names the case. Craft finding C6",
+      "alternatives": [
+        "Move the character into an EmptyState-style success block",
+        "Drop the character from the card"
+      ],
+      "by": "decided by the run"
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "q1",
+      "question": "Should the lifted system replace the live Jiffi SaaS template once reviewed?",
+      "owner": "Jake Shelley and Joseph Pons",
+      "assumption": "No change to the live template until they read the comparison"
+    }
+  ],
+  "brand": {
+    "name": "Jiffi",
+    "marks": {
+      "full": "../logo/svg/jiffi-wordmark-navy.svg",
+      "full-on-dark": "../logo/svg/jiffi-wordmark-white.svg",
+      "full-ink": "../logo/svg/jiffi-wordmark-black.svg"
+    },
+    "logo": {
+      "clearSpace": 0.5,
+      "minHeight": 28
+    },
+    "character": {
+      "name": "Chaos and Clarity",
+      "poses": {
+        "welcome": "brand/characters/clarity.webp",
+        "working": "brand/characters/working.webp",
+        "done": "brand/characters/success.webp",
+        "caught-up": "brand/characters/calm.webp",
+        "needs-person": "brand/characters/chaos.webp",
+        "nothing-found": "brand/characters/inspecting.webp",
+        "could-not-load": "brand/characters/chaos.webp",
+        "help": "brand/characters/reading.webp"
+      }
+    }
+  },
+  "surfaces": [
+    {
+      "name": "onetime",
+      "boards": "Onetime",
+      "users": "Jiffi staff (signed in with Google) create links and requests; clients answer and open links with no account, often on a phone",
+      "systems": [
+        "onetime API on AWS Lambda",
+        "Google sign-in",
+        "KMS (server-held request keys)"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "widths": [
+        1440,
+        820,
+        390
+      ],
+      "ai": "none"
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Simula",
+      "file": "fonts/Simula-Book.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": {
+        "name": "Commercial licence from Mass-Driver, held by Jiffi Consultancy Pty Ltd for Jiffi brand materials",
+        "file": "fonts/Simula-LICENSE.txt",
+        "source": "jiffi-brand-assets LICENSE"
+      }
+    },
+    {
+      "family": "Satoshi",
+      "file": "fonts/Satoshi-Variable.woff2",
+      "weight": "300 900",
+      "style": "normal",
+      "licence": {
+        "name": "Fontshare Free Font EULA (Indian Type Foundry)",
+        "file": "fonts/Satoshi-LICENSE.txt",
+        "source": "https://www.fontshare.com/fonts/satoshi"
+      }
+    },
+    {
+      "family": "Satoshi",
+      "file": "fonts/Satoshi-VariableItalic.woff2",
+      "weight": "300 900",
+      "style": "italic",
+      "licence": {
+        "name": "Fontshare Free Font EULA (Indian Type Foundry)",
+        "file": "fonts/Satoshi-LICENSE.txt",
+        "source": "https://www.fontshare.com/fonts/satoshi"
+      }
+    }
+  ],
+  "accepted": [
+    {
+      "rule": "side-tab",
+      "page": "*",
+      "selector": "nav-item",
+      "reason": "The 3px bar on the selected rail item is the state indicator WCAG 1.4.11 needs: the selected fill is about 1.3:1 against the rail, the bar is 3:1 or more. It is a navigation convention, not decoration on a card. Kit finding, reported back to Brandi.",
+      "by": "decided by the run"
+    },
+    {
+      "rule": "nested-cards",
+      "page": "OnetimeStates",
+      "selector": "container.rounded-md",
+      "reason": "The FileDrop drop zone inside the client's answer card is an input control inside a form, as the shipped onetime build draws it, not a card inside a card.",
+      "by": "decided by the run"
+    }
+  ]
+}

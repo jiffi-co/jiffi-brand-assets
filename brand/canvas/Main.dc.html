@@ -1,0 +1,189 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<!--
+  Contents page, generated from the resolved system.
+-->
+<x-dc>
+<helmet>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Simula:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=Satoshi:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap">
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+    body {
+      background: #FCFCFD;
+      color: #303033;
+      font-family: 'Satoshi', system-ui, sans-serif;
+      font-synthesis: none;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet { padding: 56px 56px 72px; display: flex; flex-direction: column; gap: 48px; }
+    .sheet__head { display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #303033; padding-bottom: 14px; }
+    .sheet__title { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+    .sheet__sub { color: #6F7075; font-size: 13px; max-width: 62ch; margin: 0; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #6F7075;
+    }
+    .block { display: flex; flex-direction: column; gap: 18px; }
+    .block__title { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #DCDCDF; padding-bottom: 8px; }
+    .block__title h2 { font-family: 'Simula', Georgia, 'Times New Roman', serif; font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+    .block__note { color: #6F7075; font-size: 12px; max-width: 70ch; margin: 0; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .grid { display: grid; gap: 2px; }
+
+  </style>
+</helmet>
+<div class="sheet">
+  <div class="sheet__head">
+    <span class="eyebrow">Jiffi / v0.1.0</span>
+    <h1 class="sheet__title">Jiffi design system</h1>
+    <p class="sheet__sub">Everything on this canvas is generated from one file, so nothing here can drift from what the system actually resolves to. Start with the sheet you need; the values are the values.</p>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>The system at a glance</h2><span class="eyebrow">resolved, not intended</span></div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px;">
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Primary</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;"><span style="width: 13px; height: 13px; background: #0F063C; border: 1px solid #DCDCDF; flex: none;"></span> #0F063C</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Accent</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;"><span style="width: 13px; height: 13px; background: #599CFF; border: 1px solid #DCDCDF; flex: none;"></span> #599CFF</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Display</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">Simula</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Body</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">Satoshi</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Mono</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">—</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Type scale</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">major-third · 1.25 · 16px base</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Measure</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">68 characters</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Spacing</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">4px base · 18 steps</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Shape</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">soft · The quiet default for product UI.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Motion</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">restrained · Short, functional transitions. Nothing announces itself.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Focus</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">2px outline, 2px offset</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Ramps</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">4 palettes, 4 status hues, 12 steps each</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Breakpoints</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">sm 480 · md 768 · lg 1024 · xl 1280</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="eyebrow" style="flex: none; width: 108px;">Content column</span>
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 13px;">592px max, 24px gutter</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>In this set</h2><span class="eyebrow">9 sheets</span></div>
+    <div style="display: flex; flex-direction: column;">
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Palette.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">Every ramp, twelve steps, light and dark, the proportion rule drawn, and the measured contrast table.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Typography.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">The scale, the weights, the faces, the line heights and the measure, set in the real type.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Components.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">The components in light: buttons, fields, cards, states, focus, waiting.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">ComponentsDark.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">The same components in dark, because a theme is not a filter.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Tokens.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">The semantic token layer, which is the layer to build against.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Logo.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">Wordmark construction: tracking, clear space, minimum size, misuse.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Production.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">For the printer, the signwriter and the embroiderer: CMYK, Pantone, RAL, vinyl, thread.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Voice.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">Boilerplate at three lengths, the pitch, key messages by audience, tagline rules.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">Icons.dc.html</span>
+        <span style="font-size: 13px; color: #6F7075;">Eight primitives on the brand grid, and the rules the next fifty are drawn to.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block__title"><h2>Elsewhere</h2><span class="eyebrow">the same system, in other forms</span></div>
+    <div style="display: flex; flex-direction: column;">
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">brand/brand.json</span>
+        <span style="font-size: 13px; color: #6F7075;">The source of truth. Evidence, decisions, open questions, and every choice that made this system.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">brand/tokens/</span>
+        <span style="font-size: 13px; color: #6F7075;">The same system as CSS custom properties, Tailwind, TypeScript, JSON and Style Dictionary.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">brand/brand-book.html</span>
+        <span style="font-size: 13px; color: #6F7075;">The brand guidelines as a deck, one idea per page, logo and misuse drawn; --print for the A4 book.</span>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #DCDCDF;">
+        <span class="mono" style="flex: none; width: 168px; font-size: 12px;">brandi check &lt;paths&gt;</span>
+        <span style="font-size: 13px; color: #6F7075;">Holds real work against this system: off-palette colour, off-brand type, banned vocabulary.</span>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+
+}
+</script>
+</body>
+</html>

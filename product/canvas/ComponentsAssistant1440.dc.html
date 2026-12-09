@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: the assistant, 1 of 2</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: the assistant</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 1 of 2</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="AIAnswer" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AIAnswer</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">What the assistant made, or is making: who made it, the question, its steps, the answer, its sources, its status and the person's next move.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Answered: sources, the caveat, its actions and follow-ups</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.AIAnswer" question="Which invoices are overdue?" steps="{{c0_checked}}" steps-title="Checked [12] invoices in [accounting system]" sources="{{c0_sources}}" caveat="Check [the March payments] first." status="Answered" actions="{{c0_answeredActions}}" suggestions="{{c0_follow}}" on-suggest="{{c0_noop}}">[3] invoices are overdue, worth [$4,280] in total. The oldest, [Invoice 1042] for [Northside Plumbing], is [18] days late.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drafted, with Use this, Edit and Discard</h3><div style="display: block;"><div style="max-width: 640px;"><x-import component-from-global-scope="Jiffi.AIAnswer" question="Draft a reminder for [Invoice 1042]" sources="{{c0_draftSources}}" caveat="Check the amount against [Invoice 1042] first." actions="{{c0_draftActions}}">Hi [Sam], a reminder that [Invoice 1042] for [$1,280] was due on [9 October]. You can pay it from the link in the original email. Thanks, [Jo]</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Working: one step, then Stop</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; width: 100%; align-items: start;">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="How much did [Northside Plumbing] pay in [September]?" thinking="{{c0_thinkingA}}" status="{{c0_statusA}}" on-stop="{{c0_stopA}}">{{c0_textA}}</x-import>
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Why is [Northside Plumbing] paying late?" steps="{{c0_stepsB}}" streaming="{{c0_streamingB}}" status="{{c0_statusB}}" on-stop="{{c0_stopB}}">[Northside Plumbing] has paid [4] of its last [6] invoices late, by [11] days on average</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Failed, with one Try again that keeps focus</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; width: 100%; align-items: start;">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Which invoices are overdue?" steps="{{c0_stepsC}}" steps-title="Checked [12] invoices in [accounting system]" status="{{c0_statusC}}" failed="{{c0_failedC}}" sources="{{c0_sourcesC}}" caveat="{{c0_caveatC}}" on-retry="{{c0_retryC}}">{{c0_textC}}</x-import>
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="What did [Kim's Cafe] order last month?" thinking="{{c0_thinkingD}}" failed="{{c0_failedD}}" on-retry="{{c0_retryD}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stopped: it keeps what it found</h3><div style="display: block;"><div style="max-width: 640px;"><x-import component-from-global-scope="Jiffi.AIAnswer" question="Which clients have not been invoiced for [October]?" steps="{{c0_stoppedSteps}}" status="Stopped" sources="{{c0_stoppedSources}}" caveat="Check [the October jobs] first." actions="{{c0_stoppedActions}}">So far, [Kim's Cafe] and [Harbour Physio] have jobs in [October] with no invoice.</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A proposal waiting inside: its action is the only primary</h3><div style="display: block;"><div style="max-width: 640px;">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Chase the overdue invoices" sources="{{c0_sources}}" caveat="Check [Invoice 1042] first: a part payment came in on [20 October]." status="Answered" actions="{{c0_answeredActions}}">
+<p>[2] of the [3] overdue invoices can be chased today. [Invoice 1051] already has a reminder from [Monday].</p>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" items="{{c0_proposalItems}}" confirm-label="Send 2 reminders" on-confirm="{{c0_noop}}" on-dismiss="{{c0_noop}}" on-edit="{{c0_noop}}" heading-level="4">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">At a phone's width: the footer wraps and holds together</h3><div style="display: block;"><div style="width: 320px;"><x-import component-from-global-scope="Jiffi.AIAnswer" question="Draft a reminder for [Invoice 1042]" sources="{{c0_draftSources}}" caveat="Check the amount first." actions="{{c0_draftActions}}" suggestions="{{c0_phoneFollow}}" on-suggest="{{c0_noop}}">Hi [Sam], a reminder that [Invoice 1042] for [$1,280] was due on [9 October].</x-import></div></div></div>
+</section>
+<section data-board-section="AIDraftedMarker" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AIDraftedMarker</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One line on a draft: who asked the assistant for it, how the brand check went, and who edited it since. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the draft it labels</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; max-width: 560px;">
+<x-import component-from-global-scope="Jiffi.Field" label="Reply to [Sam Lee]">
+<x-import component-from-global-scope="Jiffi.TextArea" id="reply-draft" rows="4" default-value="Hi [Sam], a reminder that [Invoice 1042] for [$1,280] was due on [9 October]. You can pay it from the link in the original email. Thanks, [Jo]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" check="passed" describes="reply-draft"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Each brand check</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; max-width: 560px;">
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" check="passed"></x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" check="issues" issues="{{c1_two}}" issues-href="#brand-issues"></x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" check="checking"></x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]"></x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" check="none"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Edited since, and an auto-draft</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; max-width: 560px;">
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" name="[Jo Ellis]" edited-by="[Sam Lee]" check="checking"></x-import>
+<x-import component-from-global-scope="Jiffi.AIDraftedMarker" trigger="a new enquiry arrived" check="passed"></x-import>
+</div></div></div>
+</section>
+<section data-board-section="AIProposal" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AIProposal</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The assistant asks before it acts, and nothing happens until a person presses the button.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Asking: what will happen, with Approve and Not now</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 100%; align-items: start;" data-approvals="{{c2_approvals}}">
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" items="{{c2_two}}" confirm-label="Send 2 reminders" state="{{c2_approveState}}" result="{{c2_approveResult}}" on-confirm="{{c2_approve}}" on-edit="{{c2_noop}}" on-dismiss="{{c2_noop}}">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" items="{{c2_two}}" confirm-label="Send 2 reminders" state="{{c2_dismissState}}" on-confirm="{{c2_noop}}" on-edit="{{c2_noop}}" on-dismiss="{{c2_dismiss}}" on-undo="{{c2_undo}}">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Failed: never a dead end</h3><div style="display: block;"><div style="max-width: 460px;">
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" items="{{c2_two}}" confirm-label="Send 2 reminders" state="{{c2_retryState}}" result="{{c2_retryResult}}" on-retry="{{c2_retry}}" on-edit="{{c2_noop}}" on-dismiss="{{c2_noop}}" on-undo="{{c2_noop}}">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Five records at most, the rest counted, and the rule behind it</h3><div style="display: block;"><div style="max-width: 560px;">
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Raise the monthly fee for 7 clients?" items="{{c2_seven}}" confirm-label="Raise 7 fees" rule="When a contract renews, raise its fee by [3%]." on-confirm="{{c2_noop}}" on-approve-rule="{{c2_noop}}" on-edit="{{c2_noop}}" on-dismiss="{{c2_noop}}">Their contracts renew on [1 November] with a [3%] rise, and none has been raised yet.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Danger: it deletes</h3><div style="display: block;"><div style="max-width: 460px;">
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Delete 3 draft invoices?" danger="{{c2_yes}}" confirm-label="Delete 3 drafts" items="{{c2_drafts}}" note="They cannot be brought back. Nothing happens until you press Delete 3 drafts." on-confirm="{{c2_noop}}" on-dismiss="{{c2_noop}}">They were made by the import on [2 October] and match invoices that were already sent.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Each outcome, in place for a design</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 100%; align-items: start; align-items: stretch;">
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" state="working" result="Sending 2 reminders by [email system]…">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" state="done" result="Sent 2 reminders by [email system] at 10:14 am.">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" state="dismissed" on-undo="{{c2_noop}}">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" state="failed" result="Couldn't send: [email system] did not answer. Nothing was sent." on-retry="{{c2_noop}}" on-edit="{{c2_noop}}" on-dismiss="{{c2_noop}}">Both are more than 14 days overdue, and neither client has had a reminder this month.</x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":6652}}'>
+class Component extends DCLogic {
+  state = {"c0":{"stopA":false,"stopB":false,"retryC":"failed","retryD":"failed"},"c2":{"approve":"asking","approvals":0,"dismiss":"asking","retry":"failed"}};
+  renderVals() {
+    const vals = Object.assign({"c0_checked":[{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"},{"label":"Checked the totals against [bank feed]","status":"done","detail":"[3] are unpaid, [9] were paid late"},{"label":"Worked out the amounts","status":"done"}],"c0_sources":[{"label":"[March] ledger, [accounting system]","icon":"BookOpen","href":"#march-ledger"},{"label":"[Invoice 1042], line 3","icon":"Receipt","href":"#invoice-1042"},{"label":"[Aged receivables] report","icon":"ChartColumn","href":"#aged-receivables"}],"c0_answeredActions":[{"label":"Draft reminders","variant":"primary","icon":"Sparkles"},{"label":"Copy answer","icon":"Copy"}],"c0_follow":["Which client owes the most?","Show the same for [February]","Who paid late last quarter?"],"c0_draftSources":[{"label":"[Invoice 1042]","icon":"Receipt","href":"#invoice-1042"}],"c0_draftActions":[{"label":"Use this","variant":"primary","icon":"Check"},{"label":"Edit","icon":"Pencil"},{"label":"Discard","variant":"ghost"}],"c0_stoppedSteps":[{"label":"Found [41] jobs in [October]","status":"done","detail":"From [booking system], today at 10:02 am"},{"label":"Checking each job for an invoice","status":"running"},{"label":"Listing the clients","status":"waiting"}],"c0_stoppedSources":[{"label":"[October] jobs, [booking system]","icon":"CalendarDays","href":"#october-jobs"}],"c0_stoppedActions":[{"label":"Ask again","icon":"RotateCcw"}],"c0_proposalItems":[{"title":"[Invoice 1042], [Northside Plumbing]","meta":"[$1,280], [18] days overdue","badge":{"label":"Overdue","tone":"danger"}},{"title":"[Invoice 1047], [Kim's Cafe]","meta":"[$2,100], [15] days overdue","badge":{"label":"Overdue","tone":"danger"}}],"c0_phoneFollow":["Make it shorter","Add the payment link"],"c1_two":2,"c2_two":[{"title":"[Invoice 1042], [Northside Plumbing]","meta":"[$1,280], [18] days overdue","badge":{"label":"Overdue","tone":"danger"}},{"title":"[Invoice 1047], [Kim's Cafe]","meta":"[$2,100], [15] days overdue","badge":{"label":"Overdue","tone":"danger"}}],"c2_seven":[{"title":"[Harbour Physio]","meta":"[$240] a month"},{"title":"[Kim's Cafe]","meta":"[$180] a month"},{"title":"[Northside Plumbing]","meta":"[$320] a month"},{"title":"[Park Lane Dental]","meta":"[$410] a month"},{"title":"[Ridge Electrical]","meta":"[$150] a month"},{"title":"[Seaview Bakery]","meta":"[$95] a month"},{"title":"[Willow Vets]","meta":"[$275] a month"}],"c2_yes":true,"c2_drafts":[{"title":"[D-311], [Harbour Physio]","meta":"[$240]","badge":"Draft"},{"title":"[D-312], [Kim's Cafe]","meta":"[$180]","badge":"Draft"},{"title":"[D-313], [Willow Vets]","meta":"[$275]","badge":"Draft"}]}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ noop: () => {},
+      thinkingA: self.state.stopA ? undefined : "Reading [3] payments from [accounting system]…",
+      statusA: self.state.stopA ? "Stopped" : "Answered",
+      textA: self.state.stopA ? "Stopped before it finished reading the payments." : undefined,
+      stopA: () => self.setState({ stopA: true }),
+      stepsB: [{ label: "Found [6] invoices for [Northside Plumbing]", status: "done" }, { label: "Comparing each due date with its payment", status: "running" }],
+      streamingB: !self.state.stopB,
+      statusB: self.state.stopB ? "Stopped" : "Answered",
+      stopB: () => self.setState({ stopB: true }),
+      stepsC: self.state.retryC === "done"
+        ? [{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"},{"label":"Checked the totals against [bank feed]","status":"done","detail":"[3] are unpaid, [9] were paid late"},{"label":"Worked out the amounts","status":"done"}]
+        : [{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"}, { label: "Checking the totals against [bank feed]", status: self.state.retryC === "working" ? "running" : "failed", detail: self.state.retryC === "working" ? undefined : "It has not answered since 9:42 am" }, { label: "Working out the amounts", status: "waiting" }],
+      statusC: "Answered",
+      failedC: self.state.retryC === "failed" ? "Couldn't reach [bank feed], so nothing is checked yet." : undefined,
+      sourcesC: self.state.retryC === "done" ? [{"label":"[March] ledger, [accounting system]","icon":"BookOpen","href":"#march-ledger"},{"label":"[Invoice 1042], line 3","icon":"Receipt","href":"#invoice-1042"},{"label":"[Aged receivables] report","icon":"ChartColumn","href":"#aged-receivables"}] : undefined,
+      caveatC: self.state.retryC === "done" ? "Check [the March payments] first." : undefined,
+      textC: self.state.retryC === "done" ? "[3] invoices are overdue, worth [$4,280] in total. The oldest, [Invoice 1042] for [Northside Plumbing], is [18] days late." : undefined,
+      retryC: () => {
+        self.setState({ retryC: "working" })
+        setTimeout(() => self.setState({ retryC: "done" }), 1500)
+      },
+      thinkingD: self.state.retryD === "working" ? "Reading [Kim's Cafe] orders from [ordering system]…" : undefined,
+      failedD: self.state.retryD === "failed" ? "Couldn't reach [ordering system]." : undefined,
+      retryD: () => {
+        self.setState({ retryD: "working" })
+        setTimeout(() => self.setState({ retryD: "failed" }), 1500)
+      } }));
+    scoped("c2", (self) => ({ noop: () => {},
+      approvals: self.state.approvals,
+      approveState: self.state.approve,
+      approveResult: self.state.approve === "working" ? "Sending 2 reminders by [email system]…" : "Sent 2 reminders by [email system] at 10:14 am.",
+      // As a product would: the request goes out, and the proposal hears back a moment later.
+      approve: () => {
+        self.setState((s) => ({ approvals: s.approvals + 1 }))
+        setTimeout(() => self.setState({ approve: "working" }), 300)
+        setTimeout(() => self.setState({ approve: "done" }), 1800)
+      },
+      dismissState: self.state.dismiss,
+      dismiss: () => self.setState({ dismiss: "dismissed" }),
+      undo: () => self.setState({ dismiss: "asking" }),
+      retryState: self.state.retry,
+      retryResult: self.state.retry === "working" ? "Sending 2 reminders by [email system]…" : "Couldn't send: [email system] did not answer. Nothing was sent.",
+      retry: () => {
+        self.setState({ retry: "working" })
+        setTimeout(() => self.setState({ retry: "failed" }), 1500)
+      } }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

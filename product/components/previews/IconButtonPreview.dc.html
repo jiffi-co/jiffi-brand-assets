@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>IconButton</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">IconButton</h1>
+<section data-example="variants" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Variants</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.IconButton" icon="Ellipsis" label="More actions for [Invoice 1042]"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [invoices]"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="Copy" label="Copy link to [Invoice 1042]" variant="secondary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="Send" label="Send [message]" variant="primary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="X" label="Remove [receipt.pdf]" variant="danger"></x-import>
+</div>
+</section>
+<section data-example="sizes" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary" size="lg"></x-import>
+</div>
+</section>
+<section data-example="pager" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Previous and next</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous page" variant="secondary" on-click="{{prevPage}}"></x-import>
+<span class="type-meta text-text-muted tabular-nums" data-page="{{page}}">Page {{page}} of 12</span>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronRight" label="Next page" variant="secondary" on-click="{{nextPage}}"></x-import>
+</div>
+</section>
+<section data-example="tooltip" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Tooltip, shown in place for a design</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<div style="padding-top: 36px;"><x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [bank feed]" variant="secondary" tooltip-open="{{yes}}"></x-import></div>
+</div>
+</section>
+<section data-example="disabled" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Disabled, with the reason beside it</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [invoices]" variant="secondary" disabled="{{yes}}"></x-import>
+<span class="type-meta text-text-muted">[Bank feed] is reconnecting</span>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":560}}'>
+class Component extends DCLogic {
+  state = {"page":1};
+  renderVals() {
+    return Object.assign({"yes":true}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { page: self.state.page, prevPage: () => self.setState({ page: Math.max(1, self.state.page - 1) }), nextPage: () => self.setState({ page: Math.min(12, self.state.page + 1) }) }; })());
+  }
+}
+</script>
+</body>
+</html>

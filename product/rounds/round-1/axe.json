@@ -1,0 +1,56 @@
+{
+  "axe": "4.14.0",
+  "pages": 4,
+  "violations": 0,
+  "errors": 0,
+  "retried": 0,
+  "skipped": {
+    "kinds": [
+      "component",
+      "board"
+    ],
+    "rules": [
+      "landmark-no-duplicate-main",
+      "landmark-main-is-top-level",
+      "landmark-unique"
+    ]
+  },
+  "results": [
+    {
+      "kind": "component",
+      "label": "Dialog",
+      "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/DialogPreview.preview.html",
+      "width": 960,
+      "height": 960,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "kind": "component",
+      "label": "Dialog",
+      "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/DialogPreview.preview.html?props=%7B%22dark%22%3Atrue%7D",
+      "width": 960,
+      "height": 960,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "kind": "component",
+      "label": "Menu",
+      "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/MenuPreview.preview.html",
+      "width": 960,
+      "height": 900,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "kind": "component",
+      "label": "Menu",
+      "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/MenuPreview.preview.html?props=%7B%22dark%22%3Atrue%7D",
+      "width": 960,
+      "height": 900,
+      "theme": "dark",
+      "violations": []
+    }
+  ]
+}

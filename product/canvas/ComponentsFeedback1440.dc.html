@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: feedback, 1 of 2</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: feedback</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 1 of 2</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Alert" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Alert</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A message inside a page or card: what happened, what it means, what to do.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Tones</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Alert" icon="Lock" title="Read only">You can view this pay run but not change it. Ask [Sam Lee] for edit access.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="info" title="Pay runs lock at 5 pm on Thursdays">Changes made after that go into next week's run.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="success" title="[Accounting system] connected">Invoices sync every [15] minutes. The last sync was at 9:40 am.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="Your [accounting system] connection expires in [3] days" actions="{{c0_reconnect}}">After that, invoices stop syncing.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="danger" title="Overdue invoices could not load" actions="{{c0_retry}}">[Accounting system] did not answer. Everything else on this page is up to date.</x-import>
+<x-import component-from-global-scope="Jiffi.Alert" tone="ai" title="The assistant drafted [3] replies">Read them before they go. Nothing is sent until you press Send.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Actions under the text below 640px, beside it from 640px</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 360px; max-width: 100%;">
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="[Source] is not responding" actions="{{c0_retryBoth}}">Invoices below are from 9:42 am.</x-import>
+</div>
+<x-import component-from-global-scope="Jiffi.Alert" tone="warning" title="[Source] is not responding" actions="{{c0_retryBoth}}">Invoices below are from 9:42 am.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Dismissible</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><sc-if value="{{c0_approvedShown}}"><x-import component-from-global-scope="Jiffi.Alert" tone="success" title="Pay run approved" on-dismiss="{{c0_dismissApproved}}">[12] payslips go out at 5 pm today.</x-import></sc-if>
+<x-import component-from-global-scope="Jiffi.Button" icon="FileText">View payslips</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Already showing when the page loads</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Alert" tone="warning" role="status" title="[Payroll system] is running slowly">Pay runs may take a few minutes to open. Everything else works as usual.</x-import></div></div>
+</section>
+<section data-board-section="Banner" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Banner</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A one-line Alert across the top of the page's content: sample data, read only, a source that is down, offline.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Uses</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Banner" title="Sample data">Figures and names on this screen are made up.</x-import>
+<x-import component-from-global-scope="Jiffi.Banner" icon="Lock" title="Read only">You can view this pay run but not change it.</x-import>
+<x-import component-from-global-scope="Jiffi.Banner" tone="warning" title="[Source] is not responding" actions="{{c1_bannerRetry}}">Invoices below are from 9:42 am.</x-import>
+<x-import component-from-global-scope="Jiffi.Banner" icon="WifiOff" title="You're offline">Changes will save when the connection is back.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Below 640px of its own width</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 360px; max-width: 100%;">
+<x-import component-from-global-scope="Jiffi.Banner" tone="warning" title="[Source] is not responding" actions="{{c1_bannerRetry}}">Invoices below are from 9:42 am.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Broke while the person was on the page</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Banner" tone="warning" role="alert" title="[Source] stopped responding" actions="{{c1_bannerRetry}}">Invoices below are from 9:42 am.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Dismissible once the state has passed</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><sc-if value="{{c1_backShown}}"><x-import component-from-global-scope="Jiffi.Banner" tone="success" title="[Source] is back" on-dismiss="{{c1_dismissBack}}">Invoices are up to date as of 9:58 am.</x-import></sc-if>
+<x-import component-from-global-scope="Jiffi.Button" icon="Receipt">View invoices</x-import></div></div>
+</section>
+<section data-board-section="Email" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Email</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The system's layout for product emails: the lockup, one heading, the body, one action and the footer. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Timesheets waiting on approval</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Email" heading="[14] timesheets need your approval" body="{{c2_emailBody}}" action="{{c2_emailAction}}" preheader="[14] timesheets from last week are waiting on you." footer="{{c2_emailFooter}}" scheme="{{theme}}" heading-level="{{c2_h3}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A product named for the brand: the mark alone</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Email" product="{{c2_brandName}}" heading="[14] timesheets need your approval" body="{{c2_emailBody}}" scheme="{{theme}}" heading-level="{{c2_h3}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a phone</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="width: 375px;"><x-import component-from-global-scope="Jiffi.Email" heading="[14] timesheets need your approval" body="{{c2_emailBody}}" action="{{c2_emailAction}}" footer="{{c2_emailFooter}}" scheme="{{theme}}" heading-level="{{c2_h3}}"></x-import></div></div></div>
+</section>
+<section data-board-section="EmptyState" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">EmptyState</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Says what is empty and what to do next.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Page</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.EmptyState" size="page" icon="Users" title="No clients yet." actions="{{c3_addClient}}">Add your first client to start sending invoices.</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Section, flat inside a card</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden;">
+<div style="padding: 12px 16px; border-bottom: 1px solid var(--line);"><h3 class="type-heading-sm" style="margin: 0; color: var(--text-strong);">Invoices</h3></div>
+<x-import component-from-global-scope="Jiffi.EmptyState" flat="{{c3_yes}}" icon="ListFilter" title="No invoices match these filters." actions="{{c3_clearFilters}}" heading-level="{{c3_four}}">Try a wider date range, or clear the filters.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Compact, in a narrow pane</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; width: 300px;">
+<x-import component-from-global-scope="Jiffi.EmptyState" size="compact" flat="{{c3_yes}}" icon="CircleCheck" title="All caught up.">Nothing is waiting on you.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Could not load, no access, not found</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start;">
+<x-import component-from-global-scope="Jiffi.EmptyState" icon="CloudOff" title="We couldn't load invoices." actions="{{c3_tryAgain}}">[Source] is not responding. Last checked at 9:42 am.</x-import>
+<x-import component-from-global-scope="Jiffi.EmptyState" icon="Lock" title="You don't have access to pay runs." actions="{{c3_backHome}}">Ask [Sam Lee], your admin, to give you access.</x-import>
+<x-import component-from-global-scope="Jiffi.EmptyState" icon="Search" title="This invoice no longer exists." actions="{{c3_backToList}}">It may have been deleted or merged with another.</x-import>
+</div></div></div>
+</section>
+<section data-board-section="LoadingState" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">LoadingState</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">An area waiting on another system for more than a second: what is happening, an indeterminate bar, and the character working when there is one.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Waiting on another system</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md);">
+<x-import component-from-global-scope="Jiffi.LoadingState" title="Pulling this week's [jobs] from [booking system]" usually="This usually takes about [30] seconds. It carries on if you leave this page." actions="{{c4_runInBackground}}">Your rosters stay as they are until it finishes.</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Over ten seconds, shown at once for a design</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md);">
+<x-import component-from-global-scope="Jiffi.LoadingState" slow="{{c4_yes}}" title="Matching [March] payments to invoices" usually="This usually takes about [2] minutes. It carries on if you leave this page." actions="{{c4_leaveOrCancel}}"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":5846}}'>
+class Component extends DCLogic {
+  state = {"c0":{"approvedDismissed":false},"c1":{"backDismissed":false}};
+  renderVals() {
+    const vals = Object.assign({"c0_reconnect":[{"label":"Reconnect","icon":"RefreshCw"}],"c0_retry":[{"label":"Try again","icon":"RotateCcw"}],"c0_retryBoth":[{"label":"Try again","icon":"RotateCcw"},{"label":"View status","variant":"ghost"}],"c1_bannerRetry":[{"label":"Try again","icon":"RotateCcw"}],"c2_emailBody":["[Sam Lee] and [13] others sent their timesheets for the week of [27 October]. Approve them by [Thursday] so the pay run goes out on time.","If one looks wrong, send it back with a note and they will see it straight away."],"c2_emailAction":{"label":"Review timesheets","href":"https://app.example.com/timesheets"},"c2_emailFooter":["You are getting this because you approve timesheets for [Kestrel Maintenance].",{"label":"Manage email settings","href":"https://app.example.com/settings/email"},"[Kestrel Maintenance Pty Ltd], ABN [12 345 678 901], [Level 4, 12 Example Street, Sydney NSW 2000]. Sent on behalf of [Kestrel Maintenance] by [Product]."],"c2_h3":3,"c3_addClient":[{"label":"Add client","variant":"primary","icon":"Plus"},{"label":"Import clients","icon":"Upload"}],"c3_yes":true,"c3_four":4,"c3_clearFilters":[{"label":"Clear filters","icon":"X"}],"c3_tryAgain":[{"label":"Try again","icon":"RotateCcw"}],"c3_backHome":[{"label":"Back to home","variant":"link","href":"#home"}],"c3_backToList":[{"label":"Back to invoices","variant":"link","href":"#invoices"}],"c4_runInBackground":[{"label":"Run in background"}],"c4_yes":true,"c4_leaveOrCancel":[{"label":"Run in background"},{"label":"Cancel","variant":"ghost"}]}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ approvedShown: !self.state.approvedDismissed,
+      dismissApproved: () => self.setState({ approvedDismissed: true }) }));
+    scoped("c1", (self) => ({ backShown: !self.state.backDismissed,
+      dismissBack: () => self.setState({ backDismissed: true }) }));
+    scoped("c2", (self) => ({ brandName: window.Jiffi.BRAND.name }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Stepper</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Stepper</h1>
+<section data-example="horizontal" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a row, with finished steps to revisit</h2>
+<div style="display: block;">
+<div data-current="{{setupStep}}" style="display: contents;"><x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress" steps="{{setup}}" current="{{setupStep}}" on-step-click="{{goToStep}}"></x-import></div>
+</div>
+</section>
+<section data-example="vertical" style="display: flex; flex-direction: column; gap: 12px; width: 420px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stacked, with descriptions</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Stepper" label="Payroll setup" orientation="vertical" steps="{{payroll}}" current="{{one}}"></x-import>
+</div>
+</section>
+<section data-example="narrow" style="display: flex; flex-direction: column; gap: 12px; width: 320px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A row in a narrow space stacks</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress, narrow" steps="{{setup}}" current="{{two}}"></x-import>
+</div>
+</section>
+<section data-example="done" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Every step finished, inside a flex row</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.Stepper" label="Setup progress, finished" steps="{{setup}}" current="{{four}}"></x-import>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":760}}'>
+class Component extends DCLogic {
+  state = {"setupStep":2};
+  renderVals() {
+    return Object.assign({"setup":["Connect [accounting system]","Invite [your team]","Choose approvers","Send a test invoice"],"one":1,"payroll":[{"label":"Add [your business] details","description":"Name, address and tax number","href":"#business-details"},{"label":"Connect [the bank feed]","description":"We read balances and never move money"},{"label":"Invite [your team]","description":"They get an email to set a password"}],"two":2,"four":4}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { setupStep: self.state.setupStep, goToStep: (i) => self.setState({ setupStep: i }) }; })());
+  }
+}
+</script>
+</body>
+</html>

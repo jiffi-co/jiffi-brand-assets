@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Field</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Field</h1>
+<section data-example="basics" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Label, hint and the optional marker</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Invoice email" hint="Invoices and receipts go here.">
+<x-import component-from-global-scope="Jiffi.TextInput" type="email" autocomplete="email" placeholder="[name]@example.com"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Purchase order" optional="{{yes}}">
+<x-import component-from-global-scope="Jiffi.TextInput" id="purchase-order" placeholder="[PO-1042]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Legal name" required="{{yes}}" hint="As it appears on the [business] registration.">
+<x-import component-from-global-scope="Jiffi.TextInput" autocomplete="organization"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Error, read-only and disabled</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="ABN" error="Enter an ABN with 11 digits">
+<x-import component-from-global-scope="Jiffi.TextInput" inputmode="numeric" default-value="51 824 753"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Payroll ID" hint="Set in [payroll system]. Change it there.">
+<x-import component-from-global-scope="Jiffi.TextInput" readonly="{{yes}}" default-value="[PR-20391]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Cost centre" hint="Only finance can change this.">
+<x-import component-from-global-scope="Jiffi.TextInput" disabled="{{yes}}" default-value="[Operations]"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="wrapper" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Any control, found inside its wrapper</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Category" hint="Sets the account it posts to.">
+<x-import component-from-global-scope="Jiffi.Select" placeholder="Choose a [category]" options="{{categories}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Quantity" hint="From 1 to 99.">
+<x-import component-from-global-scope="Jiffi.NumberInput" min="{{one}}" max="{{ninetyNine}}" default-value="{{three}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Reference" hint="Plain markup, wired by the Field." required="{{yes}}">
+<div data-plain=""><input class="h-9 w-full min-w-0 rounded-control border border-line-control bg-surface px-3 type-body text-text placeholder:text-text-subtle focus-visible:border-focus focus-visible:shadow-[0_0_0_1px_var(--focus)] focus-visible:outline-hidden" placeholder="[INV-0042]"></div>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="blur" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Checked when the person leaves the field</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Mobile" hint="10 digits, starting 04." error="{{mobileError}}">
+<x-import component-from-global-scope="Jiffi.TextInput" type="tel" inputmode="numeric" autocomplete="tel" on-blur="{{checkMobile}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Postcode">
+<x-import component-from-global-scope="Jiffi.TextInput" inputmode="numeric" autocomplete="postal-code"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":600}}'>
+class Component extends DCLogic {
+  state = {"mobileError":""};
+  renderVals() {
+    return Object.assign({"yes":true,"categories":["Travel","Meals","Equipment","Software"],"one":1,"ninetyNine":99,"three":3}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { mobileError: self.state.mobileError, checkMobile: (event) => self.setState({ mobileError: /^04\d{8}$/.test(event.target.value.replace(/\s/g, "")) ? "" : "Enter a mobile number with 10 digits, starting 04" }) }; })());
+  }
+}
+</script>
+</body>
+</html>

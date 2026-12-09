@@ -1,0 +1,436 @@
+{
+  "brand": "Jiffi",
+  "version": "0.1.0",
+  "generated": "2026-12-09T08:59:27.239Z",
+  "palette": {
+    "#FCFCFF": "brand.1 (light)",
+    "#F7F8FF": "brand.2 (light)",
+    "#F0F1FF": "accent.bg",
+    "#E8EBFE": "accent.bg-hover",
+    "#E0E3FC": "brand.5 (light)",
+    "#D6DAF9": "brand.6 (light)",
+    "#CACEF3": "accent.border",
+    "#B6BBEB": "brand.8 (light)",
+    "#0F063C": "accent.solid-strong",
+    "#0A0033": "accent.solid-hover",
+    "#676B9F": "accent.text",
+    "#2C2E46": "brand.12 (light)",
+    "#111113": "brand.1 (dark)",
+    "#18191D": "brand.2 (dark)",
+    "#20212C": "accent.bg",
+    "#272937": "accent.bg-hover",
+    "#2E3044": "brand.5 (dark)",
+    "#373951": "brand.6 (dark)",
+    "#454766": "accent.border",
+    "#5B5E88": "brand.8 (dark)",
+    "#150D46": "accent.solid-hover",
+    "#A9AFE8": "focus.ring",
+    "#E9EBFF": "brand.12 (dark)",
+    "#FCFCFD": "text.inverted",
+    "#F8F8F9": "surface.sunken",
+    "#F2F2F4": "control.bg",
+    "#ECECEE": "control.bg-hover",
+    "#E4E5E7": "control.bg-active",
+    "#DCDCDF": "border.subtle",
+    "#D0D1D4": "border.default",
+    "#BEBFC4": "text.disabled",
+    "#121318": "neutral.9 (dark)",
+    "#0C0C11": "neutral.10 (light)",
+    "#6F7075": "text.secondary",
+    "#303033": "text.primary",
+    "#111111": "text.inverted",
+    "#191919": "surface.sunken",
+    "#222223": "control.bg",
+    "#2A2A2B": "control.bg-hover",
+    "#323234": "control.bg-active",
+    "#3B3B3E": "border.subtle",
+    "#4A4A4D": "border.default",
+    "#616266": "text.disabled",
+    "#191A1F": "neutral.10 (dark)",
+    "#B3B4BA": "text.secondary",
+    "#ECECF0": "text.primary",
+    "#FBFDFF": "info.1 (light)",
+    "#F5F9FF": "accent1.2 (light)",
+    "#EBF3FF": "accent1.3 (light)",
+    "#E1EDFF": "accent1.4 (light)",
+    "#D6E6FF": "accent1.5 (light)",
+    "#C8DEFF": "accent1.6 (light)",
+    "#B5D3FF": "accent1.7 (light)",
+    "#98C1FF": "accent1.8 (light)",
+    "#599CFF": "accent1.9 (dark)",
+    "#4C92F9": "accent1.10 (light)",
+    "#396FBF": "accent1.11 (light)",
+    "#183053": "accent1.12 (light)",
+    "#0F1115": "accent1.1 (dark)",
+    "#141920": "accent1.2 (dark)",
+    "#192332": "accent1.3 (dark)",
+    "#1D2B3F": "accent1.4 (dark)",
+    "#21324C": "accent1.5 (dark)",
+    "#253C5D": "accent1.6 (dark)",
+    "#2C4A78": "accent1.7 (dark)",
+    "#3762A2": "accent1.8 (dark)",
+    "#6BA6FF": "accent1.10 (dark)",
+    "#85B6FF": "accent1.11 (dark)",
+    "#E2EEFF": "accent1.12 (dark)",
+    "#FDFDF8": "accent2.1 (light)",
+    "#FAF9F0": "accent2.2 (light)",
+    "#F5F4E3": "accent2.3 (light)",
+    "#EFEED5": "accent2.4 (light)",
+    "#E9E7C7": "accent2.5 (light)",
+    "#E2DFB5": "accent2.6 (light)",
+    "#D8D49F": "accent2.7 (light)",
+    "#C9C37D": "accent2.8 (light)",
+    "#FFF58A": "accent2.9 (dark)",
+    "#F6EB79": "accent2.10 (light)",
+    "#7B7210": "accent2.11 (light)",
+    "#353108": "accent2.12 (light)",
+    "#12110E": "accent2.1 (dark)",
+    "#1A1913": "accent2.2 (dark)",
+    "#242314": "accent2.3 (dark)",
+    "#2D2B15": "accent2.4 (dark)",
+    "#363315": "accent2.5 (dark)",
+    "#413D16": "accent2.6 (dark)",
+    "#514C1A": "accent2.7 (dark)",
+    "#6B641E": "accent2.8 (dark)",
+    "#FFF9B1": "accent2.10 (dark)",
+    "#C0B861": "accent2.11 (dark)",
+    "#F3EFC3": "accent2.12 (dark)",
+    "#FFFCFB": "danger.1 (light)",
+    "#FFF6F5": "danger.2 (light)",
+    "#FFEEEC": "danger.bg",
+    "#FEE6E3": "danger.4 (light)",
+    "#FBDDD9": "danger.5 (light)",
+    "#F7D2CD": "danger.6 (light)",
+    "#F1C5BF": "danger.border",
+    "#E8AFA8": "danger.8 (light)",
+    "#AC635B": "danger.solid",
+    "#A45951": "danger.10 (light)",
+    "#9A5D56": "danger.text",
+    "#442824": "danger.12 (light)",
+    "#131010": "danger.1 (dark)",
+    "#1D1717": "danger.2 (dark)",
+    "#2B1F1D": "danger.bg",
+    "#362523": "danger.4 (dark)",
+    "#422B29": "danger.5 (dark)",
+    "#503330": "danger.6 (dark)",
+    "#643F3B": "danger.border",
+    "#85534D": "danger.8 (dark)",
+    "#B86A62": "danger.10 (dark)",
+    "#E4A198": "danger.text",
+    "#FFE6E3": "danger.12 (dark)",
+    "#FEFCF9": "warning.1 (light)",
+    "#FCF8F1": "warning.2 (light)",
+    "#FAF1E5": "warning.bg",
+    "#F6EAD9": "warning.4 (light)",
+    "#F2E3CC": "warning.5 (light)",
+    "#ECDABE": "warning.6 (light)",
+    "#E4CEAC": "warning.border",
+    "#D7BB8F": "warning.8 (light)",
+    "#D9B06F": "warning.solid",
+    "#D1A661": "warning.10 (light)",
+    "#8A6A35": "warning.text",
+    "#3C2E16": "warning.12 (light)",
+    "#12110F": "warning.1 (dark)",
+    "#1B1914": "warning.2 (dark)",
+    "#272118": "warning.bg",
+    "#31291B": "warning.4 (dark)",
+    "#3C301E": "warning.5 (dark)",
+    "#483922": "warning.6 (dark)",
+    "#5A4729": "warning.border",
+    "#775E34": "warning.8 (dark)",
+    "#E5B974": "warning.10 (dark)",
+    "#D1AE78": "warning.text",
+    "#FDEACD": "warning.12 (dark)",
+    "#FAFDFB": "success.1 (light)",
+    "#F4FAF5": "success.2 (light)",
+    "#EAF6EB": "success.bg",
+    "#E1F2E2": "success.4 (light)",
+    "#D6ECD8": "success.5 (light)",
+    "#CAE5CD": "success.6 (light)",
+    "#BBDBBE": "success.border",
+    "#A3CCA7": "success.8 (light)",
+    "#508A59": "success.solid",
+    "#44824F": "success.10 (light)",
+    "#4E7D54": "success.text",
+    "#213624": "success.12 (light)",
+    "#101210": "success.1 (dark)",
+    "#161A16": "success.2 (dark)",
+    "#1C251D": "success.bg",
+    "#212E23": "success.4 (dark)",
+    "#263728": "success.5 (dark)",
+    "#2C422F": "success.6 (dark)",
+    "#37523A": "success.border",
+    "#476D4C": "success.8 (dark)",
+    "#569460": "success.10 (dark)",
+    "#91C397": "success.text",
+    "#DAF5DD": "success.12 (dark)",
+    "#F3F9FF": "info.2 (light)",
+    "#E8F4FF": "info.bg",
+    "#DEEFFD": "info.4 (light)",
+    "#D3E8FB": "info.5 (light)",
+    "#C6E0F7": "info.6 (light)",
+    "#B5D5F1": "info.border",
+    "#9BC5E8": "info.8 (light)",
+    "#4580AF": "info.solid",
+    "#3877A8": "info.10 (light)",
+    "#45759C": "info.text",
+    "#1D3345": "info.12 (light)",
+    "#0F1113": "info.1 (dark)",
+    "#151A1D": "info.2 (dark)",
+    "#1B232B": "info.bg",
+    "#1F2C37": "info.4 (dark)",
+    "#233442": "info.5 (dark)",
+    "#283E50": "info.6 (dark)",
+    "#324D65": "info.border",
+    "#406686": "info.8 (dark)",
+    "#4B89BB": "info.10 (dark)",
+    "#88BAE5": "info.text",
+    "#DEEFFF": "info.12 (dark)",
+    "#FFFFFF": "white",
+    "#000000": "black"
+  },
+  "fonts": {
+    "display": "Simula",
+    "body": "Satoshi",
+    "mono": null
+  },
+  "bannedFonts": [
+    "Inter",
+    "Roboto",
+    "Arial",
+    "system-ui",
+    "-apple-system",
+    "BlinkMacSystemFont",
+    "SF Pro",
+    "Fraunces",
+    "Poppins",
+    "Montserrat"
+  ],
+  "bannedWords": [
+    "leverage",
+    "synergy",
+    "paradigm",
+    "holistic",
+    "ecosystem",
+    "utilise",
+    "facilitate",
+    "streamline",
+    "best-in-class",
+    "thought leadership",
+    "disrupt",
+    "innovative",
+    "scalable solution",
+    "deep dive",
+    "touch base",
+    "circle back",
+    "move the needle",
+    "low-hanging fruit"
+  ],
+  "slopRules": [
+    {
+      "rule": "banned_fonts",
+      "severity": "p0",
+      "patterns": 10
+    },
+    {
+      "rule": "banned_hex.ai_default_indigo",
+      "severity": "p0",
+      "patterns": 7
+    },
+    {
+      "rule": "banned_hex.purple_violet_family",
+      "severity": "p1",
+      "patterns": 20
+    },
+    {
+      "rule": "banned_hex.trust_gradient_blue",
+      "severity": "p0",
+      "patterns": 13
+    },
+    {
+      "rule": "banned_hex.trust_gradient_cyan",
+      "severity": "p0",
+      "patterns": 8
+    },
+    {
+      "rule": "banned_hex.ai_default_grounds",
+      "severity": "watch",
+      "patterns": 6
+    },
+    {
+      "rule": "banned_hex.ai_default_accents",
+      "severity": "watch",
+      "patterns": 7
+    },
+    {
+      "rule": "banned_hex.cream_terracotta_pair",
+      "severity": "watch",
+      "patterns": 0,
+      "note": "Fires when any ai_default_grounds cream value is used as a page background in the same file as any ai_default_accents warm value. Requires a recorded justification, not a fix."
+    },
+    {
+      "rule": "css_patterns.left_accent_card",
+      "severity": "p0",
+      "patterns": 1,
+      "note": "A rounded card with a left accent stripe, which is the most-generated component on the internet. Declaration order in CSS is arbitrary, so both orders are matched; requiring border-left first missed half of them."
+    },
+    {
+      "rule": "css_patterns.multi_hue_gradient",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.gradient_of_banned_hue",
+      "severity": "p1",
+      "patterns": 1,
+      "note": "A purple or indigo gradient, which is the most recognisable machine-made design tell there is. The three-stop rule above misses the two-stop form, and two stops is how it is usually written."
+    },
+    {
+      "rule": "css_patterns.gradient_keyword",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.gradient_text",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.glassmorphism",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.blur_orb",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.uniform_shadow",
+      "severity": "p2",
+      "patterns": 0,
+      "note": "More than 4 distinct selectors declaring box-shadow with no other elevation cue present."
+    },
+    {
+      "rule": "css_patterns.centred_body",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.pure_black_dark_mode",
+      "severity": "p1",
+      "patterns": 1
+    },
+    {
+      "rule": "css_patterns.focus_outline_removed",
+      "severity": "p0",
+      "patterns": 1,
+      "note": "A removed focus outline with no replacement fails WCAG 2.2 2.4.7. `unless` stands the rule down only when a :focus-visible block in the same file actually draws a replacement, an outline or a box-shadow that is not none. Merely mentioning :focus-visible is not a replacement, and `button:focus-visible { outline: 0 }` is the fault itself, with or without an `!important` after the zero."
+    },
+    {
+      "rule": "css_patterns.animation_without_reduced_motion",
+      "severity": "p2",
+      "patterns": 1,
+      "note": "Anything that animates has to say what it does when motion is unwelcome. 2.3.3 is Level AAA, so this is a house rule, and it is one worth keeping."
+    },
+    {
+      "rule": "thresholds.raw_hex_outside_root",
+      "severity": "p1",
+      "patterns": 0,
+      "max": 12,
+      "note": "hex literals inside <style> but outside the :root { } block"
+    },
+    {
+      "rule": "thresholds.accent_uses_in_body",
+      "severity": "p1",
+      "patterns": 0,
+      "max": 6,
+      "recommended": 2,
+      "note": "occurrences of var(--accent) in the HTML body with <style> stripped"
+    },
+    {
+      "rule": "thresholds.distinct_radii",
+      "severity": "p2",
+      "patterns": 0,
+      "max": 3,
+      "note": "distinct non-zero border-radius values declared in the file"
+    },
+    {
+      "rule": "thresholds.uppercase_no_tracking",
+      "severity": "p1",
+      "patterns": 0,
+      "note": "text-transform: uppercase declared without letter-spacing >= 0.06em"
+    },
+    {
+      "rule": "banned_copy.filler",
+      "severity": "p0",
+      "patterns": 7
+    },
+    {
+      "rule": "banned_copy.invented_metric",
+      "severity": "p0",
+      "patterns": 6
+    },
+    {
+      "rule": "banned_copy.generic_marketing",
+      "severity": "p1",
+      "patterns": 10
+    },
+    {
+      "rule": "banned_copy.ai_punctuation",
+      "severity": "p1",
+      "patterns": 1,
+      "note": "An em or en dash used as a sentence break. Generated prose reaches for it far more than written prose does, and once you have seen it you cannot stop seeing it. Written as escapes so this document does not trip its own rule. A comma, a full stop or a pair of brackets says the same thing. Letters both sides, because a numeric range is what an en dash is for."
+    },
+    {
+      "rule": "banned_copy.apologetic_error",
+      "severity": "p2",
+      "patterns": 3
+    },
+    {
+      "rule": "banned_emoji",
+      "severity": "p0",
+      "patterns": 20
+    },
+    {
+      "rule": "banned_hosts",
+      "severity": "p1",
+      "patterns": 8
+    },
+    {
+      "rule": "structural.three_column_feature_grid",
+      "severity": "p1",
+      "patterns": 0,
+      "note": "A grid of exactly 3 equal children each containing an icon element plus a heading plus a paragraph."
+    },
+    {
+      "rule": "structural.sequence_numbering",
+      "severity": "watch",
+      "patterns": 1,
+      "note": "Numbers 01/02/03 in sequence. A watch rather than a fault, because the rule cannot tell a claimed sequence from a real one and plenty of content is genuinely ordered. The failing form is this correlated with a three-column equal grid, which the canvas validator checks directly."
+    },
+    {
+      "rule": "structural.default_skeleton",
+      "severity": "p2",
+      "patterns": 0,
+      "note": "Section headings matching hero, features, pricing, faq, cta in that order with no other section type present."
+    },
+    {
+      "rule": "structural.eyebrow_on_every_section",
+      "severity": "p2",
+      "patterns": 0,
+      "note": "More than 2 elements with text-transform uppercase, font-size <= 12px, immediately preceding an h2."
+    },
+    {
+      "rule": "placeholder_form",
+      "severity": "info",
+      "patterns": 1
+    }
+  ],
+  "contrastFloors": {
+    "bodyText": 4.5,
+    "largeText": 3,
+    "nonText": 3,
+    "focusRing": 3
+  }
+}

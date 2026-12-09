@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Space, corners and depth</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Space, corners and depth</h1>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Spacing</h2>
+<div style="display: flex; flex-direction: column; gap: 10px;">
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-0.5 · 2px</p><div style="height: 12px; width: 2px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-1 · 4px</p><div style="height: 12px; width: 4px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-1.5 · 6px</p><div style="height: 12px; width: 6px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-2 · 8px</p><div style="height: 12px; width: 8px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-3 · 12px</p><div style="height: 12px; width: 12px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-4 · 16px</p><div style="height: 12px; width: 16px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-5 · 20px</p><div style="height: 12px; width: 20px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-6 · 24px</p><div style="height: 12px; width: 24px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-8 · 32px</p><div style="height: 12px; width: 32px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-10 · 40px</p><div style="height: 12px; width: 40px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-12 · 48px</p><div style="height: 12px; width: 48px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; align-items: center;"><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">space-16 · 64px</p><div style="height: 12px; width: 64px; background: var(--primary); border-radius: var(--radius-xs);"></div></div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Corners</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 3px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-xs · 3px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Checkboxes, keyboard keys, tooltips and tiny marks.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The kit's: from the brand's scale, its xs step (3px)</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 5px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-sm · 5px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Badges and tags.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The kit's: from the brand's scale, its sm step (5px)</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 10px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-control · 10px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Inputs, selects and menu items.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: Jiffi SaaS template tokens.css radius-control</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 12px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-md · 12px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Cards, popovers and toasts.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: Jiffi SaaS template tokens.css radius-md; brand corners 8-12% of the short side</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 12px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-list · 12px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Menus, selects and listboxes: their items sit 4px inside them.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The kit's: the control radius plus the list's 4px padding, held to the card radius</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 20px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-lg · 20px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Panes and dialogs.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: Jiffi SaaS template tokens.css radius-lg</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 20px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-xl · 20px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Sign-in and onboarding frames.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The kit's: from the brand's scale, its 2xl step (21px), held to the pane radius (20px)</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 32px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-frame · 32px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Photos and the frames around them.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: Jiffi SaaS template tokens.css radius-xl (sign-in and onboarding frames)</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 20px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-rail · 20px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">The rail, the drawer it becomes on a phone, and sheets: what is attached to the window.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: Jiffi SaaS template README: the inset navy rail, radius-lg, 12px from the canvas edges</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 9999px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-action · 9999px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">Whatever a person can press: buttons, filter chips, segmented controls and the switch.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The brand's: brand/visual-system.md: pills are reserved for primary CTA buttons; template README: if it is a pill, you can press it</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start; width: 200px;"><div style="width: 120px; height: 72px; background: var(--surface); border: 1px solid var(--line-control); border-radius: 9999px;"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">radius-pill · 9999px</p><p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; color: var(--text);">The full round, for avatars, dots and counts. Whatever a person can press takes radius-action.</p><p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The kit's: the full round, the same for every brand</p></div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">The shell and the brand's own shapes</h2>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text); max-width: var(--measure, 40em);">The rail floats, 8px in from the window edge. The brand's: Jiffi SaaS template README: the inset navy rail, radius-lg, 12px from the canvas edges</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text); max-width: var(--measure, 40em);">Chaos and Clarity at state changes, on EmptyState and LoadingState and sign-in and setup and help. The brand's: template 4-characters.md</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text); max-width: var(--measure, 40em);">Yellow highlight means look here, on rail counts and Needs you badge and search matches and dark-theme focus. The brand's: template README Colour</p>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Shadows</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; padding: 8px;">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-xs);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-xs</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">Small raised controls.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-sm);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-sm</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">Cards on the canvas, and tooltips. None inside a pane.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-md);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-md</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">Menus and toggletips.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-lg);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-lg</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">Popovers, toasts and a card being dragged.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-xl);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-xl</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">Dialogs and sheets: one per screen at most.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 160px; height: 96px; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-rail);"></div><p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted);">shadow-rail</p><p style="margin: 0; max-width: 200px; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">The rail: lifted when it floats, none when it meets the window edge (transparent, as a shadow list cannot hold none).</p></div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Sizes</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 2px; color: var(--text);">
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">control-sm</span> · 32px: Compact buttons, inputs and chips in toolbars and tables. 40px on touch.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">control-md</span> · 36px: The default control. 44px on touch.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">control-lg</span> · 44px: Sign-in and the ask bar. 48px on touch.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">row-compact</span> · 40px: Operations tables people scan all day.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">row</span> · 48px: The default table row.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">rail-width</span> · 240px: The full rail.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">rail-collapsed</span> · 72px: The rail as icons, from 1024 to 1279px.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">shell-inset</span> · 8px: How far the rail and the drawer sit in from the window edge: 8px when the rail floats, none when it meets the edge.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">rail-outline</span> · 1px: The line round a floating rail. A rail that meets the edge keeps only the line on its inner side.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">header-height</span> · 64px: The workspace header.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">icon-sm</span> · 14px: Chips and meta lines.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">icon-md</span> · 16px: Buttons, inputs, menus and tables.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">icon-lg</span> · 20px: Empty states and the rail.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">content-max</span> · 1200px: Reading and settings pages cap here. Tables and boards go full width.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">measure</span> · 30em: Prose cap, about 70 characters. Never cap prose in ch. Check it against the real face with the detector's line-length rule.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">focus-width</span> · 2px: The focus outline.</li>
+<li style="font-size: 13px; line-height: 20px;"><span style="font-family: var(--font-mono);">focus-offset</span> · 2px: The gap between a control and its focus outline.</li>
+</ul>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":2315}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return Object.assign({ theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

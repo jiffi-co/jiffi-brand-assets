@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<!--
+  Proof: onetime home at 1time.prod.jiffi.co, signed-in Jiffi staff member.
+  Type: Simula 56 display (Book only), Satoshi 19 lead, 16 body, 15 labels
+  Colour: navy text on off-white page and white card; Blue Tint 3 for the calm panel;
+          yellow only as the highlight fill behind one word and in Clarity
+  Shape: card 24, panel 20, fields 10, chips 8; the pill is the primary CTA only
+  Signature: Clarity, once, small, beside what happens to the secret
+-->
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ovo&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap">
+  <style>
+    /* ===== BRAND FONTS: START =====
+       Simula and Satoshi are not on Google Fonts. These src urls point at the repo's
+       font files (relative to brand/proof/). At publish time swap each url() for the
+       uploaded asset URL. Ovo and Plus Jakarta Sans (Google) then Georgia and Arial
+       are the fallbacks named in brand/visual-system.md. */
+    @font-face {
+      font-family: 'Simula';
+      src: url("/_blob/67ab39ccd66d7dec215036a668b446c8") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Satoshi';
+      src: url("/_blob/6de95623d36410f2ca308780616e11af") format("woff2");
+      font-weight: 300 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    /* ===== BRAND FONTS: END ===== */
+
+    :root {
+      /* Values from tokens/tokens.css; the last four are proof-local UI steps. */
+      --jiffi-navy: #0F063C;
+      --jiffi-blue: #599CFF;
+      --jiffi-yellow: #FFF58A;
+      --jiffi-off-white: #F4F4F4;
+      --jiffi-white: #FFFFFF;
+      --jiffi-blue-tint-3: #D5E6FF;
+      --jiffi-text-muted: #4A4366;
+      --jiffi-border: #E2E2EA;
+      --ui-border-field: #B9B4CC;
+      --ui-text-placeholder: #6B6585;
+      --ui-navy-hover: #241A55;
+      --ui-surface-sunk: #E7E7EC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--jiffi-navy);
+      font-family: 'Satoshi', 'Plus Jakarta Sans', Arial, sans-serif;
+      letter-spacing: -0.01em;
+      font-synthesis: none;
+      -webkit-font-smoothing: antialiased;
+    }
+    .serif { font-family: 'Simula', 'Ovo', Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+    h1, h2, h3, p, ol, ul { margin: 0; }
+    a { color: var(--jiffi-navy); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--jiffi-navy); outline-offset: 3px; }
+    svg { display: block; flex: none; }
+    body { background: var(--jiffi-off-white); }
+    .field-label { font-weight: 700; font-size: 15px; }
+    .hint { font-size: 14px; color: var(--jiffi-text-muted); line-height: 1.4; }
+    .input {
+      height: 52px; border: 1.5px solid var(--ui-border-field); border-radius: 8px; background: var(--jiffi-white);
+      padding: 0 16px; display: flex; align-items: center; font-size: 17px; color: var(--jiffi-navy);
+    }
+    .input.is-focus { border-color: var(--jiffi-navy); box-shadow: 0 0 0 4px var(--jiffi-blue); }
+    .placeholder { color: var(--ui-text-placeholder); }
+    .seg { display: flex; gap: 8px; }
+    .seg-opt {
+      height: 44px; padding: 0 18px; border-radius: 8px; border: 1.5px solid var(--ui-border-field); background: var(--jiffi-white);
+      display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; color: var(--jiffi-navy);
+    }
+    .seg-opt[aria-checked="true"] { border: 2px solid var(--jiffi-navy); font-weight: 700; background: var(--jiffi-blue-tint-3); }
+    .pill {
+      height: 56px; padding: 0 32px; border-radius: 9999px; background: var(--jiffi-navy); color: var(--jiffi-white); border: 0;
+      font: inherit; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; display: inline-flex; align-items: center; white-space: nowrap; flex: none;
+    }
+    .pill:hover { background: var(--ui-navy-hover); }
+    .tab {
+      flex: 1; height: 52px; border-radius: 8px; border: 0; background: transparent; color: var(--jiffi-navy);
+      font: inherit; font-size: 16px; font-weight: 500; letter-spacing: -0.01em;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+    }
+    .tab[aria-selected="true"] { background: var(--jiffi-white); font-weight: 700; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.10); }
+    mark { background: var(--jiffi-yellow); color: var(--jiffi-navy); padding: 0 0.12em; border-radius: 8px; }
+  </style>
+</helmet>
+<div style="width: 1440px; min-height: 1600px; background: var(--jiffi-off-white); display: flex; flex-direction: column;">
+
+  <header style="height: 80px; background: var(--jiffi-white); border-bottom: 1px solid var(--jiffi-border); padding: 0 48px; display: flex; align-items: center; justify-content: space-between;">
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="115.73 115.73 438.12 182.12" role="img" aria-label="Jiffi" style="height: 32px; width: auto;"><path fill="#0f063c" d="M542.08,193.01c0-7.33-5.9-13.28-13.23-13.35v-.02l-13.13-.12c-8.24-.07-14.96,6.58-14.96,14.82v63.82c0,23.8-14.52,17.26-14.52,29.82,0,6,4.45,7.32,12.04,7.32h43.53c7.59,0,12.04-1.31,12.04-7.32,0-12.56-11.76-6.02-11.76-29.82v-65.14h0Z"/><path fill="#0f063c" d="M189.13,236.28c0,26.31-5.78,40.26-17.62,40.26-10.52,0-14.47-9.74-17.1-25.78-1.31-10.26-7.36-18.42-19.73-18.42-9.74,0-18.95,6.31-18.95,20.26,0,23.42,17.89,45.26,53.15,45.25,51.94,0,60.52-23.77,61.58-69.21v-97.76c0-8.36-6.57-15.15-14.93-15.15h-28.49c-11.83,0-15.52,2.1-15.52,8.42,0,14.21,17.62,6.31,17.62,38.42v73.71h0Z"/><path fill="#0f063c" d="M519.71,170.14c13.41.68,24.42-10.33,23.74-23.74-.58-11.48-9.91-20.81-21.39-21.39-13.41-.68-24.42,10.33-23.74,23.74.58,11.48,9.91,20.81,21.39,21.39Z"/><path fill="#0f063c" d="M291.38,193.01c0-7.33-5.9-13.28-13.23-13.35v-.02l-13.13-.12c-8.24-.07-14.96,6.58-14.96,14.82v63.82c0,23.8-11.77,17.26-11.77,29.82,0,6,4.45,7.32,12.04,7.32h40.79c7.59,0,12.04-1.31,12.04-7.32,0-12.56-11.76-6.02-11.76-29.82v-65.14h0Z"/><path fill="#0f063c" d="M269.41,123.31c.71-.76,1.92-.76,2.62,0l2.02,2.17c.53.57,1.36.73,2.05.41l2.69-1.23c.94-.43,2.06.03,2.42,1l1.04,2.77c.27.73.97,1.19,1.75,1.16l2.96-.11c1.04-.04,1.89.82,1.85,1.85l-.11,2.96c-.03.77.44,1.47,1.16,1.74l2.78,1.04c.98.36,1.44,1.48,1,2.42l-1.23,2.69c-.32.7-.15,1.53.41,2.05l2.17,2.02c.76.71.76,1.92,0,2.62l-2.17,2.02c-.57.52-.73,1.36-.41,2.05l1.23,2.69c.43.94-.03,2.06-1,2.42l-2.77,1.04c-.72.27-1.19.97-1.16,1.74l.11,2.96c.04,1.04-.82,1.89-1.85,1.85l-2.96-.11c-.77-.03-1.47.44-1.75,1.16l-1.04,2.77c-.36.98-1.48,1.44-2.42,1l-2.69-1.23c-.7-.32-1.53-.15-2.05.41l-2.02,2.17c-.71.76-1.92.76-2.62,0l-2.02-2.17c-.53-.57-1.36-.73-2.05-.41l-2.69,1.23c-.94.43-2.06-.03-2.42-1l-1.04-2.77c-.27-.73-.97-1.19-1.75-1.16l-2.96.11c-1.04.04-1.89-.82-1.85-1.85l.11-2.96c.03-.77-.44-1.47-1.16-1.74l-2.77-1.04c-.98-.36-1.44-1.48-1-2.42l1.23-2.69c.32-.7.15-1.53-.41-2.05l-2.17-2.02c-.76-.71-.76-1.92,0-2.62l2.17-2.02c.57-.52.73-1.36.41-2.05l-1.23-2.69c-.43-.94.03-2.06,1-2.42l2.77-1.04c.73-.27,1.19-.97,1.16-1.75l-.11-2.96c-.04-1.04.82-1.89,1.86-1.85l2.96.11c.77.03,1.47-.44,1.75-1.16l1.04-2.77c.36-.98,1.48-1.44,2.42-1l2.69,1.23c.7.32,1.53.15,2.05-.41l2.02-2.17h-.01Z"/><path fill="#0f063c" d="M455.25,179.56c-7.31-2.07-12.76-13.75-12.76-23.31,0-4.58,1.31-9.46,5.34-12.1,2.4-1.58,5.73-2.54,8.44-1.17,1.28.64,2.27,1.75,3,2.97,1.32,2.19,2.04,4.75,2.88,7.16,2.11,6.05,5.52,11.85,13.94,11.85,6.05,0,14.74-4.2,14.74-16.04,0-17.36-13.15-30.06-32.35-30.06-27.11,0-42.26,21.79-42.26,60.72h-47.67c-7.31-2.07-12.76-13.75-12.76-23.31,0-4.58,1.31-9.46,5.34-12.1,2.4-1.58,5.73-2.54,8.44-1.17,1.28.64,2.27,1.75,3,2.97,1.32,2.19,2.04,4.75,2.88,7.16,2.11,6.05,5.52,11.85,13.94,11.85,6.05,0,14.74-4.2,14.74-16.04,0-17.36-13.15-30.06-32.35-30.06-27.11,0-42.26,21.79-42.26,60.72l-13.63-.05c-6.31,0-11.58,1.64-12.63,9.28-1.32,7.1,3.68,8.16,9.47,8.16l16.77.05v61.17c0,23.8-11.77,17.26-11.77,29.82,0,6,4.45,7.32,12.04,7.32h44.16c7.59,0,12.04-1.31,12.04-7.32,0-12.56-15.14-6.02-15.14-29.82v-61.17h45.4v61.17c0,23.8-15.42,17.26-15.42,29.82,0,6,4.45,7.32,12.04,7.32h46.45c7.59,0,12.04-1.31,12.04-7.32,0-12.56-13.77-6.02-13.77-29.82v-61.17h18.09c6.31,0,11.58-.82,12.63-8.45,1.32-7.1-3.68-8.98-9.47-8.98h-23.53"/></svg>
+      <span style="width: 1px; height: 28px; background: var(--ui-border-field);"></span>
+      <span style="font-size: 18px; font-weight: 700;">onetime</span>
+    </div>
+    <nav aria-label="Account" style="display: flex; align-items: center; gap: 28px; font-size: 15px;">
+      <a href="#">My secrets</a>
+      <span style="color: var(--jiffi-text-muted);">Signed in as <span style="color: var(--jiffi-navy); font-weight: 700;">pat@jiffi.co</span></span>
+      <a href="#">Sign out</a>
+    </nav>
+  </header>
+
+  <main style="flex: 1; display: flex; justify-content: center; padding: 72px 0 96px;">
+    <div style="width: 640px; display: flex; flex-direction: column; gap: 36px;">
+
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <h1 class="serif" style="font-size: 56px; line-height: 1.1;">Ask a client for something, safely</h1>
+        <p style="font-size: 19px; line-height: 1.5; max-width: 34em;">Make a link and send it to your client. They type the password into it, it's encrypted in their browser before it leaves, and you read it once. Then it's deleted.</p>
+      </div>
+
+      <div role="tablist" aria-label="What do you want to do?" style="display: flex; gap: 6px; padding: 6px; background: var(--jiffi-blue-tint-3); border-radius: 8px;">
+        <button class="tab" role="tab" aria-selected="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+          Ask a client for a password
+        </button>
+        <button class="tab" role="tab" aria-selected="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          Send a secret
+        </button>
+      </div>
+
+      <form noValidate style="background: var(--jiffi-white); border-radius: 20px; padding: 40px; display: flex; flex-direction: column; gap: 28px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.10);">
+
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <label class="field-label" for="need">What do you need?</label>
+          <div class="input is-focus" id="need">Xero admin login<span style="width: 1.5px; height: 22px; background: var(--jiffi-navy); margin-left: 2px;"></span></div>
+          <p class="hint">Your client sees this. Name the thing you need, never the secret itself.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <label class="field-label" for="note">A note for your client <span style="font-weight: 400; color: var(--jiffi-text-muted);">(optional)</span></label>
+          <div class="input" id="note" style="height: 96px; align-items: flex-start; padding-top: 14px;"><span class="placeholder">For example, the login you use to approve payroll, not your personal one.</span></div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <span class="field-label" id="exp">The link expires after</span>
+          <div class="seg" role="radiogroup" aria-labelledby="exp">
+            <div class="seg-opt" role="radio" aria-checked="false">1 day</div>
+            <div class="seg-opt" role="radio" aria-checked="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>
+              3 days
+            </div>
+            <div class="seg-opt" role="radio" aria-checked="false">7 days</div>
+          </div>
+          <p class="hint">If nobody answers by then, the link stops working.</p>
+        </div>
+
+        <label style="display: flex; align-items: center; gap: 12px; font-size: 16px;">
+          <span style="width: 24px; height: 24px; border: 2px solid var(--jiffi-navy); border-radius: 8px; background: var(--jiffi-white);"></span>
+          Let them attach a file instead of typing
+        </label>
+
+        <div style="height: 1px; background: var(--jiffi-border);"></div>
+
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <button class="pill" type="submit">Create the request link</button>
+          <p class="hint" style="max-width: 24em;">Next you copy the link and send it to your client by email or chat.</p>
+        </div>
+      </form>
+
+      <section aria-labelledby="next" style="background: var(--jiffi-blue-tint-3); border-radius: 20px; padding: 32px 36px; display: flex; gap: 28px; align-items: flex-end;">
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 18px;">
+          <h2 id="next" style="font-size: 19px; font-weight: 700;">What happens to it</h2>
+          <ol style="padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.45;">
+            <li style="display: flex; gap: 14px;"><span class="serif" style="font-size: 22px; line-height: 1.1; width: 18px; flex: none;">1</span><span>Your client opens the link and types or pastes the password. It's encrypted in their browser before it leaves.</span></li>
+            <li style="display: flex; gap: 14px;"><span class="serif" style="font-size: 22px; line-height: 1.1; width: 18px; flex: none;">2</span><span>You read it once, from My secrets.</span></li>
+            <li style="display: flex; gap: 14px;"><span class="serif" style="font-size: 22px; line-height: 1.1; width: 18px; flex: none;">3</span><span>It's deleted once you've read it, or when the link expires.</span></li>
+          </ol>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 44 488 768" aria-hidden="true" style="height: 116px; width: auto;"><path stroke="#0f063c" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" fill="#fff58a" d="M473.8,708.7c-19.3-18.1-54.3-33.1-116.9-34.6v-160.9c95-30.7,163.7-119.8,163.7-225S414.8,51.7,284.2,51.7,47.8,157.6,47.8,288.2s68.7,194.3,163.7,225v160.8c-62.5,1.5-97.5,16.5-116.9,34.6-31,29-18.1,79,22.4,91.8,57.6,18.3,108.1-15.4,136.2-40.9,15-13.6,23.3-32.9,23.3-53.2v-186.6c0-4.2,3.4-7.7,7.7-7.7h.2c4.2,0,7.7,3.4,7.7,7.7v186.6c0,20.2,8.4,39.6,23.3,53.2,28,25.5,78.6,59.2,136.2,40.9,40.4-12.8,53.3-62.8,22.4-91.8Z"/><path fill="#fcf49b" stroke="#0f063c" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" d="M160.6,305.6c80.9,22.1,166.2,22.1,247.1,0"/><ellipse fill="#0f063c" cx="319.9" cy="258.1" rx="13.7" ry="21.4"/><ellipse fill="#0f063c" cx="248.4" cy="258.1" rx="13.7" ry="21.4"/></svg>
+      </section>
+    </div>
+  </main>
+
+  <footer style="border-top: 1px solid var(--jiffi-border); background: var(--jiffi-white); padding: 24px 48px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--jiffi-text-muted);">
+    <span>onetime is how Jiffi and its clients pass passwords, keys and files.</span>
+    <span>1time.prod.jiffi.co</span>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1600}}'>
+class Component extends DCLogic {
+}
+</script>
+</body>
+</html>
