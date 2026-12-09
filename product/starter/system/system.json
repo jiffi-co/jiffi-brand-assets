@@ -1,0 +1,16 @@
+{
+  "name": "Jiffi SaaS template",
+  "namespace": "jiffi",
+  "global": "Jiffi",
+  "version": "0.1.0",
+  "locale": "en-AU",
+  "currency": "AUD",
+  "lang": "en-AU",
+  "lockupName": "label",
+  "time": {
+    "minutes": ":",
+    "onTheHour": "keep",
+    "space": true
+  },
+  "fontsUrl": null
+}

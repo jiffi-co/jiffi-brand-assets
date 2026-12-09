@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>LineChart</title>
+  <style>
+  x-dc { display: block; }
+  helmet { display: none; }
+  html, body { margin: 0; }
+  body > x-dc { width: 960px; min-height: 2950px; overflow: hidden; }
+  body > [data-dc-root] { width: 960px; min-height: 2950px; overflow: hidden; }
+</style>
+<script src="runtime/react.production.min.js"></script><script src="runtime/react-dom.production.min.js"></script><script src="runtime/dc-shim.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!-- preview of LineChartPreview.dc.html -->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">LineChart</h1>
+<section data-example="area" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One series with an area</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings have more than doubled in twelve weeks, to [264] last week.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{bookings}}" area="{{yes}}" label-heading="Week"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="compare" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Against last year, named at the ends</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Revenue has run ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{revenueYears}}" series="{{yearSeries}}" format="currency" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="three" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Three lines, named at their ends</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="First response time by team" summary="[Harbour] has answered fastest every month, in under [2 hours] since March.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{response}}" series="{{teamSeries}}" format="hours" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="gaps" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Missing values break the line</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Call-backs per week" summary="Weeks 4 and 6 to 8 have no data: the job system was offline.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{callbacks}}" label-heading="Week" height="{{h200}}"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="negative" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Negative values, in percent</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Net margin" summary="Margin dipped below zero in August and September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{margin}}" format="percent" label-heading="Month" height="{{h200}}"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="narrow" style="display: flex; flex-direction: column; gap: 12px; width: 320px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow container, still named at the ends</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{revenueYears}}" series="{{yearSeries}}" format="currency" height="{{h200}}" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="narrowest" style="display: flex; flex-direction: column; gap: 12px; width: 290px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 280px, the legend alone names the lines</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{revenueYears}}" series="{{yearSeries}}" format="currency" height="{{h200}}" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, empty and error</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{bookings}}" state="loading" height="{{h160}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{noBookings}}" height="{{h160}}" empty="No bookings in this period."></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{bookings}}" state="error" height="{{h160}}" error="[Booking system] is not responding." on-retry="{{retry}}"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":2950}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    return Object.assign({"yes":true,"bookings":[{"label":"W1","value":118},{"label":"W2","value":126},{"label":"W3","value":121},{"label":"W4","value":140},{"label":"W5","value":152},{"label":"W6","value":149},{"label":"W7","value":171},{"label":"W8","value":188},{"label":"W9","value":182},{"label":"W10","value":214},{"label":"W11","value":239},{"label":"W12","value":264}],"revenueYears":[{"label":"Jul","values":{"now":14200,"last":13800}},{"label":"Aug","values":{"now":13900,"last":14100}},{"label":"Sep","values":{"now":15100,"last":14600}},{"label":"Oct","values":{"now":16800,"last":15200}},{"label":"Nov","values":{"now":17250,"last":15900}},{"label":"Dec","values":{"now":18900,"last":17100}},{"label":"Jan","values":{"now":15400,"last":14800}},{"label":"Feb","values":{"now":16100,"last":15000}},{"label":"Mar","values":{"now":17800,"last":15600}},{"label":"Apr","values":{"now":18200,"last":16000}},{"label":"May","values":{"now":19650,"last":16900}},{"label":"Jun","values":{"now":20400.5,"last":17300}}],"yearSeries":[{"key":"now","label":"This year"},{"key":"last","label":"Last year","compare":true}],"response":[{"label":"Jan","values":{"north":3.5,"harbour":2.6,"west":4.2}},{"label":"Feb","values":{"north":3.25,"harbour":2.4,"west":4.4}},{"label":"Mar","values":{"north":3.1,"harbour":1.9,"west":3.9}},{"label":"Apr","values":{"north":2.8,"harbour":1.75,"west":3.6}},{"label":"May","values":{"north":2.9,"harbour":1.6,"west":3.75}},{"label":"Jun","values":{"north":2.6,"harbour":1.5,"west":3.4}}],"teamSeries":[{"key":"north","label":"[Northside]"},{"key":"harbour","label":"[Harbour]"},{"key":"west","label":"[Westgate]"}],"h200":200,"callbacks":[{"label":"W1","value":6},{"label":"W2","value":5},{"label":"W3","value":7},{"label":"W4","value":null},{"label":"W5","value":4},{"label":"W6","value":null},{"label":"W7","value":null},{"label":"W8","value":null},{"label":"W9","value":3},{"label":"W10","value":4},{"label":"W11","value":2},{"label":"W12","value":3}],"margin":[{"label":"Jul","value":4.2},{"label":"Aug","value":-1.8},{"label":"Sep","value":-0.6},{"label":"Oct","value":2.4},{"label":"Nov","value":5.1},{"label":"Dec","value":6.8},{"label":"Jan","value":3.9},{"label":"Feb","value":0.8}],"h160":160,"noBookings":[{"label":"W1","value":null},{"label":"W2","value":null},{"label":"W3","value":null},{"label":"W4","value":null},{"label":"W5","value":null},{"label":"W6","value":null},{"label":"W7","value":null},{"label":"W8","value":null},{"label":"W9","value":null},{"label":"W10","value":null},{"label":"W11","value":null},{"label":"W12","value":null}]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { retry: () => {} }; })());
+  }
+}
+</script>
+</body>
+</html>

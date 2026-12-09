@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: charts, 2 of 2</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: charts</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 2 of 2</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="LineChart" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">LineChart</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A trend over time, with an optional comparison series.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One series with an area</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings have more than doubled in twelve weeks, to [264] last week.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_bookings}}" area="{{c0_yes}}" label-heading="Week"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Against last year, named at the ends</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Revenue has run ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_revenueYears}}" series="{{c0_yearSeries}}" format="currency" label-heading="Month"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Three lines, named at their ends</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="First response time by team" summary="[Harbour] has answered fastest every month, in under [2 hours] since March.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_response}}" series="{{c0_teamSeries}}" format="hours" label-heading="Month"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Missing values break the line</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Call-backs per week" summary="Weeks 4 and 6 to 8 have no data: the job system was offline.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_callbacks}}" label-heading="Week" height="{{c0_h200}}"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Negative values, in percent</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Net margin" summary="Margin dipped below zero in August and September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_margin}}" format="percent" label-heading="Month" height="{{c0_h200}}"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow container, still named at the ends</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_revenueYears}}" series="{{c0_yearSeries}}" format="currency" height="{{c0_h200}}" label-heading="Month"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 280px, the legend alone names the lines</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue, this year and last" summary="Ahead of last year since September.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_revenueYears}}" series="{{c0_yearSeries}}" format="currency" height="{{c0_h200}}" label-heading="Month"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, empty and error</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_bookings}}" state="loading" height="{{c0_h160}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_noBookings}}" height="{{c0_h160}}" empty="No bookings in this period."></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings per week" summary="Bookings, the last twelve weeks.">
+<x-import component-from-global-scope="Jiffi.LineChart" data="{{c0_bookings}}" state="error" height="{{c0_h160}}" error="[Booking system] is not responding." on-retry="{{c0_retry}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="ShareBar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">ShareBar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Shares of a whole as one segmented bar, with a legend that prints every share.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Parts of a whole, in a figure</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Payments by method" summary="Card is more than half of this month's payments.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_methods}}" format="currency"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A seventh part folds into Other, zero is left out, and missing says so</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings by source" summary="Search and referrals bring in three quarters of bookings.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_sources}}"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow container</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ChartFigure" title="Payments by method" summary="Card leads.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_methods}}" format="currency"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, empty and error</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Payments by method" summary="How this month's payments were made.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_methods}}" state="loading"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Payments by method" summary="How this month's payments were made.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_noPayments}}" empty="No payments in this period."></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Payments by method" summary="How this month's payments were made.">
+<x-import component-from-global-scope="Jiffi.ShareBar" data="{{c1_methods}}" state="error" error="[Payments system] is not responding." on-retry="{{c1_retry}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="Sparkline" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Sparkline</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A tiny trend with its last point marked, inside a MetricCard or a table cell.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Decorative, and with a label</h3><div style="display: block;"><div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px 24px;">
+<x-import component-from-global-scope="Jiffi.Sparkline" data="{{c2_trend}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Sparkline" data="{{c2_trend}}" width="{{c2_w160}}" height="{{c2_h40}}" label="Revenue rose over 12 weeks, from [$9.8K] to [$18.2K]"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Missing values break the line</h3><div style="display: block;"><div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px 24px;">
+<x-import component-from-global-scope="Jiffi.Sparkline" data="{{c2_gappy}}" width="{{c2_w160}}" height="{{c2_h40}}" label="Call-backs per week, with no data for weeks 4, 6, 7 and 9"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading and empty</h3><div style="display: block;"><div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px 24px;">
+<x-import component-from-global-scope="Jiffi.Sparkline" data="{{c2_trend}}" state="loading" width="{{c2_w160}}" height="{{c2_h40}}" label="Revenue trend"></x-import>
+<x-import component-from-global-scope="Jiffi.Sparkline" data="{{c2_noTrend}}" width="{{c2_w160}}" height="{{c2_h40}}" label="Revenue trend"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":5035}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_yes":true,"c0_bookings":[{"label":"W1","value":118},{"label":"W2","value":126},{"label":"W3","value":121},{"label":"W4","value":140},{"label":"W5","value":152},{"label":"W6","value":149},{"label":"W7","value":171},{"label":"W8","value":188},{"label":"W9","value":182},{"label":"W10","value":214},{"label":"W11","value":239},{"label":"W12","value":264}],"c0_revenueYears":[{"label":"Jul","values":{"now":14200,"last":13800}},{"label":"Aug","values":{"now":13900,"last":14100}},{"label":"Sep","values":{"now":15100,"last":14600}},{"label":"Oct","values":{"now":16800,"last":15200}},{"label":"Nov","values":{"now":17250,"last":15900}},{"label":"Dec","values":{"now":18900,"last":17100}},{"label":"Jan","values":{"now":15400,"last":14800}},{"label":"Feb","values":{"now":16100,"last":15000}},{"label":"Mar","values":{"now":17800,"last":15600}},{"label":"Apr","values":{"now":18200,"last":16000}},{"label":"May","values":{"now":19650,"last":16900}},{"label":"Jun","values":{"now":20400.5,"last":17300}}],"c0_yearSeries":[{"key":"now","label":"This year"},{"key":"last","label":"Last year","compare":true}],"c0_response":[{"label":"Jan","values":{"north":3.5,"harbour":2.6,"west":4.2}},{"label":"Feb","values":{"north":3.25,"harbour":2.4,"west":4.4}},{"label":"Mar","values":{"north":3.1,"harbour":1.9,"west":3.9}},{"label":"Apr","values":{"north":2.8,"harbour":1.75,"west":3.6}},{"label":"May","values":{"north":2.9,"harbour":1.6,"west":3.75}},{"label":"Jun","values":{"north":2.6,"harbour":1.5,"west":3.4}}],"c0_teamSeries":[{"key":"north","label":"[Northside]"},{"key":"harbour","label":"[Harbour]"},{"key":"west","label":"[Westgate]"}],"c0_h200":200,"c0_callbacks":[{"label":"W1","value":6},{"label":"W2","value":5},{"label":"W3","value":7},{"label":"W4","value":null},{"label":"W5","value":4},{"label":"W6","value":null},{"label":"W7","value":null},{"label":"W8","value":null},{"label":"W9","value":3},{"label":"W10","value":4},{"label":"W11","value":2},{"label":"W12","value":3}],"c0_margin":[{"label":"Jul","value":4.2},{"label":"Aug","value":-1.8},{"label":"Sep","value":-0.6},{"label":"Oct","value":2.4},{"label":"Nov","value":5.1},{"label":"Dec","value":6.8},{"label":"Jan","value":3.9},{"label":"Feb","value":0.8}],"c0_h160":160,"c0_noBookings":[{"label":"W1","value":null},{"label":"W2","value":null},{"label":"W3","value":null},{"label":"W4","value":null},{"label":"W5","value":null},{"label":"W6","value":null},{"label":"W7","value":null},{"label":"W8","value":null},{"label":"W9","value":null},{"label":"W10","value":null},{"label":"W11","value":null},{"label":"W12","value":null}],"c1_methods":[{"label":"Card","value":6480.5},{"label":"Bank transfer","value":3600},{"label":"Cash","value":1920}],"c1_sources":[{"label":"Search","value":412},{"label":"Referral","value":268},{"label":"Social","value":96},{"label":"Repeat","value":0},{"label":"Email","value":74},{"label":"Partner","value":null},{"label":"Walk-in","value":31},{"label":"Flyer","value":12}],"c1_noPayments":[],"c2_trend":[9.8,10.4,10.1,11.9,12.6,12.2,13.8,14.1,15.6,15.2,17.1,18.2],"c2_w160":160,"c2_h40":40,"c2_gappy":[6,5,7,null,4,null,null,3,null,4,2,3],"c2_noTrend":[null,null,null]}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ retry: () => {} }));
+    scoped("c1", (self) => ({ retry: () => {} }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

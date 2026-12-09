@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: the assistant, 2 of 2</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: the assistant</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 2 of 2</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="AISteps" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AISteps</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">What the assistant is doing, step by step, and how each step went: open while it works, folded to one line once it has finished.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Working: open, one spinner, on the step in hand</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%; align-items: start;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_working}}" default-open="{{c0_yes}}"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_working}}" default-open="{{c0_no}}"></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Finished: folded to its title</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%; align-items: start;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_finished}}" title="Checked [12] invoices in [accounting system]"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_finished}}" title="Checked [12] invoices in [accounting system]" default-open="{{c0_yes}}"></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Failed, with one Try again: the title never hides it</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_retrySteps}}" title="Checked [12] invoices in [accounting system]" on-retry="{{c0_retryRun}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stopped, and waiting for approval</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%; align-items: start;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_working}}" stopped="{{c0_yes}}" title="Checked [12] invoices in [accounting system]"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_approval}}"></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Before the first step</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; box-sizing: border-box; max-width: 460px;"><x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_none}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long job on its own, in a card titled with the job</h3><div style="display: block;"><div style="max-width: 560px;">
+<x-import component-from-global-scope="Jiffi.Card" title="Matching [March] payments to invoices">
+<x-import component-from-global-scope="Jiffi.AISteps" steps="{{c0_longJob}}" default-open="{{c0_yes}}"></x-import>
+</x-import>
+</div></div></div>
+</section>
+<section data-board-section="AskBar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AskBar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Search and ask in one field, on Home: records, people, actions, or a question for the assistant.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On Home, with the key to reach it</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.AskBar" placeholder="Search [clients], [invoices] and [jobs], or ask" on-ask="{{c1_noop}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In use: each answer joins the column, newest last</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.AskBar" placeholder="Search [clients], [invoices] and [jobs], or ask" shortcut="{{c1_off}}" on-ask="{{c1_ask}}">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Which invoices are overdue?" status="Answered" sources="{{c1_firstSources}}" caveat="Check [the March payments] first.">[3] invoices are overdue, worth [$4,280] in total. The oldest, [Invoice 1042] for [Northside Plumbing], is [18] days late.</x-import>
+<sc-for list="{{c1_asked}}" as="a">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="{{a.question}}" thinking="{{a.thinking}}" status="Answered" sources="{{a.sources}}" caveat="{{a.caveat}}">{{a.text}}</x-import>
+</sc-for>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A question typed, in a narrow column</h3><div style="display: block;"><div style="max-width: 400px;">
+<x-import component-from-global-scope="Jiffi.AskBar" shortcut="{{c1_off}}" default-value="Which jobs next week have no technician yet?" on-ask="{{c1_noop}}"></x-import>
+</div></div></div>
+</section>
+<section data-board-section="AskPanel" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">AskPanel</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The assistant's docked panel: a thread of answers, the empty state and the composer, beside the page and never in front of it. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Docked beside the page: people keep working behind it</h3><div style="display: block;"><div style="height: 600px; border: 1px solid var(--line); overflow: hidden; background: var(--canvas); box-sizing: border-box; display: flex;">
+<div style="flex: 1; min-width: 0; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+<p class="type-heading-lg" style="margin: 0; color: var(--text-strong);">[Invoices]</p>
+<p class="type-body" style="margin: 0; max-width: 30em; color: var(--text-muted);">[12] invoices are overdue. Ask the assistant to check them or draft the reminders.</p>
+<x-import component-from-global-scope="Jiffi.Button" icon="Sparkles" on-click="{{c2_openPanel}}">Ask the assistant</x-import>
+</div>
+<sc-if value="{{c2_panelOpen}}">
+<x-import component-from-global-scope="Jiffi.AskPanel" style="display: block; width: 400px; height: 100%; flex-shrink: 0;" auto-focus="{{c2_reopened}}" placeholder="Which client owes the most?" on-close="{{c2_closePanel}}" on-send="{{c2_send}}">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Which invoices are overdue?" status="Answered" sources="{{c2_firstSources}}" caveat="Check [the March payments] first.">[3] invoices are overdue, worth [$4,280] in total. The oldest, [Invoice 1042] for [Northside Plumbing], is [18] days late.</x-import>
+<sc-for list="{{c2_asked}}" as="a">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="{{a.question}}" thinking="{{a.thinking}}" status="Answered" sources="{{a.sources}}" caveat="{{a.caveat}}">{{a.text}}</x-import>
+</sc-for>
+</x-import>
+</sc-if>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty, replying, and waiting on a proposal</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: 100%;">
+<div data-panel="empty" style="height: 600px; border: 1px solid var(--line); overflow: hidden; background: var(--canvas); box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.AskPanel" class="border-l-0" style="display: block; height: 100%;" greeting="Morning, [Sam]" suggestions="{{c2_ideas}}" on-suggest="{{c2_noop}}" on-send="{{c2_noop}}" placeholder="Who has not paid this month?"></x-import>
+</div>
+<div data-panel="working" style="height: 600px; border: 1px solid var(--line); overflow: hidden; background: var(--canvas); box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.AskPanel" class="border-l-0" style="display: block; height: 100%;" working="{{c2_running}}" on-stop="{{c2_stop}}" on-send="{{c2_noop}}">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Why is [Northside Plumbing] paying late?" steps="{{c2_lateSteps}}" streaming="{{c2_running}}" status="{{c2_lateStatus}}">[Northside Plumbing] has paid [4] of its last [6] invoices late</x-import>
+</x-import>
+</div>
+<div data-panel="waiting" style="height: 600px; border: 1px solid var(--line); overflow: hidden; background: var(--canvas); box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.AskPanel" class="border-l-0" style="display: block; height: 100%;" on-send="{{c2_noop}}">
+<x-import component-from-global-scope="Jiffi.AIAnswer" question="Chase the overdue invoices" status="Answered" caveat="Check [Invoice 1042] first.">
+<p>[2] invoices can be chased today.</p>
+<x-import component-from-global-scope="Jiffi.AIProposal" title="Send reminders for 2 invoices?" heading-level="4" items="{{c2_two}}" confirm-label="Send 2 reminders" on-confirm="{{c2_noop}}" on-dismiss="{{c2_noop}}"></x-import>
+</x-import>
+</x-import>
+</div>
+</div></div></div>
+</section>
+<section data-board-section="RuleLine" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">RuleLine</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Shows which approved rule acted, wherever it acted: on the item it changed, in that item's history, and in the steps log. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the item the rule changed</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 560px;">
+<p class="type-label" style="margin: 0; color: var(--text-strong);">Reminder sent to [Northside Plumbing] for [Invoice 1042]</p>
+<x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" ></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The rule changed or paused since: the line stays and says so</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 100%; align-items: start;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="changed"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box;"><x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="paused"></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Failed, with one Try again</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 640px;">
+<p class="type-label" style="margin: 0; color: var(--text-strong);">Reminder for [Invoice 1047], [Kim's Cafe]</p>
+<x-import component-from-global-scope="Jiffi.RuleLine" rule="[Chase overdue invoices]" href="#rule-chase" approved-by="[Sam Lee]" approved-on="[3 March]" state="{{c3_failState}}" step="sending the reminder" reason="Couldn't reach [email system]." on-retry="{{c3_retry}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In the steps log, when the rule ran steps</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; max-width: 640px;">
+<x-import component-from-global-scope="Jiffi.AISteps" steps="{{c3_ruleSteps}}" default-open="{{c3_yes}}" title="Sent [2] reminders"></x-import>
+</div></div></div>
+</section>
+<section data-board-section="Source" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Source</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A citation chip under an answer: where a figure came from, linking to it.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under the figures they back</h3><div style="display: block;"><div style="display: flex; flex-direction: column; gap: 12px; max-width: 560px;">
+<p class="type-body" style="margin: 0; color: var(--text);">[3] invoices are overdue, worth [$4,280] in total. The oldest is [18] days late.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+<x-import component-from-global-scope="Jiffi.Source" href="#march-ledger" icon="BookOpen">[March] ledger, [accounting system]</x-import>
+<x-import component-from-global-scope="Jiffi.Source" href="#invoice-1042" icon="Receipt">[Invoice 1042], line 3</x-import>
+<x-import component-from-global-scope="Jiffi.Source" href="#aged-receivables" icon="ChartColumn" target="_blank">[Aged receivables] report</x-import>
+</div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long label, cut short</h3><div style="display: block;"><div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 320px;">
+<x-import component-from-global-scope="Jiffi.Source" href="#statement">[Northside Plumbing and Gas] statement, [September] to [October]</x-import>
+</div></div></div>
+</section>
+<section data-board-section="StatusLine" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">StatusLine</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The answer's one live region: what the work is doing, in the catalogue's words, with Stop while it runs and one Try again after a failure. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Each state, in the catalogue's words</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 20px; display: flex; flex-direction: column; gap: 14px; width: 100%; box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.StatusLine" state="working" step="{{c5_two}}" steps="{{c5_three}}" label="checking the totals" on-stop="{{c5_noop}}"></x-import>
+<x-import component-from-global-scope="Jiffi.StatusLine" state="waiting"></x-import>
+<x-import component-from-global-scope="Jiffi.StatusLine" state="done"></x-import>
+<x-import component-from-global-scope="Jiffi.StatusLine" state="stopped" step="{{c5_two}}" steps="{{c5_three}}"></x-import>
+<x-import component-from-global-scope="Jiffi.StatusLine" state="failed" step="{{c5_two}}" steps="{{c5_three}}" label="checking the totals" reason="Couldn't reach [accounting system]." on-retry="{{c5_noop}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stop keeps what was found and says where it stopped</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 20px; display: flex; flex-direction: column; gap: 14px; width: 100%; box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.StatusLine" state="{{c5_stopState}}" step="{{c5_two}}" steps="{{c5_three}}" label="matching payments to invoices" on-stop="{{c5_stopWork}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Try again, and the same failure said again</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 14px 20px; display: flex; flex-direction: column; gap: 14px; width: 100%; box-sizing: border-box;">
+<x-import component-from-global-scope="Jiffi.StatusLine" state="{{c5_retryState}}" step="{{c5_two}}" steps="{{c5_three}}" label="{{c5_richLabel}}" reason="Couldn't reach [bank feed]." on-retry="{{c5_retryWork}}"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":6012}}'>
+class Component extends DCLogic {
+  state = {"c0":{"retried":false,"finished":false},"c1":{"asked":[]},"c2":{"panelOpen":true,"reopened":false,"asked":[],"stopped":false},"c3":{"fail":"failed"},"c5":{"stop":"working","retry":"failed"}};
+  renderVals() {
+    const vals = Object.assign({"c0_yes":true,"c0_no":false,"c0_working":[{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"},{"label":"Checking the totals against [bank feed]","status":"running"},{"label":"Drafting the reminders","status":"waiting"}],"c0_finished":[{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"},{"label":"Checked the totals against [bank feed]","status":"done","detail":"[3] invoices do not match: [Invoice 1042], [1047] and [1051]"},{"label":"Drafted [3] reminders","status":"done"}],"c0_approval":[{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"},{"label":"Checked the totals against [bank feed]","status":"done"},{"label":"Sending [3] reminders by email","status":"approval","detail":"The proposal below lists them"}],"c0_none":[],"c0_longJob":[{"label":"Read [214] payments from [bank feed]","status":"done","detail":"[1 March] to [31 March]"},{"label":"Matched [198] payments to invoices","status":"done"},{"label":"Looking for the other [16]","status":"running"},{"label":"Draft a note for each one that does not match","status":"waiting"},{"label":"Check the notes against the brand","status":"skipped","detail":"Not needed for internal notes"}],"c1_off":false,"c1_firstSources":[{"label":"[Aged receivables] report","icon":"ChartColumn","href":"#aged-receivables"}],"c2_firstSources":[{"label":"[Aged receivables] report","icon":"ChartColumn","href":"#aged-receivables"}],"c2_ideas":["Which invoices are overdue?","Draft a reminder for [Kim's Cafe]","What did we invoice in [October]?"],"c2_two":[{"title":"[Invoice 1042], [Northside Plumbing]","meta":"[$1,280], [18] days overdue"},{"title":"[Invoice 1047], [Kim's Cafe]","meta":"[$2,100], [15] days overdue"}],"c3_yes":true,"c5_two":2,"c5_three":3}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ retrySteps: self.state.finished
+        ? [{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"}, { label: React.createElement("span", null, "Checked the totals against ", React.createElement("strong", null, "[bank feed]")), status: "done" }, { label: "Drafted [3] reminders", status: "done" }]
+        : [{"label":"Found [12] overdue invoices","status":"done","detail":"From [accounting system], today at 9:41 am"}, { label: React.createElement("span", null, "Checking the totals against ", React.createElement("strong", null, "[bank feed]")), status: self.state.retried ? "running" : "failed", detail: self.state.retried ? undefined : "Couldn't reach [bank feed]. It has not answered since 9:42 am." }, { label: "Drafting the reminders", status: "waiting" }],
+      retryRun: () => {
+        self.setState({ retried: true })
+        setTimeout(() => self.setState({ finished: true }), 1500)
+      } }));
+    scoped("c1", (self) => ({ noop: () => {},
+      asked: self.state.asked,
+      ask: (question) => {
+        const at = self.state.asked.length
+        self.setState((s) => ({ asked: s.asked.concat({ question, thinking: "Reading [12] invoices from [accounting system]…" }) }))
+        setTimeout(() => self.setState((s) => ({ asked: s.asked.map((a, i) => (i === at ? { question: a.question, text: "[Northside Plumbing] owes the most: [$1,280] across [2] invoices.", caveat: "Check [Invoice 1042] first.", sources: [{ label: "[Invoice 1042]", icon: "Receipt", href: "#invoice-1042" }] } : a)) })), 1500)
+      } }));
+    scoped("c2", (self) => ({ noop: () => {},
+      panelOpen: self.state.panelOpen,
+      reopened: self.state.reopened,
+      openPanel: () => self.setState({ panelOpen: true, reopened: true }),
+      closePanel: () => self.setState({ panelOpen: false }),
+      asked: self.state.asked,
+      send: (question) => {
+        const at = self.state.asked.length
+        self.setState((s) => ({ asked: s.asked.concat({ question, thinking: "Reading [12] invoices from [accounting system]…" }) }))
+        setTimeout(() => self.setState((s) => ({ asked: s.asked.map((a, i) => (i === at ? { question: a.question, text: "[Northside Plumbing] owes the most: [$1,280] across [2] invoices.", caveat: "Check [Invoice 1042] first.", sources: [{ label: "[Invoice 1042]", icon: "Receipt", href: "#invoice-1042" }] } : a)) })), 1500)
+      },
+      running: !self.state.stopped,
+      stop: () => self.setState({ stopped: true }),
+      lateStatus: self.state.stopped ? "Stopped" : "Answered",
+      lateSteps: [{ label: "Found [6] invoices for [Northside Plumbing]", status: "done" }, { label: "Comparing each due date with its payment", status: "running" }] }));
+    scoped("c3", (self) => ({ failState: self.state.fail,
+      retry: () => {
+        self.setState({ fail: "acted" })
+        setTimeout(() => self.setState({ fail: "failed" }), 1500)
+      },
+      ruleSteps: [
+        { label: "Found [2] invoices [14] days overdue", status: "done" },
+        { label: "Sent [2] reminders by [email system]", status: "done", detail: React.createElement(window.Jiffi.RuleLine, { rule: "[Chase overdue invoices]", href: "#rule-chase", approvedBy: "[Sam Lee]", approvedOn: "[3 March]" }) },
+      ] }));
+    scoped("c5", (self) => ({ noop: () => {},
+      stopState: self.state.stop,
+      stopWork: () => self.setState({ stop: "stopped" }),
+      retryState: self.state.retry,
+      retryWork: () => {
+        self.setState({ retry: "working" })
+        setTimeout(() => self.setState({ retry: "failed" }), 1500)
+      },
+      richLabel: React.createElement("span", null, "matching ", React.createElement("strong", null, "[March]"), " payments") }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

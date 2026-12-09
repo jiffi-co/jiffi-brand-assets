@@ -1,0 +1,470 @@
+{
+  "round": 1,
+  "system": {
+    "name": "Jiffi SaaS template",
+    "namespace": "jiffi",
+    "global": "Jiffi",
+    "version": "0.1.0",
+    "locale": "en-AU",
+    "currency": "AUD",
+    "lang": "en-AU",
+    "lockupName": "label",
+    "time": {
+      "minutes": ":",
+      "onTheHour": "keep",
+      "space": true
+    },
+    "fontsUrl": null
+  },
+  "met": false,
+  "verdicts": [
+    {
+      "gate": "Tokens",
+      "pass": true,
+      "detail": "colour tokens 82 | pairs checked 228 | fails 0"
+    },
+    {
+      "gate": "Drift",
+      "pass": true,
+      "detail": "canvas, system and code agree; the screens are compared by eye, in by-eye.md beside the record"
+    },
+    {
+      "gate": "Detector",
+      "pass": true,
+      "detail": "0 findings across 4 renders at 1440, 820, 390, light and dark; 1 acceptance unused: side-tab on * matches no finding this round"
+    },
+    {
+      "gate": "Accessibility",
+      "pass": false,
+      "detail": "axe 0 violations on 4 pages; 33 scripted checks passed, 2 failed; at 320px 0 of 0 pages scroll sideways or cut content off"
+    },
+    {
+      "gate": "Canvas runtime",
+      "pass": false,
+      "detail": "not run: no canvas runtime at product/.cache/dc-runtime.js: read artifact-type/dc-runtime.js from any Design canvas and save it there (06-canvas.md)"
+    },
+    {
+      "gate": "Board sizes",
+      "pass": true,
+      "detail": "every frame fits its content on 0 boards, nothing on a board hides its own content, and every hole is filled"
+    },
+    {
+      "gate": "Coverage",
+      "pass": true,
+      "detail": "1 of 1 surfaces covered"
+    },
+    {
+      "gate": "Craft",
+      "pass": false,
+      "detail": "32/40 on 10 heuristics; open: P2 Designer annotation shipped as product copy under the My secrets list; P2 'Saved in this browser' is not true of the Requests list, and the empty state drops the qualifier; P2 Client is told to verify who at Jiffi asked, but the page never says who; P2 'This secret is gone' gives no route for a recipient who never opened it; P2 States boards omit the highest-stakes and in-progress moments"
+    },
+    {
+      "gate": "Rules",
+      "pass": false,
+      "detail": "open: High No secret-entry pattern: the client's password field on a phone has autocorrect, autocapitalise and spellcheck on; Medium The client's request flow is drawn in its happy state only: no empty-send error, sending progress, used-up or incomplete-link state; Medium A client with no account is shown a 'My secrets' link on the request and secret pages; Medium Text / File / Request switches pages but is drawn as a SegmentedControl (radio group) inside a nav; Medium FileDrop states a size limit it cannot enforce: no maxSize, so an oversize file fails late"
+    },
+    {
+      "gate": "Record",
+      "pass": true,
+      "detail": "every tool version pinned and written down"
+    }
+  ],
+  "critique": {
+    "method": "single-context (reviewer ran as a subagent and could not start its own)",
+    "heuristics": [
+      {
+        "name": "Visibility of system status",
+        "score": 3,
+        "note": "OnetimeStates boards draw no in-progress state (encrypting, uploading) and no 'Your secret has arrived' state for staff; Link ready and My secrets status lines are otherwise good (C5)"
+      },
+      {
+        "name": "Match between system and the real world",
+        "score": 3,
+        "note": "Client-facing request/secret pages show a 'My secrets' link the client can never use (C7); 'Saved in this browser' misdescribes the Requests list (C2)"
+      },
+      {
+        "name": "User control and freedom",
+        "score": 3,
+        "note": "My secrets 'Delete now' has no confirmation or Undo drawn (C14); kit's open finding: Escape in a menu inside a dialog (already logged)"
+      },
+      {
+        "name": "Consistency and standards",
+        "score": 3,
+        "note": "Same action named 'Create a one-time secret' and 'Create a new secret' (C11); header nav is ghost buttons at 1440/820 but underlined links at 390 (C12); kit specimens break the kit's own writing rules (C9)"
+      },
+      {
+        "name": "Error prevention",
+        "score": 3,
+        "note": "Client is told to check who at Jiffi asked but the page never says who (C3); the open-once reveal confirmation is not drawn (C5); unconfirmed 'Delete now' (C14)"
+      },
+      {
+        "name": "Recognition rather than recall",
+        "score": 3,
+        "note": "Create: expiry select shows only '5 days' beside a clock, no visible label (C19); Link ready: primary 'Copy' does not name which of two links it copies (C13)"
+      },
+      {
+        "name": "Flexibility and efficiency of use",
+        "score": 4
+      },
+      {
+        "name": "Aesthetic and minimalist design",
+        "score": 3,
+        "note": "Designer note leaks into product copy under My secrets (C1); character placed beside the Link ready title, outside the places 4-characters.md allows (C6)"
+      },
+      {
+        "name": "Help users recognise, diagnose and recover from errors",
+        "score": 3,
+        "note": "Secret gone does not tell a recipient who never opened the link that someone else may have, the one interception signal the product has (C4)"
+      },
+      {
+        "name": "Help and documentation",
+        "score": 4
+      }
+    ],
+    "findings": [
+      {
+        "id": "C1",
+        "severity": "P2",
+        "title": "Designer annotation shipped as product copy under the My secrets list",
+        "status": "open",
+        "where": "canvas/OnetimeStates1440.dc.html (also 820, 390), section 'My secrets, with entries', footer line of the Secrets list",
+        "evidence": "Rendered text: 'Checked 29 seconds ago. Each status is a word and an icon, never colour alone.' DOM: <p class=\"type-meta\" style=\"color: var(--text-subtle)\">Checked 29 seconds ago. Each status is a word and an icon, never colour alone.</p> inside <section aria-label=\"Secrets\">. The second sentence is the board's own caption rule ('Each status a word and an icon, never colour alone.') and would be built verbatim. Shot: rounds/round-1/craft/shots/OnetimeStates1440.png (bottom right), shots/OnetimeStates1440-forced.png.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C2",
+        "severity": "P2",
+        "title": "'Saved in this browser' is not true of the Requests list, and the empty state drops the qualifier",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'My secrets, empty' and 'My secrets, with entries'",
+        "evidence": "Page description on both: 'Saved in this browser. Status checks send only secret IDs, never secret contents or decryption keys.' Yet the Create board says Jiffi keeps request keys 'so you can open the answer on any device you sign in on', and the reference onetime/docs/design-system/pages/my-secrets.md:9-10 says requests show 'in any browser they sign in on' (islands/my-requests.ts, server-side o# owner records). Empty-state body on the board, 'Links and requests you make show up here', drops the reference's 'in this browser' (my-secrets.md:21), so it now over-promises for secrets. On a product whose trust rests on saying exactly where data lives, both lines should be scoped: secrets are kept in this browser, requests follow your Jiffi sign-in.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C3",
+        "severity": "P2",
+        "title": "Client is told to verify who at Jiffi asked, but the page never says who",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'A client answering a request' (/r/); same in the shipped build (onetime-shots/r-answer-1440.png)",
+        "evidence": "Intro: 'Someone at Jiffi asked you for this. They wrote:'. Caution: 'Only send it if you know who at Jiffi asked you for it. If you are not sure, check with them another way first.' No requester name or email anywhere on the card, so the client cannot act on the caution from the page, and 'them' has no referent. Reference request.md:21,65 names phishing fear as the client's blocker. Fix: show the requester ('[Name] at Jiffi asked you for this'; the server already holds the owner for signed-in requests), or rewrite the caution to something the client can check ('Only send it if you were expecting this request from Jiffi. If not, call your Jiffi contact first.').",
+        "owner": "Joseph Pons",
+        "class": "reference"
+      },
+      {
+        "id": "C4",
+        "severity": "P2",
+        "title": "'This secret is gone' gives no route for a recipient who never opened it",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'Secret gone' (/v/); reference onetime/docs/design-system/pages/view.md:28 has the same copy",
+        "evidence": "Body: 'It was opened already, or it expired. Ask the person who sent it for a new link.' For a one-time link, 'opened already' when the recipient did not open it is the product's only sign of interception. The copy treats it as routine. Add one sentence: 'If you haven't opened it, tell the person who sent it. Someone else may have.' (straight and calm, per 1-writing.md errors row).",
+        "owner": "Joseph Pons",
+        "class": "reference"
+      },
+      {
+        "id": "C5",
+        "severity": "P2",
+        "title": "States boards omit the highest-stakes and in-progress moments",
+        "status": "open",
+        "where": "canvas/OnetimeStates1440/820/390.dc.html (eight states drawn)",
+        "evidence": "Not drawn: staff 'Your secret has arrived' with Open (request.md:47, the staff peak); the open-once confirmation before revealing (shipped v-reveal-*.png) and passphrase entry (v-passphrase-*.png); request rows 'Answer received' with Open and 'Expired' (my-secrets.md:19; the board shows only 'Waiting for an answer'); 'This request is used up' (request.md:96); and any loading state (encrypting/uploading; shipped file-uploading-*.png), which 2-screen-patterns.md Loading requires. Create's step 3 promises 'It appears here and in My secrets. You can open it once.' with no board showing either.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C6",
+        "severity": "P3",
+        "title": "Character placed beside the Link ready title",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'Link ready' card header",
+        "evidence": "<x-import component-from-global-scope=\"Jiffi.Character\" pose=\"done\" size=\"{{s88}}\"> sits left of the h3 title inside a Card. 4-characters.md Rules: 'Only in EmptyState, LoadingState, sign-in, setup and help. Never in ... page headers'. The reference (request.md:41) asks for success Clarity here, so either record an exception in product.json decisions or move it into an EmptyState-style success block. On 390 it adds 80px above the link and Copy (OnetimeStates390.png).",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C7",
+        "severity": "P3",
+        "title": "Client-facing pages show the staff-only 'My secrets' link",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html: 'A client answering a request', 'Sent to Jiffi', 'Secret gone', 'Download interrupted'",
+        "evidence": "Each header renders <nav aria-label=\"Account\"> with Button href=\"#my-secrets\" 'My secrets'. Reference my-secrets.md:14: 'the header link (shown only to signed-in staff or the staff network)'. A client with no account lands on an empty list.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C8",
+        "severity": "P3",
+        "title": "Answer textarea placeholder is an instruction",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'A client answering a request'",
+        "evidence": "TextArea placeholder='Type the password or secret here' under the label 'The password or secret'. 1-writing.md Forms: 'Placeholders show an example, never the label or an instruction.' For a secret, no example is right: leave it empty.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C9",
+        "severity": "P3",
+        "title": "Kit specimens break the kit's own writing rules",
+        "status": "open",
+        "where": "pages/ComponentsForms1440 (FormActions 'Start, for a narrow form'), Combobox/MultiSelect previews, pages/ComponentsFeedback1440 (EmptyState)",
+        "evidence": "FormActions specimen buttons 'Back' 'Continue' (1-writing.md Buttons table lists Continue under Don't). Placeholders 'Type a name', 'Type a [client] name', 'Type a [supplier] name', 'Type a cost centre' are instructions (Forms rule). EmptyState titles end in full stops ('No clients yet.', 'No invoices match these filters.', 'All caught up.', 'We couldn't load invoices.') while 1-writing.md says no full stops on titles; 2-screen-patterns.md quotes them with stops, so the docs disagree too, and the Onetime boards follow the no-stop rule. Shot: shots/full-ComponentsFeedback1440.png, full-ComponentsForms1440.png.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "C10",
+        "severity": "P3",
+        "title": "First-use My secrets uses the 'all caught up' pattern",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'My secrets, empty'",
+        "evidence": "EmptyState picture caught-up (calm), title 'Nothing waiting'. 2-screen-patterns.md Empty: 'Nothing yet (first use)' takes building or reading and a 'No X yet' title; calm is 'All done'. The reference chose one state for both (my-secrets.md:21); record that as a decision or split the two.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C11",
+        "severity": "P3",
+        "title": "Same action, two labels, and the empty page drops it from the header",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, My secrets empty vs with entries",
+        "evidence": "Empty: header has only 'Request a secret'; EmptyState action 'Create a one-time secret'. With entries: header 'Create a new secret' (primary) + 'Request a secret'. 1-writing.md: 'Same action, same word'.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C12",
+        "severity": "P3",
+        "title": "Header navigation changes affordance by width",
+        "status": "open",
+        "where": "canvas/OnetimeCreate1440/820 vs OnetimeCreate390",
+        "evidence": "1440: Jiffi.Button variant=ghost size=sm 'My secrets', 'Sign out' (no underline). 390: Jiffi.TextLink standalone, underlined (diff of the two .dc.html files). Shots OnetimeCreate1440.png vs OnetimeCreate390.png.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C13",
+        "severity": "P3",
+        "title": "Link ready: primary 'Copy' does not name its link; 'Request another secret' carries an Undo icon",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'Link ready'",
+        "evidence": "Primary Button icon=Copy 'Copy' sits above Button 'Copy private answer link'; the two copy different credentials (one to send, one to keep like a password). Button icon=Undo2 'Request another secret' reads as undoing this request. Fix: 'Copy link'; Plus or KeyRound icon.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C14",
+        "severity": "P3",
+        "title": "Two removal affordances on My secrets rows; 'Delete now' unconfirmed and unnamed",
+        "status": "open",
+        "where": "canvas/OnetimeStates*.dc.html, 'My secrets, with entries'",
+        "evidence": "Row [breezy-moose]: Button variant=danger 'Delete now' (accessible name has no object; keyboard path reaches it as 'Delete now' at Tab 36). Row [calm-otter]: IconButton X 'Remove [calm-otter] from this list'. No confirmation, Undo or result state is drawn for deleting an unopened secret, which cannot be undone. The shipped row shows both buttons (mysecrets-entries-1440.png); the board drops one per row with no visible reason. 1-writing.md: destructive buttons say what goes.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C15",
+        "severity": "P3",
+        "title": "Sharing-mode switch wrapped in a navigation landmark",
+        "status": "open",
+        "where": "canvas/OnetimeCreate*.dc.html",
+        "evidence": "<nav aria-label=\"Choose sharing mode\"><Jiffi.SegmentedControl label=\"Sharing mode\"> exposes a radio group (Tab 3: BUTTON role=radio 'Request') as a navigation landmark, and Text/File/Request are different forms, which 2-screen-patterns.md 'Finding your way' assigns to Tabs, not SegmentedControl (views of the same content). Drop the nav wrapper, or use Tabs if each mode has its own URL.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "C16",
+        "severity": "P3",
+        "title": "Menu specimen shows a disabled item with no reason",
+        "status": "open",
+        "where": "pages/ComponentsOverlays1440 (Menu, 'Drawn in place' and 'Shown open at its trigger')",
+        "evidence": "'Mark as sent' disabled, nothing nearby says why. README States: 'Disabled ... says why nearby'. Shot: shots/full-ComponentsOverlays1440.png.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "C17",
+        "severity": "P3",
+        "title": "Dialog 'On a phone' specimen is drawn as the desktop dialog",
+        "status": "open",
+        "where": "pages/ComponentsOverlays1440, Dialog 'On a phone' ('Discard your changes?')",
+        "evidence": "Centred card with inline Keep editing / Discard changes buttons. 2-screen-patterns.md Screen sizes: under 640px 'dialogs rise from the bottom with full-width buttons'. Shot: shots/full-ComponentsOverlays1440.png.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "C18",
+        "severity": "P3",
+        "title": "Phone states board frame clips the Link ready column",
+        "status": "open",
+        "where": "canvas/OnetimeStates390.dc.html (canvas.json frame 3400x1038)",
+        "evidence": "Rendered at its canvas frame, the Link ready column is cut below the 'Anyone with this link can answer it once' alert: the Reference line and the private-answer-link guidance ('Treat it like a password: store it in Vaultwarden') never show. Shot: shots/OnetimeStates390.png. The frame height should come from the tallest column.",
+        "owner": "Joseph Pons",
+        "class": "generator"
+      },
+      {
+        "id": "C19",
+        "severity": "P3",
+        "title": "Expiry select has no visible label",
+        "status": "open",
+        "where": "canvas/OnetimeCreate*.dc.html",
+        "evidence": "Clock icon + Jiffi.Select aria-label='How long the link lasts' showing '5 days'; sighted users must infer that 5 days is the link's life, not a delay. Add a visible 'Expires in' label (the Link ready state already says 'Expires in 5 days').",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      }
+    ]
+  },
+  "rules": {
+    "method": "single-context (reviewer ran as a subagent)",
+    "engine": "ui-ux-pro-max 2.15.0 scripts/search.py, --domain ux (forms, touch, animation, accessibility, feedback, navigation); no style or palette generator used",
+    "findings": [
+      {
+        "id": "R1",
+        "severity": "High",
+        "title": "No secret-entry pattern: the client's password field on a phone has autocorrect, autocapitalise and spellcheck on",
+        "status": "open",
+        "where": "canvas/OnetimeStates390, 820 and 1440 (Request link /r/, a client answering a request): Jiffi.TextArea inside Field 'The password or secret'; components/TextArea/README.md, TextInput/README.md, docs (no guidance anywhere)",
+        "evidence": "Playwright DOM probe of rounds/round-1/pages/OnetimeStates390.preview.html: textarea#:rb:-control has autocomplete=null, autocapitalize=null, spellcheck=null (all default on). grep of product/docs and components/*/README.md for secret|spellcheck|autocapitalize: no hits. The shipped reference sets all three on the same field (onetime frontend/src/pages/r/index.astro:40-42, also v/, f/, NewMessageForm, ShareOptions). Effect on a phone: the first letter of a typed password is capitalised and words are autocorrected, so the secret Jiffi receives is wrong; predictive keyboards learn it; browser enhanced spellcheck can send the text to a cloud service before it is encrypted in the browser. ui-ux-pro-max ux rules: Form Labels / Never Block Paste (paste is allowed: verified, no onPaste handler in text-area.tsx, text-input.tsx, field.tsx). Fix: add a documented secret mode (or a SecretField recipe) to TextArea and TextInput: autoComplete=off, autoCapitalize=none, autoCorrect=off, spellCheck=false, with a scripted check, and use it on the Onetime boards.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "R2",
+        "severity": "Medium",
+        "title": "The client's request flow is drawn in its happy state only: no empty-send error, sending progress, used-up or incomplete-link state",
+        "status": "open",
+        "where": "canvas/OnetimeStates390, 820, 1440: /r/ is drawn as 'a client answering a request' and 'sent to Jiffi' only",
+        "evidence": "Section list of all three boards: Signed out, Link ready, A client answering a request, Sent to Jiffi, Secret gone (/v/), Download interrupted (/f/), My secrets empty and with entries. The shipped reference has, for the same page, an empty-send error ('Type the secret, or attach a file.', islands/answer-request.ts:165), a file over 250 MB error (:90), 'Could not send. Try again.' (:233), 'This request is used up' and 'This link is incomplete' (pages/r/index.astro:71-81), and screenshots r-checking, r-empty-send, r-broken, r-gone, file-uploading in scratchpad/onetime-shots. docs/2-screen-patterns.md States (Empty, Loading, Problems) and ui-ux-pro-max 'Error Messages', 'Loading Indicators', 'Empty States' require them. This is the flow a client meets on a phone with no account and nobody to ask, so the failure states carry the most weight.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "R3",
+        "severity": "Medium",
+        "title": "A client with no account is shown a 'My secrets' link on the request and secret pages",
+        "status": "open",
+        "where": "canvas/OnetimeStates* sections 'Request link (/r/)', 'sent to Jiffi', 'secret gone', 'download interrupted' (header nav 'Account')",
+        "evidence": "Rendered shot rules/shots/onetime-states-390.png columns 3 to 6: header shows 'My secrets' with no Sign in or Sign out. Keyboard path on the /r/ section reaches 'My secrets' before the form. The shipped reference renders that link hidden and shows it to signed-in staff only (components/Header.astro:16, data-staff-link hidden). product.json surfaces.onetime.users: 'clients answer and open links with no account'. A client following it lands on a staff page ('Saved in this browser...') with nothing for them, away from the one-time link they were answering. ui-ux-pro-max Navigation: predictable navigation, no dead ends; docs/2-screen-patterns.md 'No access' state.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "R4",
+        "severity": "Medium",
+        "title": "Text / File / Request switches pages but is drawn as a SegmentedControl (radio group) inside a nav",
+        "status": "open",
+        "where": "canvas/OnetimeCreate390, 820, 1440: nav[aria-label='Choose sharing mode'] > Jiffi.SegmentedControl",
+        "evidence": "Playwright on OnetimeCreate390.preview.html: the nav holds 0 links and 3 role=radio buttons (Request aria-checked=true), aria-current count 0; Tab lands on 'BUTTON[radio] Request (in nav)'. Arrow keys move the selection (SegmentedControl README Behaviour), so wired to routing each arrow press would leave the page. The three modes are separate pages in the shipped product, built as links with aria-current=page (onetime pages/index.astro:58-61). docs/2-screen-patterns.md 'Finding your way': SegmentedControl is for views of the same content. ui-ux-pro-max Navigation: deep links and predictable back. Fix on the board: links with aria-current (see R10 for the kit gap).",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "R5",
+        "severity": "Medium",
+        "title": "FileDrop states a size limit it cannot enforce: no maxSize, so an oversize file fails late",
+        "status": "open",
+        "where": "components/FileDrop/README.md and starter/components/system/file-drop.tsx; used on the Onetime /r/ boards with description 'Any file, up to 250 MB'",
+        "evidence": "file-drop.tsx props: title, description, browseLabel, accept, multiple, error, onFiles, dragOver; no size prop, and the README's Behaviour turns away a wrong type or too many files only. The board promises 250 MB in the description; the shipped product had to check it in page code ('That file is over 250 MB. Send a smaller one.', islands/answer-request.ts:90). ui-ux-pro-max Forms: validate early, with the reason and the fix next to the control. A client on mobile data finds out after choosing (or uploading) a file. Fix: a maxSize prop checked on choose and drop, turned away through the existing polite error with the limit in words, plus a scripted check.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "R6",
+        "severity": "Low",
+        "title": "Placeholder gives an instruction, against the system's own writing rule",
+        "status": "open",
+        "where": "canvas/OnetimeStates*: TextArea placeholder 'Type the password or secret here'",
+        "evidence": "DOM probe: placeholder='Type the password or secret here'. docs/1-writing.md:132 'Placeholders show an example, never the label or an instruction'; TextInput README Copy says the same. Copied from the shipped reference (pages/r/index.astro:43). The label above and the lede already say it; drop the placeholder (an example password would be worse).",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "R7",
+        "severity": "Low",
+        "title": "Link duration Select has no visible label, only a clock icon",
+        "status": "open",
+        "where": "canvas/OnetimeCreate*: Jiffi.Select aria-label='How long the link lasts', value '5 days'",
+        "evidence": "rules/shots/onetime-create-390.png: clock icon then '5 days' with chevron; the name exists only as aria-label. TextInput/Select rule 'Put it in a Field, which names it'; ui-ux-pro-max 'Form Labels' (visible labels). Matches the shipped reference (components/ShareOptions.astro:42-47), so the board is faithful. Consider visible text such as 'Expires after' before the select.",
+        "owner": "Joseph Pons",
+        "class": "reference"
+      },
+      {
+        "id": "R8",
+        "severity": "Low",
+        "title": "Row actions in My secrets repeat one accessible name, and the irreversible delete has no drawn confirmation",
+        "status": "open",
+        "where": "canvas/OnetimeStates* 'My secrets, with entries': List rows with Button 'Copy link' and danger Button 'Delete now'",
+        "evidence": "Board script: action: h(A.Button, {size:'sm', variant:'danger'}, 'Delete now') and h(A.Button, {size:'sm'}, 'Copy link') with no aria-label, while the IconButton beside them is named 'Remove [calm-otter] from this list'. With several rows a screen reader hears 'Delete now, button' for each. The shipped product names them 'Delete now: <label>' and confirms ('cannot be undone', islands/mySecrets.ts:285,313). docs/1-writing.md:53 destructive buttons say what goes; 2-screen-patterns Overlays: a dialog for what cannot be undone.",
+        "owner": "Joseph Pons",
+        "class": "brand only"
+      },
+      {
+        "id": "R9",
+        "severity": "Low",
+        "title": "Required fields carry no visible marker (system convention, not recorded as an accepted deviation)",
+        "status": "open",
+        "where": "components/Field/README.md (required: 'no visible marker'); docs/1-writing.md:133",
+        "evidence": "ui-ux-pro-max ux 'Required Indicators' (Medium): mark required fields. The system marks optional fields instead, a defensible GOV.UK-style convention that meets the rule's intent when every unmarked field is required, but product.json 'accepted' records only side-tab. Record it as an accepted deviation with that reason so later gates stop re-raising it.",
+        "owner": "Joseph Pons",
+        "class": "gate"
+      },
+      {
+        "id": "R10",
+        "severity": "Low",
+        "title": "No kit component for a small set of sibling pages as links (route switch with aria-current)",
+        "status": "open",
+        "where": "components/Tabs, components/SegmentedControl",
+        "evidence": "grep of Tabs/README.md and SegmentedControl/README.md for href|link|aria-current|route: no hits. The Onetime mode switch (R4) had no correct kit option, so the board reached for SegmentedControl. A link mode on Tabs or SegmentedControl (anchors, aria-current=page, no arrow-key selection) would close it.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      },
+      {
+        "id": "R11",
+        "severity": "Low",
+        "title": "No copy-to-clipboard pattern: Copy is the primary action of Link ready with no 'Copied' or failure feedback defined",
+        "status": "open",
+        "where": "canvas/OnetimeStates* 'Create page, link ready' (primary Button 'Copy'); no kit or docs guidance",
+        "evidence": "grep -il copied over components/*/README.md and docs: no pattern. The shipped product shows 'Copied' and falls back to the visible button when auto-copy fails (islands/show-link-ready.ts:108-191). ui-ux-pro-max Feedback: confirm that an action happened. A recipe (button label swap or polite status, failure case) belongs in 2-screen-patterns Feedback.",
+        "owner": "Joseph Pons",
+        "class": "kit"
+      }
+    ],
+    "checked_and_clean": [
+      "Touch targets on the Onetime phone boards: standalone TextLinks (My secrets, Sign in/out, Password generator) draw 24-25px but take a 40px tap area on pointer-coarse (hit-tested 18-19px above and below centre); inline links keep 24px; sm buttons are 40px or more; inputs 16px text (no iOS zoom).",
+      "Paste is never blocked: no onPaste handler in text-area, text-input, field or sign-in-fields; preventDefault uses are mousedown handlers for label and prefix clicks.",
+      "SignInFields: autocomplete tokens, show/hide password, never caps under 64, no confirm-password.",
+      "Reduced motion: under prefers-reduced-motion the only running animations are Spinner, Thinking, AISteps, LoadingState bar and indeterminate Progress, each slowed to 2.4-4.8s a pass by design and documented in their READMEs (a stopped loader reads as a hang; the words carry the state). Toast, Skeleton, Character and EmptyState run nothing.",
+      "Toast timing: clocks pause on hover, focus and hidden page; Alt T reaches it; focus returns on dismiss.",
+      "Field errors: replace the hint, carry an icon, appear on leave or save, announced through a polite region present from load."
+    ]
+  },
+  "accepted": [],
+  "unusedAcceptances": [
+    {
+      "name": "side-tab on *",
+      "why": "matches no finding this round"
+    }
+  ],
+  "signOff": "Claude, run on Joseph Pons's behalf",
+  "versions": {
+    "impeccable skill": null,
+    "ui-ux-pro-max": "2.15.0",
+    "brandi": "1.23.0",
+    "node": "v22.23.4",
+    "chrome": "Google Chrome 158.0.8127.108",
+    "detector": {
+      "path": "/Users/joseph/.impeccable/bin/0.1.36/impeccable",
+      "version": "0.1.36+engine"
+    },
+    "playwright": "1.64.1",
+    "axe-core": "4.14.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react on the canvas": "18.3.1",
+    "tailwindcss": "4.3.3",
+    "radix-ui": "1.8.1",
+    "shadcn": "4.23.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

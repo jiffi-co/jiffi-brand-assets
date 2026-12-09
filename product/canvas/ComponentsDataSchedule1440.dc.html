@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: data, 4 of 5</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: data</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 4 of 5</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Schedule" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Schedule</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Shifts or jobs on a time grid, by day or week, in the market's locale. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A week of shifts</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Schedule" label="Roster" events="{{c0_roster}}" default-date="2026-11-04" today="2026-11-04" heading-level="{{c0_h3}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One day</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Schedule" label="Roster, by day" events="{{c0_roster}}" default-view="day" default-date="2026-11-04" today="2026-11-04" heading-level="{{c0_h3}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 640px of its own width, a list by day</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="width: 380px;"><x-import component-from-global-scope="Jiffi.Schedule" label="Roster, narrow" events="{{c0_roster}}" default-date="2026-11-04" today="2026-11-04" heading-level="{{c0_h3}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, nothing scheduled, and an error that keeps the last good copy</h3><div style="display: block;"><div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, loading" events="{{c0_none}}" loading="{{c0_yes}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{c0_nine}}" end-hour="{{c0_one}}" heading-level="{{c0_h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, empty" events="{{c0_none}}" default-date="2026-11-16" today="2026-11-04" start-hour="{{c0_nine}}" end-hour="{{c0_one}}" empty="No shifts this week. Add one from the roster." heading-level="{{c0_h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, stale" events="{{c0_someShifts}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{c0_nine}}" end-hour="{{c0_one}}" error="{{c0_rosterError}}" heading-level="{{c0_h3}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Short jobs show whole lines: the title, then the time and the line as there is room</h3><div style="display: block;"><div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Jobs, by day" events="{{c0_jobs}}" default-view="day" default-date="2026-11-04" today="2026-11-04" start-hour="{{c0_eight}}" end-hour="{{c0_five}}" heading-level="{{c0_h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Jobs, by week" events="{{c0_jobs}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{c0_eight}}" end-hour="{{c0_five}}" heading-level="{{c0_h3}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A job drawn over an earlier one part-way down it: the earlier shows the lines that fit above it, and its tooltip the rest</h3><div style="display: block;"><div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Crowded jobs, by day" events="{{c0_crowded}}" default-view="day" default-date="2026-11-05" today="2026-11-05" start-hour="{{c0_eight}}" end-hour="{{c0_six}}" heading-level="{{c0_h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Crowded jobs, by week" events="{{c0_crowded}}" default-date="2026-11-05" today="2026-11-05" start-hour="{{c0_eight}}" end-hour="{{c0_six}}" heading-level="{{c0_h3}}"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":6556}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_roster":[{"id":"s1","title":"[Sam Lee]","start":"2026-11-02T07:00","end":"2026-11-02T15:00","meta":"Front of house","color":1,"href":"#s1"},{"id":"s2","title":"[Priya Nair]","start":"2026-11-02T09:00","end":"2026-11-02T17:00","meta":"Kitchen","color":2,"href":"#s2"},{"id":"s3","title":"[Alex Chen]","start":"2026-11-03T07:00","end":"2026-11-03T12:30","meta":"Deliveries","color":3,"href":"#s3"},{"id":"s4","title":"[Sam Lee]","start":"2026-11-03T12:00","end":"2026-11-03T18:00","meta":"Front of house","color":1,"href":"#s4"},{"id":"s5","title":"[Priya Nair]","start":"2026-11-04T08:00","end":"2026-11-04T12:00","meta":"Kitchen","color":2,"href":"#s5"},{"id":"s6","title":"[Jordan Kaur]","start":"2026-11-04T08:00","end":"2026-11-04T10:00","meta":"Training","color":4,"href":"#s6"},{"id":"s7","title":"[Sam Lee]","start":"2026-11-04T13:00","end":"2026-11-04T17:30","meta":"Front of house","color":1,"href":"#s7"},{"id":"s8","title":"[Alex Chen]","start":"2026-11-05T10:00","end":"2026-11-05T14:00","meta":"Deliveries","color":3,"href":"#s8"},{"id":"s9","title":"[Sam Lee]","start":"2026-11-06T07:00","end":"2026-11-06T15:00","meta":"Front of house","color":1,"href":"#s9"},{"id":"s10","title":"[Priya Nair]","start":"2026-11-06T15:00","end":"2026-11-06T19:00","meta":"Kitchen","color":2,"href":"#s10"},{"id":"s11","title":"[Jordan Kaur]","start":"2026-11-07T09:00","end":"2026-11-07T13:00","meta":"Front of house","color":1,"href":"#s11"}],"c0_h3":3,"c0_none":[],"c0_yes":true,"c0_nine":9,"c0_one":13,"c0_someShifts":[{"id":"s8","title":"[Alex Chen]","start":"2026-11-05T10:00","end":"2026-11-05T14:00","meta":"Deliveries","color":3,"href":"#s8"},{"id":"s11","title":"[Jordan Kaur]","start":"2026-11-07T09:00","end":"2026-11-07T13:00","meta":"Front of house","color":1,"href":"#s11"}],"c0_rosterError":"[The rostering system] did not respond, so this may be out of date. Showing the copy from 9:12 am.","c0_jobs":[{"id":"j1","title":"[Service the boiler]","start":"2026-11-04T09:00","end":"2026-11-04T10:00","meta":"[Lee household]","color":1,"href":"#j1"},{"id":"j2","title":"[Replace a tap]","start":"2026-11-04T10:30","end":"2026-11-04T11:00","meta":"[Okafor household]","color":2,"href":"#j2"},{"id":"j3","title":"[Quote a kitchen]","start":"2026-11-04T11:15","end":"2026-11-04T12:00","meta":"[Martin household]","color":3,"href":"#j3"},{"id":"j4","title":"[Fix a leak under the sink]","start":"2026-11-04T13:00","end":"2026-11-04T14:30","meta":"[Chen household]","color":4,"href":"#j4"},{"id":"j5","title":"[Check smoke alarms]","start":"2026-11-04T15:00","end":"2026-11-04T16:00","meta":"[Nair household]","color":1,"href":"#j5"},{"id":"j6","title":"[Hang a door]","start":"2026-11-04T15:00","end":"2026-11-04T16:00","meta":"[Kaur household]","color":2,"href":"#j6"},{"id":"j7","title":"[Bleed the radiators]","start":"2026-11-05T08:00","end":"2026-11-05T09:00","meta":"[Lee household]","color":3,"href":"#j7"}],"c0_eight":8,"c0_five":17,"c0_crowded":[{"id":"o0","title":"[Swap a fuse]","start":"2026-11-05T08:45","end":"2026-11-05T09:00","meta":"[Martin household]","color":2,"href":"#o0"},{"id":"o1","title":"[Service the boiler]","start":"2026-11-05T09:00","end":"2026-11-05T11:00","meta":"[Lee household]","color":1,"href":"#o1"},{"id":"o2","title":"[Replace a tap]","start":"2026-11-05T10:00","end":"2026-11-05T10:45","meta":"[Okafor household]","color":2,"href":"#o2"},{"id":"o3","title":"[Quote a kitchen]","start":"2026-11-05T12:00","end":"2026-11-05T13:10","meta":"[Martin household]","color":3,"href":"#o3"},{"id":"o4","title":"[Fix a leak under the sink]","start":"2026-11-05T12:35","end":"2026-11-05T14:00","meta":"[Chen household]","color":4,"href":"#o4"},{"id":"o5","title":"[Check smoke alarms]","start":"2026-11-05T13:15","end":"2026-11-05T14:00","meta":"[Nair household]","color":1,"href":"#o5"},{"id":"o6","title":"[Hang a door]","start":"2026-11-05T13:20","end":"2026-11-05T13:40","meta":"[Kaur household]","color":2,"href":"#o6"},{"id":"o7","title":"[Bleed the radiators]","start":"2026-11-05T15:50","end":"2026-11-05T16:45","meta":"[Lee household]","color":3,"href":"#o7"},{"id":"o8","title":"[Clean the gutters]","start":"2026-11-05T16:00","end":"2026-11-05T17:00","meta":"[Okafor household]","color":4,"href":"#o8"}],"c0_six":18}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

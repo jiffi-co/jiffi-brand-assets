@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Avatar</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Avatar</h1>
+<section data-example="sizes" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Ada Lovelace]" size="{{s24}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Ada Lovelace]" size="{{s28}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Ada Lovelace]" size="{{s32}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Ada Lovelace]" size="{{s40}}"></x-import>
+</div>
+</section>
+<section data-example="kinds" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Photo, initials and the assistant, each with the name beside it</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="[Priya Raman]" src="{{photo}}"></x-import><span>[Priya Raman]</span></div>
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="[Tom Okafor]"></x-import><span>[Tom Okafor]</span></div>
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="Assistant" assistant="{{yes}}"></x-import><span>Assistant</span></div>
+</div>
+</section>
+<section data-example="rail" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a rail that turns its text light</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<div class="on-rail flex flex-wrap items-center gap-3 rounded-rail bg-rail p-3" style="--rail-text-strong: var(--text-inverse); --rail-text: var(--text-inverse);">
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Tom Okafor]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Ada Lovelace]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Mia Chen]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Sam Patel]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Lena Brooks]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Priya Raman]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Jo Ellis]"></x-import>
+<x-import component-from-global-scope="Jiffi.Avatar" name="[Kai Moana]"></x-import>
+</div>
+</div>
+</section>
+<section data-example="status" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Status: full, half and empty</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="[Mia Chen]" status="online" size="{{s40}}"></x-import><span>[Mia Chen]</span></div>
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="[Sam Patel]" status="away" size="{{s40}}"></x-import><span>[Sam Patel]</span></div>
+<div style="display: flex; align-items: center; gap: 8px; font: 400 14px/20px var(--font-sans); color: var(--text-strong);"><x-import component-from-global-scope="Jiffi.Avatar" name="[Lena Brooks]" status="offline" size="{{s40}}"></x-import><span>[Lena Brooks]</span></div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":400}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    return Object.assign({"s24":24,"s28":28,"s32":32,"s40":40,"photo":"data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2080%2080'%3E%3Cdefs%3E%3ClinearGradient%20id%3D'g'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1'%20y2%3D'1'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23c8a17c'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%235f4536'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'80'%20height%3D'80'%20fill%3D'url(%23g)'%2F%3E%3Ccircle%20cx%3D'40'%20cy%3D'33'%20r%3D'15'%20fill%3D'%23efd2b6'%2F%3E%3Cpath%20d%3D'M13%2080c2-17%2013-26%2027-26s25%209%2027%2026z'%20fill%3D'%232e4a5b'%2F%3E%3C%2Fsvg%3E","yes":true}, { theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: foundations</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: foundations</h1>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Icon" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Icon</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">One icon set, by name, drawn in currentColor at the set's stroke.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Icon" name="Bell" size="{{c0_s12}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Icon" name="Bell" size="{{c0_s16}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Icon" name="Bell" size="{{c0_s20}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Icon" name="Bell" size="{{c0_s24}}" label="Notifications"></x-import></div></div>
+</section>
+<section data-board-section="Root" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Root</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The theme and the shortcut setting for everything inside, around every board and preview.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A region drawn as a phone</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button">With a mouse</x-import>
+<x-import component-from-global-scope="Jiffi.Root" touch="{{c1_yes}}" background="none"><x-import component-from-global-scope="Jiffi.Button">As on a phone</x-import></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A region people read in</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><p class="type-meta">Meta in a working screen</p>
+<x-import component-from-global-scope="Jiffi.Root" reading="{{c1_yes}}" background="none"><p class="type-meta">Meta where people read</p></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A dark region inside a light board</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button">From the page</x-import>
+<x-import component-from-global-scope="Jiffi.Root" theme="dark" background="none"><x-import component-from-global-scope="Jiffi.Button">Its own region</x-import></x-import></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":844}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_s12":12,"c0_s16":16,"c0_s20":20,"c0_s24":24,"c1_yes":true}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

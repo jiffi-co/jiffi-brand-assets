@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: actions</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: actions</h1>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Button" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Button</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The pressable action.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Variants</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" variant="primary" icon="Check">Approve</x-import>
+<x-import component-from-global-scope="Jiffi.Button">Save draft</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="Pencil">Edit</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="brand" icon="Sparkles">Ask</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="danger" icon="Archive">Archive</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="danger-solid">Delete 3 invoices</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="link">View invoice</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" size="sm">Small</x-import>
+<x-import component-from-global-scope="Jiffi.Button">Default</x-import>
+<x-import component-from-global-scope="Jiffi.Button" size="lg" variant="primary">Large</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading and disabled</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" variant="primary" loading="{{c0_yes}}">Saving…</x-import>
+<x-import component-from-global-scope="Jiffi.Button" disabled="{{c0_yes}}">Export</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Not yet, saying why</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" variant="primary" icon="Check" disabled-reason="Confirm 2 checks first" on-click="{{c0_press}}">Approve pay run</x-import>
+<p data-slot="example-status" class="type-meta text-text-muted">{{c0_pressedLine}}</p></div></div>
+</section>
+<section data-board-section="ButtonGroup" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">ButtonGroup</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Related buttons with an 8px gap, wrapping on narrow screens.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A footer, aligned to the end</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ButtonGroup" label="[Invoice 1042] actions" align="end">
+<x-import component-from-global-scope="Jiffi.Button">Save draft</x-import>
+<x-import component-from-global-scope="Jiffi.Button">Cancel</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary" icon="Send">Send invoice</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In flow, aligned to the start</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ButtonGroup">
+<x-import component-from-global-scope="Jiffi.Button" icon="Download">Export</x-import>
+<x-import component-from-global-scope="Jiffi.Button" icon="Printer">Print</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a flex row, such as a card footer, aligned to the end</h3><div style="display: block;"><div data-row style="display: flex; align-items: center;">
+<x-import component-from-global-scope="Jiffi.ButtonGroup" label="[Setup] actions" align="end">
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost">Do this later</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary">Connect [system]</x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a narrow space it wraps</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ButtonGroup" label="[Invoice 1043] actions" align="end">
+<x-import component-from-global-scope="Jiffi.Button">Save draft</x-import>
+<x-import component-from-global-scope="Jiffi.Button">Cancel</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary" icon="Send">Send invoice</x-import>
+</x-import></div></div>
+</section>
+<section data-board-section="FilterChip" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">FilterChip</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A filter over what is already on screen, pressed on and off.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Off, on, and counts that need you</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n12}}" attention="{{c2_yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n4}}" default-selected="{{c2_yes}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n1284}}">Paid</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" icon="User" count="{{c2_n1}}" attention="{{c2_yes}}">Assigned to me</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Saying what it counts, once</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n2}}" attention="{{c2_yes}}" noun="{{c2_jobs}}">Needs you</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n1}}" noun="{{c2_jobs}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n3}}" attention="{{c2_yes}}">Needs you</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">No count, and disabled</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.FilterChip">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c2_n0}}" disabled="{{c2_yes}}">Archived</x-import>
+<span class="type-meta text-text-muted">Archived opens after [the year-end close]</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Held by the page</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div data-on="{{c2_mine}}" style="display: contents;"><x-import component-from-global-scope="Jiffi.FilterChip" icon="Flag" count="{{c2_n7}}" selected="{{c2_mine}}" on-change="{{c2_setMine}}">Flagged</x-import></div></div></div>
+</section>
+<section data-board-section="IconButton" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">IconButton</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">An icon-only button.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Variants</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.IconButton" icon="Ellipsis" label="More actions for [Invoice 1042]"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [invoices]"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="Copy" label="Copy link to [Invoice 1042]" variant="secondary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="Send" label="Send [message]" variant="primary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="X" label="Remove [receipt.pdf]" variant="danger"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary"></x-import>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous [month]" variant="secondary" size="lg"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Previous and next</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronLeft" label="Previous page" variant="secondary" on-click="{{c3_prevPage}}"></x-import>
+<span class="type-meta text-text-muted tabular-nums" data-page="{{c3_page}}">Page {{c3_page}} of 12</span>
+<x-import component-from-global-scope="Jiffi.IconButton" icon="ChevronRight" label="Next page" variant="secondary" on-click="{{c3_nextPage}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Tooltip, shown in place for a design</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="padding-top: 36px;"><x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [bank feed]" variant="secondary" tooltip-open="{{c3_yes}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Disabled, with the reason beside it</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.IconButton" icon="RefreshCw" label="Refresh [invoices]" variant="secondary" disabled="{{c3_yes}}"></x-import>
+<span class="type-meta text-text-muted">[Bank feed] is reconnecting</span></div></div>
+</section>
+<section data-board-section="SegmentedControl" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">SegmentedControl</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Two to five views of the same content: Day, Week, Month; List, Board.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Views of the same content</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.SegmentedControl" label="Calendar view" options="{{c4_days}}" default-value="Week"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With icons</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{c4_layouts}}" default-value="list"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.SegmentedControl" label="Period, small" options="{{c4_periods}}" default-value="30 days" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="Period" options="{{c4_periods}}" default-value="30 days"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="Period, large" options="{{c4_periods}}" default-value="30 days" size="lg"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Filling a narrow column</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.SegmentedControl" class="w-full" label="Roster view" options="{{c4_rosterViews}}" default-value="Team"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Held by the page</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div data-chosen="{{c4_span}}" style="display: contents;"><x-import component-from-global-scope="Jiffi.SegmentedControl" label="Report span" options="{{c4_spans}}" value="{{c4_span}}" on-change="{{c4_setSpan}}"></x-import></div>
+<span class="type-meta text-text-muted">Showing this {{c4_spanWord}}</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Disabled</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.SegmentedControl" label="Chart type" options="{{c4_charts}}" default-value="Bars" disabled="{{c4_yes}}"></x-import></div></div>
+</section>
+<section data-board-section="TextLink" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">TextLink</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">An underlined inline link in the link colour.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a sentence</h3><div style="display: block;"><p style="margin: 0; max-width: 34em;">Invoices sent after 5 pm go out the next morning. Read <x-import component-from-global-scope="Jiffi.TextLink" href="#how-sending-works">how sending works</x-import> for the full schedule.</p></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With icons</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.TextLink" href="#invoices" icon="ArrowLeft">Back to [invoices]</x-import>
+<x-import component-from-global-scope="Jiffi.TextLink" href="#all-invoices" icon-right="ArrowRight">View all [invoices]</x-import>
+<x-import component-from-global-scope="Jiffi.TextLink" href="https://portal.example.com" icon-right="ExternalLink" target="_blank">Open [supplier portal]</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On its own, under a card or a form</h3><div style="display: block;"><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px;"><x-import component-from-global-scope="Jiffi.TextLink" href="#all-jobs" standalone="{{c5_yes}}">See all [12] jobs that need you</x-import><x-import component-from-global-scope="Jiffi.TextLink" href="#reset" standalone="{{c5_yes}}">Forgot your password?</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long link wraps with its sentence</h3><div style="display: block;"><p style="margin: 0;">Payments from <x-import component-from-global-scope="Jiffi.TextLink" href="#overdue">[Northern Rivers Veterinary Partners] overdue invoices</x-import> are listed first.</p></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":3352}}'>
+class Component extends DCLogic {
+  state = {"c0":{"pressed":0},"c2":{"mine":false},"c3":{"page":1},"c4":{"span":"Quarter"}};
+  renderVals() {
+    const vals = Object.assign({"c0_yes":true,"c2_n12":12,"c2_n4":4,"c2_n1284":1284,"c2_n1":1,"c2_yes":true,"c2_n2":2,"c2_n3":3,"c2_jobs":["job","jobs"],"c2_n0":0,"c2_n7":7,"c3_yes":true,"c4_days":["Day","Week","Month"],"c4_layouts":[{"value":"list","label":"List","icon":"List"},{"value":"board","label":"Board","icon":"Kanban"},{"value":"calendar","label":"Calendar","icon":"CalendarDays"}],"c4_periods":["7 days","30 days","90 days"],"c4_rosterViews":["Mine","Team","Open shifts"],"c4_spans":["Quarter","Year"],"c4_charts":["Bars","Lines"],"c4_yes":true,"c5_yes":true}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ press: () => self.setState({ pressed: self.state.pressed + 1 }),
+  pressedLine: "Pressed " + self.state.pressed + " times." }));
+    scoped("c2", (self) => ({ mine: self.state.mine, setMine: (v) => self.setState({ mine: v }) }));
+    scoped("c3", (self) => ({ page: self.state.page, prevPage: () => self.setState({ page: Math.max(1, self.state.page - 1) }), nextPage: () => self.setState({ page: Math.min(12, self.state.page + 1) }) }));
+    scoped("c4", (self) => ({ span: self.state.span, spanWord: self.state.span.toLowerCase(), setSpan: (v) => self.setState({ span: v }) }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

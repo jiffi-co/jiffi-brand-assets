@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>WorkspaceSwitcher</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">WorkspaceSwitcher</h1>
+<section data-example="rail" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">At the foot of the rail</h2>
+<div style="display: block;">
+<div style="padding-top: 150px;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block; width: 256px;" auto-height="{{yes}}" product="[Front desk]" groups="{{groups}}" account="{{ui.railAccount}}"></x-import></div>
+<p style="margin: 12px 0 0; color: var(--text-muted);" data-switcher-output="">In the product: {{ws}}</p>
+</div>
+</section>
+<section data-example="open" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Open, drawn for a design, below the button where nothing is under it</h2>
+<div style="display: block;">
+<div style="padding-bottom: 300px;"><div style="box-sizing: border-box; width: 256px;" class="@container/rail rounded-rail border border-rail-line bg-rail p-2"><x-import component-from-global-scope="Jiffi.WorkspaceSwitcher" open="{{yes}}" user="{{user}}" workspaces="{{workspaces}}" value="cove" items="{{accountItems}}"></x-import></div></div>
+</div>
+</section>
+<section data-example="icons" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On the icons-only rail</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Sidebar" style="display: block;" collapsed="{{yes}}" auto-height="{{yes}}" product="[Front desk]" groups="{{groups}}" account="{{ui.collapsedAccount}}"></x-import>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":1260}}'>
+class Component extends DCLogic {
+  state = {"ws":"kestrel"};
+  renderVals() {
+    return Object.assign({"yes":true,"groups":[{"items":[{"label":"Home","href":"#home","icon":"House"},{"label":"Bookings","href":"#bookings","icon":"Calendar","current":true}]}],"user":{"name":"[Sam Lee]","role":"Owner"},"workspaces":[{"value":"kestrel","name":"[Kestrel Maintenance]","role":"Owner"},{"value":"northside","name":"[Northside Air]","role":"Manager"},{"value":"cove","name":"[Cove Electrical]","role":"Staff"}],"accountItems":[{"label":"Account settings","icon":"Settings"},{"label":"Sign out","icon":"LogOut"}]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { ws: self.state.ws,
+    ui: (() => {
+      const h = React.createElement;
+      const items = [{ label: "Account settings", icon: "Settings" }, { label: "Sign out", icon: "LogOut" }];
+      const base = { user: {"name":"[Sam Lee]","role":"Owner"}, workspaces: [{"value":"kestrel","name":"[Kestrel Maintenance]","role":"Owner"},{"value":"northside","name":"[Northside Air]","role":"Manager"},{"value":"cove","name":"[Cove Electrical]","role":"Staff"}], items };
+      return {
+        railAccount: h(window.Jiffi.WorkspaceSwitcher, { ...base, value: self.state.ws, onChange: (ws) => self.setState({ ws }) }),
+        collapsedAccount: h(window.Jiffi.WorkspaceSwitcher, { ...base, value: "northside" }),
+      };
+    })() }; })());
+  }
+}
+</script>
+</body>
+</html>

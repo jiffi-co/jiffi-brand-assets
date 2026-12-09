@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Toolbar</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Toolbar</h1>
+<section data-example="filters" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Filters, then the view controls at the far end</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n12}}" attention="{{yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import>
+</div>
+</section>
+<section data-example="selection" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With rows selected, the bulk actions take the filters' place</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters, with a selection" selected-count="{{selected}}" bulk-actions="{{bulk}}" on-clear-selection="{{clearSelection}}">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n12}}" attention="{{yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import>
+</div>
+</section>
+<section data-example="scrolling" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sticking over a list that scrolls</h2>
+<div style="display: block;">
+<div data-scroller="" style="height: 240px; overflow-y: auto; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-md);">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Job] filters, over a list">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n12}}" attention="{{yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1040">[Job 1040]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1041">[Job 1041]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1042">[Job 1042]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1043">[Job 1043]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1044">[Job 1044]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1045">[Job 1045]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1046">[Job 1046]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1047">[Job 1047]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1048">[Job 1048]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1049">[Job 1049]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1050">[Job 1050]</a></p>
+<p style="margin: 0; padding: 8px 0;"><a href="#job-1051">[Job 1051]</a></p>
+</div>
+</div>
+</section>
+<section data-example="narrow" style="display: flex; flex-direction: column; gap: 12px; width: 380px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a narrow space it wraps</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Invoice] filters, narrow">
+<x-import component-from-global-scope="Jiffi.SearchField" placeholder="Search [invoices]" shortcut="/" size="sm" class="w-56"></x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n12}}" attention="{{yes}}">Needs approval</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n4}}">Draft</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{n31}}">Overdue</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.SegmentedControl" label="[Invoice] layout" options="{{layouts}}" default-value="list" size="sm"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import>
+</div>
+</section>
+<section data-example="bare" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With no filters, the count until rows are selected</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Toolbar" label="[Issue] actions" summary="[12] issues" selected-count="{{picked}}" bulk-actions="{{assign}}" on-clear-selection="{{clearPicked}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Checkbox" label="Select all [issues]"></x-import>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":860}}'>
+class Component extends DCLogic {
+  state = {"selected":3,"picked":2};
+  renderVals() {
+    return Object.assign({"n12":12,"n4":4,"n31":31,"yes":true,"layouts":[{"value":"list","label":"List","icon":"List"},{"value":"board","label":"Board","icon":"Kanban"}],"bulk":[{"label":"Send reminders","icon":"Send"},{"label":"Export","icon":"Download"}],"assign":[{"label":"Assign","icon":"UserCheck"}]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { selected: self.state.selected, clearSelection: () => self.setState({ selected: 0 }), picked: self.state.picked, clearPicked: () => self.setState({ picked: 0 }) }; })());
+  }
+}
+</script>
+</body>
+</html>

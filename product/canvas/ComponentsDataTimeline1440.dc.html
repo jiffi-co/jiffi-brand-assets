@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: data, 5 of 5</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: data</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 5 of 5</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Timeline" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Timeline</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">What happened to a record, newest first, with an icon by kind and a time.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A record's history</h3><div style="display: block;"><div class="rounded-md border border-line bg-surface p-5 max-w-xl"><x-import component-from-global-scope="Jiffi.Timeline" items="{{c0_history}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Could not load</h3><div style="display: block;"><div class="rounded-md border border-line bg-surface p-5 max-w-xl"><x-import component-from-global-scope="Jiffi.Timeline" items="{{c0_recent}}" error="{{c0_historyError}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading and empty</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="rounded-md border border-line bg-surface p-5 w-80 self-stretch"><x-import component-from-global-scope="Jiffi.Timeline" items="{{c0_none}}" loading="{{c0_yes}}"></x-import></div>
+<div class="rounded-md border border-line bg-surface p-5 w-80 self-stretch"><x-import component-from-global-scope="Jiffi.Timeline" items="{{c0_none}}"></x-import></div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":1383}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_history":[{"text":"[Sam Lee] approved [14] timesheets","time":"Today, 9:41 am","icon":"CircleCheck","tone":"success"},{"text":"The assistant drafted the [June] pay run from the approved timesheets","time":"Today, 9:12 am","icon":"Sparkles","tone":"ai"},{"text":"[Priya Nair] asked for [Ravi Patel]'s overtime to be checked before Friday","time":"Yesterday, 4:05 pm","icon":"MessageSquare"},{"text":"The export to [the bank] failed: [the bank] did not respond","time":"Mon 2 June, 11:20 am","icon":"CircleX","tone":"danger"},{"text":"[Alex Chen] created the pay run","time":"Mon 2 June, 9:03 am","icon":"FilePlus"}],"c0_recent":[{"text":"[Priya Nair] asked for [Ravi Patel]'s overtime to be checked before Friday","time":"Yesterday, 4:05 pm","icon":"MessageSquare"},{"text":"The export to [the bank] failed: [the bank] did not respond","time":"Mon 2 June, 11:20 am","icon":"CircleX","tone":"danger"},{"text":"[Alex Chen] created the pay run","time":"Mon 2 June, 9:03 am","icon":"FilePlus"}],"c0_historyError":"[The payroll system] did not respond, so this may be out of date. Showing the copy from 9:12 am.","c0_none":[],"c0_yes":true}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

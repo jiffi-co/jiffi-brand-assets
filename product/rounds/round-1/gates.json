@@ -1,0 +1,150 @@
+{
+  "round": 1,
+  "at": "2026-12-09T09:45:38.829Z",
+  "versions": {
+    "impeccable skill": null,
+    "ui-ux-pro-max": "2.15.0",
+    "brandi": "1.23.0",
+    "node": "v22.23.4",
+    "chrome": "Google Chrome 158.0.8127.108",
+    "detector": {
+      "path": "/Users/joseph/.impeccable/bin/0.1.36/impeccable",
+      "version": "0.1.36+engine"
+    },
+    "playwright": "1.64.1",
+    "axe-core": "4.14.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react on the canvas": "18.3.1",
+    "tailwindcss": "4.3.3",
+    "radix-ui": "1.8.1",
+    "shadcn": "4.23.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  },
+  "widths": [
+    1440,
+    820,
+    390
+  ],
+  "tokens": {
+    "summary": "colour tokens 82 | pairs checked 228 | fails 0",
+    "fails": 0,
+    "pairs": 228
+  },
+  "shape": {
+    "kitDefaults": [
+      {
+        "choice": "radius-xs",
+        "value": "3px",
+        "how": "from the brand's scale, its xs step (3px)"
+      },
+      {
+        "choice": "radius-sm",
+        "value": "5px",
+        "how": "from the brand's scale, its sm step (5px)"
+      },
+      {
+        "choice": "radius-list",
+        "value": "12px",
+        "how": "the control radius plus the list's 4px padding, held to the card radius"
+      },
+      {
+        "choice": "radius-xl",
+        "value": "20px",
+        "how": "from the brand's scale, its 2xl step (21px), held to the pane radius (20px)"
+      }
+    ]
+  },
+  "drift": {
+    "differences": [],
+    "unchecked": [
+      "Screens on the canvas against the pattern definitions, and against the brand's own product once one is built from the starter (its example routes are the kit's worked example): compare them by eye, page by page, and record the result."
+    ]
+  },
+  "detector": {
+    "pages": 4,
+    "findings": [],
+    "errors": [],
+    "skipped": null,
+    "unscanned": [],
+    "notFound": []
+  },
+  "axe": {
+    "pages": 4,
+    "violations": 0,
+    "errors": 0,
+    "skipped": {
+      "kinds": [
+        "component",
+        "board"
+      ],
+      "rules": [
+        "landmark-no-duplicate-main",
+        "landmark-main-is-top-level",
+        "landmark-unique"
+      ]
+    },
+    "results": [],
+    "retried": 0,
+    "retriedRoutes": []
+  },
+  "reflow": {
+    "width": 320,
+    "pages": 0,
+    "overflow": [],
+    "errors": []
+  },
+  "checks": {
+    "passed": 33,
+    "failed": [
+      {
+        "check": "Dialog: Escape closes a menu inside the dialog first, then the dialog: nothing swallows the second Escape",
+        "reason": "locator.evaluate: Timeout 30000ms exceeded."
+      },
+      {
+        "check": "Menu: An action that opens a confirmation hands focus back to the trigger when the confirmation closes",
+        "reason": "focus moved into the confirmation"
+      }
+    ],
+    "retried": []
+  },
+  "runtime": {
+    "skipped": "no canvas runtime at product/.cache/dc-runtime.js: read artifact-type/dc-runtime.js from any Design canvas and save it there (06-canvas.md)"
+  },
+  "sizes": {
+    "boards": 0,
+    "off": [],
+    "clipped": [],
+    "unfilled": [],
+    "errors": [],
+    "heights": {}
+  },
+  "coverage": {
+    "covered": true,
+    "surfaces": [
+      {
+        "name": "onetime",
+        "prefix": "Onetime",
+        "widths": [
+          1440,
+          820,
+          390
+        ],
+        "modules": [],
+        "boards": 6,
+        "missing": [],
+        "options": [],
+        "reused": [],
+        "states": {
+          "boards": [
+            "OnetimeStates1440",
+            "OnetimeStates390",
+            "OnetimeStates820"
+          ]
+        },
+        "core": null
+      }
+    ]
+  }
+}

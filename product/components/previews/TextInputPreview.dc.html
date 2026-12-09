@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>TextInput</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">TextInput</h1>
+<section data-example="sizes" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Reference">
+<x-import component-from-global-scope="Jiffi.TextInput" size="sm" placeholder="[INV-0042]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Client name">
+<x-import component-from-global-scope="Jiffi.TextInput" autocomplete="organization" placeholder="[Harbour Street Bakery]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Email">
+<x-import component-from-global-scope="Jiffi.TextInput" size="lg" type="email" autocomplete="email" placeholder="[name]@example.com"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="adornments" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Icon, prefix and suffix</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Work email">
+<x-import component-from-global-scope="Jiffi.TextInput" icon="Mail" type="email" autocomplete="email" placeholder="[name]@example.com"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Rate">
+<x-import component-from-global-scope="Jiffi.TextInput" prefix="$" suffix="per hour" inputmode="decimal" default-value="85"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Website">
+<x-import component-from-global-scope="Jiffi.TextInput" prefix="https://" type="url" autocomplete="url" placeholder="[business].com.au"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty, filled, invalid, read-only, disabled and secret</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Suburb">
+<x-import component-from-global-scope="Jiffi.TextInput" autocomplete="address-level2" placeholder="[Fitzroy]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Street address">
+<x-import component-from-global-scope="Jiffi.TextInput" autocomplete="street-address" default-value="[12 Harbour Street]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="BSB" error="Enter a BSB with 6 digits, such as [062-000]">
+<x-import component-from-global-scope="Jiffi.TextInput" inputmode="numeric" default-value="06-20"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Account name" hint="From your bank feed. Change it in Banking.">
+<x-import component-from-global-scope="Jiffi.TextInput" readonly="{{yes}}" default-value="[Harbour Street Bakery]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Branch" hint="Fixed for this account.">
+<x-import component-from-global-scope="Jiffi.TextInput" disabled="{{yes}}" default-value="[Sydney]"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="API key for the [supplier] portal" hint="Paste it as it is.">
+<x-import component-from-global-scope="Jiffi.TextInput" secret="{{yes}}"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":524}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    return Object.assign({"yes":true}, { theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

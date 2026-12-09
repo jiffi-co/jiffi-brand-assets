@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: overlays</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: overlays</h1>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="CommandMenu" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">CommandMenu</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The palette: jump to any record, run an action or ask the assistant, from anywhere, on Cmd or Ctrl K.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">As it opens: everything, in the order given</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.CommandMenu" groups="{{c0_groups}}" on-select="{{c0_run}}" on-ask="{{c0_ask}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">After a few letters, with the assistant last</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.CommandMenu" query="pay" groups="{{c0_groups}}" on-select="{{c0_run}}" on-ask="{{c0_ask}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Nothing matches, and there is no assistant</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.CommandMenu" query="zebra" groups="{{c0_groups}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">As the shell's search</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" id="command-search-button" icon="Search" on-click="{{c0_openMenu}}">Search</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="Keyboard" on-click="{{c0_openByKey}}">Open with Cmd K</x-import>
+<p style="margin: 0; color: var(--text-muted);" data-command-output="">Last run: {{c0_ran}}</p>
+<x-import component-from-global-scope="Jiffi.CommandMenu" modal="{{c0_yes}}" open="{{c0_menuOpen}}" on-close="{{c0_closeMenu}}" on-select="{{c0_run}}" on-ask="{{c0_ask}}" return-focus="{{c0_searchButton}}" groups="{{c0_groups}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c0_newInvoice}}" on-close="{{c0_closeNewInvoice}}" width="{{c0_w400}}" title="New invoice" description="Choose the client first. You can add line items after." footer="{{c0_ui.newFooter}}"></x-import></div></div>
+</section>
+<section data-board-section="Dialog" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Dialog</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A focused decision or a short form over the page.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A confirmation</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Dialog" inline="{{c1_yes}}" heading-level="{{c1_h3}}" width="{{c1_w400}}" title="Delete 3 draft invoices?" description="[Invoice 1042], [Invoice 1043] and [Invoice 1044] go for good. None of them has been sent." footer="{{c1_ui.deleteFooter}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A change to an account, with what is recorded</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Dialog" inline="{{c1_yes}}" heading-level="{{c1_h3}}" title="Change the billing email?" description="Invoices for [Northside Dental] go to the new address from the next run." footnote="The change is recorded in the client's history." footer="{{c1_ui.changeFooter}}">
+<dl style="margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px;">
+<dt style="color: var(--text-muted);">Now</dt><dd style="margin: 0; color: var(--text-strong);">[accounts@northside.example]</dd>
+<dt style="color: var(--text-muted);">From the next run</dt><dd style="margin: 0; color: var(--text-strong);">[billing@northside.example]</dd>
+</dl>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a phone</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Dialog" inline="{{c1_yes}}" heading-level="{{c1_h3}}" title="Discard your changes?" description="Your edits to [Invoice 1042] have not been saved." footer="{{c1_ui.discardFooter}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Open one</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" id="dialog-share-button" icon="Share2" on-click="{{c1_openShare}}">Share [Invoice 1042]</x-import>
+<x-import component-from-global-scope="Jiffi.Button" icon="Pencil" on-click="{{c1_openEdit}}">Edit the reference</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="Keyboard" on-click="{{c1_openBlind}}">Show shortcuts</x-import>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c1_share}}" on-close="{{c1_closeShare}}" title="Share [Invoice 1042]" description="Anyone with the link can view the invoice and pay it." footer="{{c1_ui.shareFooter}}">
+<div style="display: flex; align-items: center; gap: 12px; padding: 4px 4px 4px 12px; border: 1px solid var(--line); border-radius: var(--radius-control); background: var(--surface-subtle);">
+<span style="flex: 1; min-width: 0; overflow-wrap: anywhere; color: var(--text-strong);">[pay.example/i/1042]</span>
+<x-import component-from-global-scope="Jiffi.Menu" label="Link options" items="{{c1_linkItems}}"></x-import>
+</div>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c1_edit}}" on-close="{{c1_closeEdit}}" scrim-close="{{c1_no}}" title="Edit the reference" description="Clients see the reference on the invoice and in their bank." footer="{{c1_ui.editFooter}}">
+<input aria-label="Reference" value="[INV-1042-MARCH]" style="box-sizing: border-box; width: 100%; height: 36px; padding: 0 12px; border: 1px solid var(--line-control); border-radius: var(--radius-control); background: var(--surface); color: var(--text-strong); font: inherit;">
+</x-import>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c1_blind}}" on-close="{{c1_closeBlind}}" return-focus="{{c1_returnTarget}}" width="{{c1_w400}}" title="Keyboard shortcuts" description="Press ? anywhere to see these again." footer="{{c1_ui.blindFooter}}"></x-import></div></div>
+</section>
+<section data-board-section="Menu" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Menu</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Actions on one thing, opened from an overflow button or any trigger.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">From an overflow button</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Menu" label="More actions for [Invoice 1042]" items="{{c2_overflowItems}}"></x-import>
+<p style="margin: 0; color: var(--text-muted);" data-menu-output="">Last chosen: {{c2_chose}}</p>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c2_confirm}}" on-close="{{c2_closeConfirm}}" width="{{c2_w400}}" title="Delete [Invoice 1042]?" description="It goes for good, with its payment history." footer="{{c2_ui.confirmFooter}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">From any trigger, with a choice that keeps its check</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Menu" align="start" trigger="{{c2_ui.exportTrigger}}" items="{{c2_exportItems}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn in place, for a design</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Menu" inline="{{c2_yes}}" label="More actions for [Invoice 1044]" items="{{c2_pictureItems}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Opened from a dark region, it stays dark</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div data-theme="dark" class="dark" style="display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 16px; border-radius: var(--radius-md); background: var(--surface); color: var(--text-strong);">
+<span>[Invoice 1045]</span>
+<x-import component-from-global-scope="Jiffi.Menu" label="More actions for [Invoice 1045]" items="{{c2_pictureItems}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Shown open at its trigger, for a design</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="padding-bottom: 280px;"><x-import component-from-global-scope="Jiffi.Menu" open="{{c2_yes}}" align="start" label="More actions for [Invoice 1043]" items="{{c2_pictureItems}}"></x-import></div></div></div>
+</section>
+<section data-board-section="Popover" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Popover</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A non-modal panel anchored to a control: a definition, a quick filter, a short edit. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A quick filter, then the next control</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Popover" label="Status" icon="ListFilter" title="Filter by status"><div style="display: flex; flex-direction: column; gap: 4px;"><label style="display: flex; align-items: center; gap: 8px; min-height: 32px; font: 400 14px/20px var(--font-sans); color: var(--text);"><input type="checkbox" checked style="width: 16px; height: 16px; margin: 0; accent-color: var(--primary);">Overdue</label><label style="display: flex; align-items: center; gap: 8px; min-height: 32px; font: 400 14px/20px var(--font-sans); color: var(--text);"><input type="checkbox" checked style="width: 16px; height: 16px; margin: 0; accent-color: var(--primary);">Due soon</label><label style="display: flex; align-items: center; gap: 8px; min-height: 32px; font: 400 14px/20px var(--font-sans); color: var(--text);"><input type="checkbox" style="width: 16px; height: 16px; margin: 0; accent-color: var(--primary);">Paid</label></div><div style="display: flex; justify-content: flex-end; gap: 8px; padding-top: 4px;"><x-import component-from-global-scope="Jiffi.Button" size="sm">Clear</x-import><x-import component-from-global-scope="Jiffi.Button" size="sm" variant="primary">Apply</x-import></div></x-import>
+<x-import component-from-global-scope="Jiffi.Button" icon="Download">Export</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A short edit, open in place for a design</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="padding-bottom: 210px;"><x-import component-from-global-scope="Jiffi.Popover" label="Rename" icon="Pencil" title="Rename view" open="{{c3_yes}}"><label style="display: flex; flex-direction: column; gap: 6px; font: 400 13px/18px var(--font-sans); color: var(--text-muted);">View name<input value="[Overdue this week]" style="box-sizing: border-box; height: 36px; padding: 0 12px; border: 1px solid var(--line-control); border-radius: var(--radius-control); background: var(--surface); color: var(--text); font: 400 14px/20px var(--font-sans);"></label><div style="display: flex; justify-content: flex-end; gap: 8px;"><x-import component-from-global-scope="Jiffi.Button">Cancel</x-import><x-import component-from-global-scope="Jiffi.Button" variant="primary">Save</x-import></div></x-import></div></div></div>
+</section>
+<section data-board-section="Sheet" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Sheet</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A panel from the right, in the shell's form like the rail, for a record or a longer edit without leaving the list.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A record</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="position: relative; box-sizing: border-box; width: 760px; height: 520px; overflow: hidden; background: var(--canvas); border: 1px solid var(--line);"><x-import component-from-global-scope="Jiffi.Sheet" style="position: absolute; top: var(--shell-inset, 0px); right: var(--shell-inset, 0px); bottom: var(--shell-inset, 0px); width: 440px;" inline="{{c4_yes}}" heading-level="{{c4_h3}}" title="[Invoice 1039]" description="Sent to [Northside Dental] on [3 October]" footer="{{c4_ui.recordFooter}}">
+<dl style="margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 12px 24px;">
+<dt style="color: var(--text-muted);">Client</dt><dd style="margin: 0; color: var(--text-strong);">[Northside Dental]</dd>
+<dt style="color: var(--text-muted);">Amount</dt><dd style="margin: 0; color: var(--text-strong); font-variant-numeric: tabular-nums;">[$2,490.50]</dd>
+<dt style="color: var(--text-muted);">Status</dt><dd style="margin: 0; color: var(--text-strong);">Overdue by 4 days</dd>
+<dt style="color: var(--text-muted);">Issued</dt><dd style="margin: 0; color: var(--text-strong);">[3 October]</dd>
+<dt style="color: var(--text-muted);">Due</dt><dd style="margin: 0; color: var(--text-strong);">[17 October]</dd>
+<dt style="color: var(--text-muted);">Reference</dt><dd style="margin: 0; color: var(--text-strong);">[INV-1042-MARCH]</dd>
+</dl>
+</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Open one from a list</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="FileText" on-click="{{c4_open1042}}">[Invoice 1042]</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="FileText" on-click="{{c4_open1043}}">[Invoice 1043]</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" icon="FileText" on-click="{{c4_open1044}}">[Invoice 1044]</x-import>
+<x-import component-from-global-scope="Jiffi.Sheet" open="{{c4_sheetOpen}}" on-close="{{c4_closeSheet}}" title="{{c4_sheetTitle}}" description="Sent to [Northside Dental] on [3 October]" footer="{{c4_ui.liveFooter}}">
+<dl style="margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 12px 24px;">
+<dt style="color: var(--text-muted);">Client</dt><dd style="margin: 0; color: var(--text-strong);">[Northside Dental]</dd>
+<dt style="color: var(--text-muted);">Amount</dt><dd style="margin: 0; color: var(--text-strong); font-variant-numeric: tabular-nums;">[$2,490.50]</dd>
+<dt style="color: var(--text-muted);">Status</dt><dd style="margin: 0; color: var(--text-strong);">Overdue by 4 days</dd>
+<dt style="color: var(--text-muted);">Issued</dt><dd style="margin: 0; color: var(--text-strong);">[3 October]</dd>
+<dt style="color: var(--text-muted);">Due</dt><dd style="margin: 0; color: var(--text-strong);">[17 October]</dd>
+<dt style="color: var(--text-muted);">Reference</dt><dd style="margin: 0; color: var(--text-strong);">[INV-1042-MARCH]</dd>
+</dl>
+<p style="margin: 24px 0 0; color: var(--text-muted); max-width: 34em;">The client opened the invoice twice and has not paid. A reminder goes out on the due date unless you send one now.</p>
+<p style="margin: 12px 0 0; color: var(--text-muted); max-width: 34em;">Payments recorded here reach the bank feed overnight.</p>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Dialog" open="{{c4_confirmOpen}}" on-close="{{c4_closeConfirm}}" width="{{c4_w400}}" title="{{c4_confirmTitle}}" description="It goes for good, with its payment history." footer="{{c4_ui.confirmFooter}}"></x-import></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":4923}}'>
+class Component extends DCLogic {
+  state = {"c0":{"menu":false,"ran":"nothing yet","newInvoice":false},"c1":{"share":false,"edit":false,"blind":false},"c2":{"chose":"nothing yet","format":"csv","confirm":false},"c4":{"sheet":null,"confirm":false}};
+  renderVals() {
+    const vals = Object.assign({"c0_groups":[{"label":"Jump to","items":[{"label":"Home","icon":"House","meta":"Page"},{"label":"Invoices","icon":"Receipt","meta":"Page"},{"label":"Payments","icon":"Wallet","meta":"Page"},{"label":"Clients","icon":"Users","meta":"Page"},{"label":"Reports","icon":"ChartColumn","meta":"Page"},{"label":"[Invoice 1042]","icon":"FileText","description":"[Northside Dental]","meta":"Invoice","keywords":["northside dental"]},{"label":"[Northside Dental]","icon":"Store","meta":"Client"}]},{"label":"Actions","items":[{"label":"New invoice","icon":"Plus","shortcut":"N","keywords":["create","bill"]},{"label":"Record a payment","icon":"CreditCard"},{"label":"Export invoices","icon":"Download"},{"label":"Invite a teammate","icon":"UserPlus"},{"label":"Turn on the dark theme","icon":"Moon"}]}],"c0_yes":true,"c0_w400":400,"c1_yes":true,"c1_h3":3,"c1_w400":400,"c1_no":false,"c1_linkItems":[{"label":"Copy link","icon":"Copy","shortcut":"C"},{"label":"Email the link","icon":"Mail"},"separator",{"label":"Turn off the link","icon":"Ban","danger":true}],"c2_w400":400,"c2_yes":true,"c2_pictureItems":[{"label":"Edit","icon":"Pencil","shortcut":"E"},{"label":"Duplicate","icon":"Copy","shortcut":"D"},{"label":"Download PDF","icon":"Download","description":"With the payment link on it"},{"label":"Mark as sent","icon":"Send","disabled":true},"separator",{"label":"Delete invoice","icon":"Trash2","danger":true}],"c3_yes":true,"c4_yes":true,"c4_h3":3,"c4_w400":400}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ menuOpen: self.state.menu,
+    ran: self.state.ran,
+    openMenu: () => self.setState({ menu: true }),
+    openByKey: () => { if (document.activeElement) document.activeElement.blur(); self.setState({ menu: true }); },
+    closeMenu: () => self.setState({ menu: false }),
+    run: (item) => self.setState({ ran: item.label, newInvoice: item.label === "New invoice" }),
+    newInvoice: self.state.newInvoice,
+    closeNewInvoice: () => self.setState({ newInvoice: false }),
+    ui: (() => {
+      // window.Jiffi. names the bundle's own global: walking window's properties reads the canvas's parent frame, which throws.
+      const A = { Button: window.Jiffi.Button };
+      const h = React.createElement;
+      return { newFooter: h(React.Fragment, null, h(A.Button, { onClick: () => self.setState({ newInvoice: false }) }, "Cancel"), h(A.Button, { variant: "primary" }, "Choose client")) };
+    })(),
+    ask: (query) => self.setState({ ran: "Asked about " + query }),
+    searchButton: { get current() { return document.getElementById("command-search-button"); } } }));
+    scoped("c1", (self) => ({ ui: (() => {
+      const A = { Button: window.Jiffi.Button };
+      const h = React.createElement;
+      const F = React.Fragment;
+      return {
+        deleteFooter: h(F, null, h(A.Button, null, "Cancel"), h(A.Button, { variant: "danger-solid" }, "Delete 3 invoices")),
+        changeFooter: h(F, null, h(A.Button, null, "Cancel"), h(A.Button, { variant: "primary" }, "Change email")),
+        discardFooter: h(F, null, h(A.Button, null, "Keep editing"), h(A.Button, { variant: "danger-solid" }, "Discard changes")),
+        shareFooter: h(A.Button, { variant: "primary", onClick: () => self.setState({ share: false }) }, "Done"),
+        editFooter: h(F, null, h(A.Button, { onClick: () => self.setState({ edit: false }) }, "Cancel"), h(A.Button, { variant: "primary", onClick: () => self.setState({ edit: false }) }, "Save reference")),
+        blindFooter: h(A.Button, { variant: "primary", onClick: () => self.setState({ blind: false }) }, "Done"),
+      };
+    })(),
+    share: self.state.share,
+    edit: self.state.edit,
+    blind: self.state.blind,
+    openShare: () => self.setState({ share: true }),
+    closeShare: () => self.setState({ share: false }),
+    openEdit: () => self.setState({ edit: true }),
+    closeEdit: () => self.setState({ edit: false }),
+    openBlind: () => { if (document.activeElement) document.activeElement.blur(); self.setState({ blind: true }); },
+    closeBlind: () => self.setState({ blind: false }),
+    returnTarget: { get current() { return document.getElementById("dialog-share-button"); } } }));
+    scoped("c2", (self) => ({ ui: (() => {
+      const A = { Button: window.Jiffi.Button };
+      const h = React.createElement;
+      return {
+        exportTrigger: h(A.Button, { iconRight: "ChevronDown" }, "Export"),
+        confirmFooter: h(React.Fragment, null, h(A.Button, { onClick: () => self.setState({ confirm: false }) }, "Cancel"), h(A.Button, { variant: "danger-solid", onClick: () => self.setState({ confirm: false }) }, "Delete invoice")),
+      };
+    })(),
+    chose: self.state.chose,
+    confirm: self.state.confirm,
+    closeConfirm: () => self.setState({ confirm: false }),
+    overflowItems: [
+      { label: "Edit", icon: "Pencil", shortcut: "E", onSelect: () => self.setState({ chose: "Edit" }) },
+      { label: "Duplicate", icon: "Copy", shortcut: "D", onSelect: () => self.setState({ chose: "Duplicate" }) },
+      { label: "Download PDF", icon: "Download", onSelect: () => self.setState({ chose: "Download PDF" }) },
+      { label: "Move to folder", icon: "Folder", onSelect: () => self.setState({ chose: "Move to folder" }) },
+      { label: "Mark as sent", icon: "Send", disabled: true, onSelect: () => self.setState({ chose: "Mark as sent" }) },
+      "separator",
+      { label: "Delete invoice", icon: "Trash2", danger: true, onSelect: () => self.setState({ chose: "Delete invoice", confirm: true }) },
+    ],
+    exportItems: [
+      { group: "Format" },
+      { label: "CSV", checked: self.state.format === "csv", onSelect: () => self.setState({ format: "csv" }) },
+      { label: "PDF", checked: self.state.format === "pdf", onSelect: () => self.setState({ format: "pdf" }) },
+      "separator",
+      { label: "Email it to me", icon: "Mail", description: "It arrives within a few minutes", onSelect: () => self.setState({ chose: "Email it to me" }) },
+    ] }));
+    scoped("c4", (self) => ({ ui: (() => {
+      const A = { Button: window.Jiffi.Button };
+      const h = React.createElement;
+      const F = React.Fragment;
+      return {
+        recordFooter: h(F, null, h(A.Button, null, "Send reminder"), h(A.Button, { variant: "primary" }, "Record payment")),
+        liveFooter: h(F, null, h(A.Button, { variant: "danger", onClick: () => self.setState({ confirm: true }) }, "Delete invoice"), h(A.Button, { variant: "primary" }, "Record payment")),
+        confirmFooter: h(F, null, h(A.Button, { onClick: () => self.setState({ confirm: false }) }, "Cancel"), h(A.Button, { variant: "danger-solid", onClick: () => self.setState({ confirm: false, sheet: null }) }, "Delete invoice")),
+      };
+    })(),
+    sheetOpen: self.state.sheet !== null,
+    sheetTitle: "[Invoice " + (self.state.sheet || "1042") + "]",
+    confirmOpen: self.state.confirm,
+    confirmTitle: "Delete [Invoice " + (self.state.sheet || "1042") + "]?",
+    open1042: () => self.setState({ sheet: "1042" }),
+    open1043: () => self.setState({ sheet: "1043" }),
+    open1044: () => self.setState({ sheet: "1044" }),
+    closeSheet: () => self.setState({ sheet: null }),
+    closeConfirm: () => self.setState({ confirm: false }) }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

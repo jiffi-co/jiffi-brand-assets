@@ -1,0 +1,673 @@
+[
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsActions1440.preview.html",
+    "label": "ComponentsActions1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 3352
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsActions1440Dark.preview.html",
+    "label": "ComponentsActions1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 3352
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsAssistant1440.preview.html",
+    "label": "ComponentsAssistant1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6652
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsAssistant1440Dark.preview.html",
+    "label": "ComponentsAssistant1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6652
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsAssistantAISteps1440.preview.html",
+    "label": "ComponentsAssistantAISteps1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6012
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsAssistantAISteps1440Dark.preview.html",
+    "label": "ComponentsAssistantAISteps1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6012
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsBrand1440.preview.html",
+    "label": "ComponentsBrand1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2530
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsBrand1440Dark.preview.html",
+    "label": "ComponentsBrand1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2530
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsCharts1440.preview.html",
+    "label": "ComponentsCharts1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7475
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsCharts1440Dark.preview.html",
+    "label": "ComponentsCharts1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7475
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsChartsLineChart1440.preview.html",
+    "label": "ComponentsChartsLineChart1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5035
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsChartsLineChart1440Dark.preview.html",
+    "label": "ComponentsChartsLineChart1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5035
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsData1440.preview.html",
+    "label": "ComponentsData1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5904
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsData1440Dark.preview.html",
+    "label": "ComponentsData1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5904
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataDataTable1440.preview.html",
+    "label": "ComponentsDataDataTable1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7494
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataDataTable1440Dark.preview.html",
+    "label": "ComponentsDataDataTable1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7494
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataList1440.preview.html",
+    "label": "ComponentsDataList1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5944
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataList1440Dark.preview.html",
+    "label": "ComponentsDataList1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5944
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataSchedule1440.preview.html",
+    "label": "ComponentsDataSchedule1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6556
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataSchedule1440Dark.preview.html",
+    "label": "ComponentsDataSchedule1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6556
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataTimeline1440.preview.html",
+    "label": "ComponentsDataTimeline1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1383
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsDataTimeline1440Dark.preview.html",
+    "label": "ComponentsDataTimeline1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1383
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFeedback1440.preview.html",
+    "label": "ComponentsFeedback1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5846
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFeedback1440Dark.preview.html",
+    "label": "ComponentsFeedback1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5846
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFeedbackNotificationCentre1440.preview.html",
+    "label": "ComponentsFeedbackNotificationCentre1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4494
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFeedbackNotificationCentre1440Dark.preview.html",
+    "label": "ComponentsFeedbackNotificationCentre1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4494
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsForms1440.preview.html",
+    "label": "ComponentsForms1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4305
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsForms1440Dark.preview.html",
+    "label": "ComponentsForms1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4305
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFoundations1440.preview.html",
+    "label": "ComponentsFoundations1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 844
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsFoundations1440Dark.preview.html",
+    "label": "ComponentsFoundations1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 844
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputs1440.preview.html",
+    "label": "ComponentsInputs1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7379
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputs1440Dark.preview.html",
+    "label": "ComponentsInputs1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7379
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputsNumberInput1440.preview.html",
+    "label": "ComponentsInputsNumberInput1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7033
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputsNumberInput1440Dark.preview.html",
+    "label": "ComponentsInputsNumberInput1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7033
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputsTimePicker1440.preview.html",
+    "label": "ComponentsInputsTimePicker1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1177
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsInputsTimePicker1440Dark.preview.html",
+    "label": "ComponentsInputsTimePicker1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1177
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigation1440.preview.html",
+    "label": "ComponentsNavigation1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6345
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigation1440Dark.preview.html",
+    "label": "ComponentsNavigation1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 6345
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigationOnboardingChecklist1440.preview.html",
+    "label": "ComponentsNavigationOnboardingChecklist1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7218
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigationOnboardingChecklist1440Dark.preview.html",
+    "label": "ComponentsNavigationOnboardingChecklist1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 7218
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigationStepper1440.preview.html",
+    "label": "ComponentsNavigationStepper1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 3472
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsNavigationStepper1440Dark.preview.html",
+    "label": "ComponentsNavigationStepper1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 3472
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsOverlays1440.preview.html",
+    "label": "ComponentsOverlays1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4923
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsOverlays1440Dark.preview.html",
+    "label": "ComponentsOverlays1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4923
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsStatus1440.preview.html",
+    "label": "ComponentsStatus1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5446
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/ComponentsStatus1440Dark.preview.html",
+    "label": "ComponentsStatus1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 5446
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsColour1440.preview.html",
+    "label": "FoundationsColour1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4700
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsColour1440Dark.preview.html",
+    "label": "FoundationsColour1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 4700
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsIcons1440.preview.html",
+    "label": "FoundationsIcons1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2814
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsIcons1440Dark.preview.html",
+    "label": "FoundationsIcons1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2814
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsShape1440.preview.html",
+    "label": "FoundationsShape1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2315
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsShape1440Dark.preview.html",
+    "label": "FoundationsShape1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 2315
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsType1440.preview.html",
+    "label": "FoundationsType1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1678
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/FoundationsType1440Dark.preview.html",
+    "label": "FoundationsType1440Dark",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 1678
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/Main.preview.html",
+    "label": "Main",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 573
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeCreate1440.preview.html",
+    "label": "OnetimeCreate1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 900
+    },
+    "fluid": true
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeCreate390.preview.html",
+    "label": "OnetimeCreate390",
+    "width": 390,
+    "height": 844,
+    "frame": {
+      "w": 390,
+      "h": 844
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeCreate820.preview.html",
+    "label": "OnetimeCreate820",
+    "width": 820,
+    "height": 1180,
+    "frame": {
+      "w": 820,
+      "h": 1180
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeStates1440.preview.html",
+    "label": "OnetimeStates1440",
+    "width": 1440,
+    "height": 900,
+    "frame": {
+      "w": 1440,
+      "h": 3058
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeStates390.preview.html",
+    "label": "OnetimeStates390",
+    "width": 3400,
+    "height": 900,
+    "frame": {
+      "w": 3400,
+      "h": 1038
+    },
+    "fluid": false
+  },
+  {
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-1/pages/OnetimeStates820.preview.html",
+    "label": "OnetimeStates820",
+    "width": 3520,
+    "height": 900,
+    "frame": {
+      "w": 3520,
+      "h": 2650
+    },
+    "fluid": false
+  }
+]

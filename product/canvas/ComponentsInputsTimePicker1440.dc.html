@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: inputs, 3 of 3</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: inputs</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 3 of 3</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="TimePicker" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">TimePicker</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A time, typed or chosen from a list, in the market's locale. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A start, a finish that counts the hours, and empty</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Start">
+<x-import component-from-global-scope="Jiffi.TimePicker" default-value="09:00" name="start"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Finish" hint="Hours are counted from the start.">
+<x-import component-from-global-scope="Jiffi.TimePicker" from="09:00" default-value="17:00" name="finish"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Reminder">
+<x-import component-from-global-scope="Jiffi.TimePicker" placeholder="9:30 am" name="reminder"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Sizes, a 30-minute step, invalid and disabled</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; width: 100%;">
+<x-import component-from-global-scope="Jiffi.Field" label="Opens">
+<x-import component-from-global-scope="Jiffi.TimePicker" size="sm" step="{{c0_thirty}}" default-value="07:30"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Booking" hint="From 10:00 am to 9:00 pm.">
+<x-import component-from-global-scope="Jiffi.TimePicker" size="lg" step="{{c0_thirty}}" min="10:00" max="21:00" default-value="18:30"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Pick-up" error="Enter a time like 9:30 am">
+<x-import component-from-global-scope="Jiffi.TimePicker" placeholder="9:30 am"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.Field" label="Cut-off" hint="Set by the delivery partner.">
+<x-import component-from-global-scope="Jiffi.TimePicker" disabled="{{c0_yes}}" default-value="15:00"></x-import>
+</x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Drawn open for a design</h3><div style="display: block;"><div style="width: 300px; height: 316px;">
+<x-import component-from-global-scope="Jiffi.Field" label="End of shift">
+<x-import component-from-global-scope="Jiffi.TimePicker" open="{{c0_yes}}" from="09:00" default-value="17:30"></x-import>
+</x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":1177}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    const vals = Object.assign({"c0_thirty":30,"c0_yes":true}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

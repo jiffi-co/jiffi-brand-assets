@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: navigation, 2 of 3</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: navigation</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 2 of 3</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="OnboardingChecklist" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">OnboardingChecklist</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">First-run tasks someone can do in any order, with their progress in words. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Two of five done</h3><div style="display: block;"><div style="max-width: 560px;"><x-import component-from-global-scope="Jiffi.OnboardingChecklist" title="Get set up" description="Finish these and you are ready to send your first invoice." tasks="{{c0_tasks}}" on-task="{{c0_openTask}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">All done, and ready to dismiss</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 560px;"><x-import component-from-global-scope="Jiffi.OnboardingChecklist" title="Get set up" description="Everything is in place. Your first invoice is a press away." tasks="{{c0_allDone}}" on-dismiss="{{c0_dismissed}}"></x-import></div>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary" icon="Plus">New invoice</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow card</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="width: 320px;"><x-import component-from-global-scope="Jiffi.OnboardingChecklist" title="Get set up" tasks="{{c0_someTasks}}"></x-import></div></div></div>
+</section>
+<section data-board-section="PageHeader" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">PageHeader</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The top of every page: breadcrumbs, the title with its status badges, a description, the actions, and Tabs underneath.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a page</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.PageHeader" style="display: block; width: 100%;" heading-level="{{c1_h2}}" title="[Northside Dental]" description="A client since [March 2023], with three sites and a service visit every month." breadcrumbs="{{c1_trail}}" meta="{{c1_ui.meta}}" actions="{{c1_ui.actions}}" primary="{{c1_ui.primary}}">
+<x-import component-from-global-scope="Jiffi.Tabs" label="Client sections" tabs="{{c1_sections}}"></x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long name on a phone</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.PageHeader" style="display: block; width: 100%;" heading-level="{{c1_h2}}" title="[Invoice 1042 for the March maintenance plan, the late fee, the travel surcharge, the second unit's filter clean and the smoke alarm we replaced on the day]" description="Sent to [Northside Dental] on [3 October]." breadcrumbs="{{c1_invoiceTrail}}" meta="{{c1_ui.overdue}}" actions="{{c1_ui.actions}}" primary="{{c1_ui.send}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On a phone in AppShell, the primary at the foot and the overflow beside the title</h3><div style="display: block;"><div data-shell="foot" class="shrink-0 overflow-hidden outline outline-line" style="width: 390px; height: 440px;"><x-import component-from-global-scope="Jiffi.AppShell" style="display: block; height: 100%;" class="h-full" main-id="main-foot" sidebar="{{c1_ui.sidebar}}" product="[Front desk]" home="#home">
+<x-import component-from-global-scope="Jiffi.PageHeader" style="display: block; width: 100%;" heading-level="{{c1_h2}}" title="[Invoice 1042]" description="Sent to [Northside Dental] on [3 October], and due a fortnight later." breadcrumbs="{{c1_invoiceTrail}}" meta="{{c1_ui.overdue}}" actions="{{c1_ui.more}}" primary="{{c1_ui.send}}"></x-import>
+</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Only a title and a description</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.PageHeader" style="display: block; width: 100%;" heading-level="{{c1_h3}}" title="Clients" description="Everyone who has booked in the last two years."></x-import></div></div>
+</section>
+<section data-board-section="PhoneTabBar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">PhoneTabBar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Three to five top-level places at the foot of a phone app. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Four places, one with work waiting on you</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTabBar" items="{{c2_four}}" value="#approvals"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Five places, with a grey count and a zero</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTabBar" label="Sections" items="{{c2_five}}" value="#today"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Before anything is current</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTabBar" label="Places" items="{{c2_four}}"></x-import></div></div></div>
+</section>
+<section data-board-section="PhoneTopBar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">PhoneTopBar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The top bar under 1024px of shell: the menu button and the lockup, or Back and the screen's title. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The menu button and the lockup</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTopBar" product="[Front desk]" home="#home" on-menu="{{c3_openMenu}}" menu-expanded="{{c3_menuOpen}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A detail screen: Back and its title, with an action</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTopBar" title="[Invoice 1042]" back="{{c3_back}}" actions="{{c3_ui.more}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A task screen: the title is a heading</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTopBar" title="[Checkout]" heading-level="{{c3_h2}}" back="{{c3_back}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A long title is cut on one line</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTopBar" title="[Invoice 1042 for the March maintenance plan and the late fee]" back="{{c3_back}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Work behind the menu that needs you</h3><div style="display: block;"><div style="width: 390px;" class="outline outline-line"><x-import component-from-global-scope="Jiffi.PhoneTopBar" product="[Front desk]" home="#home" on-menu="{{c3_openMenu}}" menu-expanded="{{c3_menuOpen}}" menu-count="{{c3_four}}"></x-import></div></div></div>
+</section>
+<section data-board-section="Sidebar" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Sidebar</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The rail: the product lockup, search or ask, the navigation groups and the signed-in person.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">The full rail</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block; width: 256px; height: 620px;" product="[Front desk]" home="#home" groups="{{c4_groups}}" footer="{{c4_footer}}" user="{{c4_user}}" on-user="{{c4_openAccount}}" on-search="{{c4_openSearch}}"></x-import>
+<p style="margin: 0; color: var(--text-muted);" data-sidebar-output="">Search opened {{c4_searches}} times. Account opened {{c4_accounts}} times.</p></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Icons only, with the labels as tooltips</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block; height: 620px;" collapsed="{{c4_yes}}" product="[Front desk]" home="#home" groups="{{c4_groups}}" footer="{{c4_footer}}" user="{{c4_user}}" on-user="{{c4_noop}}" on-search="{{c4_noop}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Without search, with the person not pressable, as tall as its contents</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><x-import component-from-global-scope="Jiffi.Sidebar" style="display: block; width: 256px;" auto-height="{{c4_yes}}" product="[Front desk]" groups="{{c4_quietGroups}}" user="{{c4_user}}"></x-import></div></div>
+</section>
+<section data-board-section="SideNav" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">SideNav</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">In-page navigation for settings and long documents.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">With the current section</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.SideNav" label="Settings sections" items="{{c5_sections}}" value="billing"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Before anything is current</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.SideNav" label="Document sections" items="{{c5_sections}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Links to other pages, with icons</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.SideNav" label="Workspace settings" items="{{c5_workspace}}" value="/settings/team"></x-import></div></div>
+</section>
+<section data-board-section="Spacer" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Spacer</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">A flexible gap inside a Toolbar that pushes what follows to the far end.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a toolbar</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Toolbar" label="[Report] controls">
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c6_n8}}">This month</x-import>
+<x-import component-from-global-scope="Jiffi.FilterChip" count="{{c6_n23}}">Last month</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Download">Export</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a button row</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ButtonGroup" label="[Invoice 1042] actions" align="end">
+<x-import component-from-global-scope="Jiffi.Button" variant="danger" icon="Archive">Archive</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.Button">Cancel</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary">Save changes</x-import>
+</x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a narrow space the row wraps, the primary under Cancel</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.ButtonGroup" label="[Invoice 1043] actions" align="end">
+<x-import component-from-global-scope="Jiffi.Button" variant="danger" icon="Archive">Archive</x-import>
+<x-import component-from-global-scope="Jiffi.Spacer"></x-import>
+<x-import component-from-global-scope="Jiffi.Button">Cancel</x-import>
+<x-import component-from-global-scope="Jiffi.Button" variant="primary">Save changes</x-import>
+</x-import></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":7218}}'>
+class Component extends DCLogic {
+  state = {"c1":{"sent":0},"c3":{"menuOpen":false},"c4":{"searches":0,"accounts":0}};
+  renderVals() {
+    const vals = Object.assign({"c0_tasks":[{"id":"details","label":"Add your business details","done":true,"href":"#details"},{"id":"team","label":"Invite your team","description":"[3] people have joined.","done":true,"href":"#team"},{"id":"bank","label":"Connect [your bank]","description":"So payments match their invoices without you.","href":"#bank"},{"id":"service","label":"Set up your first service","description":"What you sell, and what it costs."},{"id":"invoice","label":"Send yourself a test invoice","description":"See exactly what your clients will get."}],"c0_allDone":[{"id":"details","label":"Add your business details","done":true,"href":"#details"},{"id":"team","label":"Invite your team","description":"[3] people have joined.","done":true,"href":"#team"},{"id":"bank","label":"Connect [your bank]","description":"So payments match their invoices without you.","href":"#bank","done":true},{"id":"service","label":"Set up your first service","description":"What you sell, and what it costs.","done":true},{"id":"invoice","label":"Send yourself a test invoice","description":"See exactly what your clients will get.","done":true}],"c0_someTasks":[{"id":"details","label":"Add your business details","done":true,"href":"#details"},{"id":"team","label":"Invite your team","description":"[3] people have joined.","done":true,"href":"#team"},{"id":"bank","label":"Connect [your bank]","description":"So payments match their invoices without you.","href":"#bank"}],"c1_h2":2,"c1_trail":[{"label":"Clients","href":"#clients"},{"label":"[Northside Dental]"}],"c1_sections":["Overview",{"label":"Invoices","count":8},{"label":"Bookings","count":2,"attention":true},"Notes"],"c1_invoiceTrail":[{"label":"Invoices","href":"#invoices"},{"label":"[Invoice 1042]"}],"c1_h3":3,"c2_four":[{"label":"Home","href":"#home","icon":"House"},{"label":"Approvals","href":"#approvals","icon":"ClipboardCheck","count":3,"attention":true},{"label":"Bookings","href":"#bookings","icon":"Calendar"},{"label":"Clients","href":"#clients","icon":"Users"}],"c2_five":[{"label":"Today","href":"#today","icon":"CalendarCheck"},{"label":"Inbox","href":"#inbox","icon":"Inbox","count":1,"attention":true},{"label":"Invoices","href":"#invoices","icon":"Receipt","count":12},{"label":"Clients","href":"#clients","icon":"Users","count":0},{"label":"Settings","href":"#settings","icon":"Settings"}],"c3_back":{"href":"#invoices","label":"[Invoices]"},"c3_h2":2,"c3_four":4,"c4_groups":[{"items":[{"label":"Home","href":"#home","icon":"House"},{"label":"Inbox","href":"#inbox","icon":"Inbox","count":2,"attention":true}]},{"label":"Work","items":[{"label":"Approvals","href":"#approvals","icon":"ClipboardCheck","current":true,"count":3,"attention":true},{"label":"Bookings","href":"#bookings","icon":"Calendar"},{"label":"Invoices","href":"#invoices","icon":"Receipt","count":12},{"label":"Clients","href":"#clients","icon":"Users"}]},{"label":"Insights","items":[{"label":"Reports","href":"#reports","icon":"ChartColumn"}]}],"c4_footer":[{"label":"Settings","href":"#settings","icon":"Settings"},{"label":"Help","href":"#help","icon":"LifeBuoy"}],"c4_user":{"name":"[Sam Lee]","role":"Owner"},"c4_yes":true,"c4_quietGroups":[{"items":[{"label":"Home","href":"#home","icon":"House","current":true},{"label":"Bookings","href":"#bookings","icon":"Calendar"}]}],"c5_sections":["Profile","Notifications","Billing","Security","Integrations"],"c5_workspace":[{"label":"Account","href":"/settings/account","icon":"User"},{"label":"Team","href":"/settings/team","icon":"Users"},{"label":"Billing","href":"/settings/billing","icon":"CreditCard"},{"label":"Notifications","href":"/settings/notifications","icon":"Bell"}],"c6_n8":8,"c6_n23":23}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c0", (self) => ({ openTask: (id) => { window.__task = id },
+    dismissed: () => { window.__dismissed = (window.__dismissed || 0) + 1 } }));
+    scoped("c1", (self) => ({ ui: (() => {
+      const h = React.createElement;
+      return {
+        meta: h(window.Jiffi.SampleBadge, null),
+        overdue: h(window.Jiffi.Badge, { tone: "danger", icon: true }, "Overdue"),
+        actions: h(React.Fragment, null, h(window.Jiffi.Button, { icon: "Pencil" }, "Edit"), h(window.Jiffi.Button, { icon: "Download" }, "Download PDF")),
+        primary: h(window.Jiffi.Button, { variant: "primary", icon: "Plus" }, "New booking"),
+        send: h(window.Jiffi.Button, { variant: "primary", icon: "Send", onClick: () => self.setState((s) => ({ sent: s.sent + 1 })) }, "Send reminder"),
+        more: h(window.Jiffi.Menu, { label: "More actions for [Invoice 1042]", items: [{ label: "Download PDF", icon: "Download" }, { label: "Duplicate", icon: "Copy" }, "separator", { label: "Void the invoice", icon: "CircleX", danger: true }] }),
+        sidebar: h(window.Jiffi.Sidebar, { product: "[Front desk]", home: "#home", groups: [{ items: [{ label: "Clients", href: "#clients", icon: "Users" }, { label: "Invoices", href: "#invoices", icon: "Receipt", current: true }] }] }),
+      };
+    })() }));
+    scoped("c3", (self) => ({ menuOpen: self.state.menuOpen,
+    openMenu: () => self.setState((s) => ({ menuOpen: !s.menuOpen })),
+    ui: { more: React.createElement(window.Jiffi.Menu, { label: "More actions for [Invoice 1042]", items: [{ label: "Download PDF", icon: "Download" }, { label: "Duplicate", icon: "Copy" }] }) } }));
+    scoped("c4", (self) => ({ searches: self.state.searches,
+    accounts: self.state.accounts,
+    openSearch: () => self.setState((s) => ({ searches: s.searches + 1 })),
+    openAccount: () => self.setState((s) => ({ accounts: s.accounts + 1 })),
+    noop: () => undefined }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

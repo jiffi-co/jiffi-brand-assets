@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Colour</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Colour</h1>
+<p style="margin: 0; text-wrap: pretty; font-size: 16px; line-height: 24px; color: var(--text-muted); max-width: var(--measure, 30em);">Every role a screen uses, in its group, with its value in both themes and the lowest contrast the audit measured for it. 228 pairs checked, 0 below their floor.</p>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Surfaces</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--canvas); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">canvas</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F4F4F4 · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Behind everything. Panes and cards sit on it.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFFFFF · dark #181349</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Cards, panes, inputs and table bodies.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--surface-subtle); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">surface-subtle</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FBFBFB · dark #130C42</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Table heads, list panes and card footers: a step from the surface towards the canvas.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--surface-sunken); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">surface-sunken</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#EFEFEF · dark #0B0135</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Tracks, segmented-control grounds and wells inside a surface.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--surface-raised); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">surface-raised</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFFFFF · dark #1F1C53</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Menus, popovers, dialogs and sheets.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--surface-inverse); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">surface-inverse</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #D5E6FF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Tooltips and the rare inverted strip.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--scrim); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">scrim</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0f063c66 · dark #020111cc</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Behind a dialog or sheet.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Rail</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #09022E</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The navigation rail.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-text); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-text</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#E3E6FF · dark #E3E6FF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">11.79:1 on rail-selected · dark 11.1:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Navigation labels on the rail.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-text-strong); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-text-strong</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#ffffff · dark #ffffff</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">14.54:1 on rail-selected · dark 13.68:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The selected item and the product name on the rail.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-muted); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-muted</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#7D82B6 · dark #7C80B5</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.63:1 on rail-hover · dark 4.61:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Group labels and quiet counts on the rail.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-hover); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-hover</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#19144A · dark #171443</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A hovered rail item.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-selected); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-selected</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#232259 · dark #282858</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The current rail item.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#1D1A50 · dark #1D1C4B</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dividers on the rail.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-edge); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-edge</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#1D1A50 · dark same as line</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The rail's edge against the page: its own line where the rail stands well apart from the canvas, the page's hairline where the two sit close.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--rail-focus); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">rail-focus</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFF58A · dark #FFF58A</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">12.93:1 on rail-selected · dark 12.17:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The focus ring on the rail, which needs its own colour when the rail is dark.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Text and links</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--text-strong); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">text-strong</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #D5E6FF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">16.43:1 on surface-sunken · dark 9.91:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Titles and figures.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--text); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">text</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #D5E6FF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">15.59:1 on tag-grey · dark 10.7:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Body text, and text on selected rows, hovered rows and tags.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--text-muted); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">text-muted</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#494C74 · dark #A8B6DA</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">7.11:1 on surface-sunken · dark 7.11:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Supporting copy. Also the quiet text on selected rows, where text-subtle is not guaranteed.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--text-subtle); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">text-subtle</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#666988 · dark #808AB5</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.63:1 on surface-sunken · dark 4.61:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Meta, timestamps, placeholders, table heads and axis labels. The quietest text allowed.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--text-inverse); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">text-inverse</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFFFFF · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">18.89:1 on surface-inverse · dark 14.93:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Text on surface-inverse.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--link); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">link</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#676A9E · dark #A9AFE8</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.62:1 on canvas · dark 8.13:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Links in running text.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--link-hover); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">link-hover</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#56598B · dark #BCC2FC</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">5.97:1 on canvas · dark 9.98:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A hovered link.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Lines</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#E3E4EB · dark #26275A</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Hairlines between rows and around cards.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--line-strong); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">line-strong</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#C7C9D6 · dark #363A6C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Secondary-button and table edges.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--line-control); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">line-control</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#8385A2 · dark #68729E</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.13:1 on surface-sunken · dark 3.12:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Input, select and checkbox edges: 3:1 on every surface, so a field is findable without its label.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Actions and selection</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--primary); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">primary</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #599CFF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">14.9:1 on line · dark 5.02:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The one primary action per view.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--primary-hover); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">primary-hover</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#19144A · dark #76ADFF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A hovered primary action.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--primary-pressed); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">primary-pressed</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#211F56 · dark #8CBBFF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A pressed primary action.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--on-primary); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">on-primary</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#ffffff · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">15.05:1 on primary-pressed · dark 6.86:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The label on a primary action.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--brand); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">brand</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The brand colour as a fill: the brand button, the selected line, illustration.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--brand-hover); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">brand-hover</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#19144A · dark #19144A</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A hovered brand fill.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--on-brand); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">on-brand</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#ffffff · dark #ffffff</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">16.93:1 on brand-hover · dark 16.93:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The label on a brand fill.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--hover); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">hover</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0f063c0a · dark #ffffff10</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The hover wash on rows, ghost buttons, menu items and chips. Composited before it is measured.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--pressed); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">pressed</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0f063c14 · dark #ffffff1c</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The pressed wash.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--selected); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">selected</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F7F8FF · dark #20212C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Selected rows.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--selected-strong); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">selected-strong</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F0F1FF · dark #272937</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The one item open beside a list.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--selected-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">selected-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge on the open item. Always with selected-strong, never alone.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--focus); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">focus</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #6B70AE</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">16.43:1 on surface-sunken · dark 3.12:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The focus ring: an outline with an offset, 3:1 on every ground.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--highlight); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">highlight</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFF58A · dark #FFF58A</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Counts and badges that need the reader, search matches, selected text. A fill, never text.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--highlight-soft); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">highlight-soft</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F5F9FF · dark #2E3151</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quieter highlight ground.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--on-highlight); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">on-highlight</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0F063C · dark #0F063C</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">16.8:1 on highlight · dark 16.8:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Text on the highlight.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Status</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--success); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">success</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#4A7951 · dark #91C397</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.61:1 on canvas · dark 7.85:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The success word: on a card and on its own tint.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--success-surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">success-surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F4FAF5 · dark #1C251D</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The success tint behind a badge, banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--success-solid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">success-solid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#508A59 · dark #508A59</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dots and fills for success. Always with a word or an icon.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--success-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">success-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#CAE5CD · dark #2C422F</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge of a success banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--warning); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">warning</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#896934 · dark #D1AE78</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.62:1 on canvas · dark 7.62:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The warning word: on a card and on its own tint.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--warning-surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">warning-surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FCF8F1 · dark #272118</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The warning tint behind a badge, banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--warning-solid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">warning-solid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#D9B06F · dark #D9B06F</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dots and fills for warning. Always with a word or an icon.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--warning-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">warning-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#ECDABE · dark #483922</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge of a warning banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--danger); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">danger</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#9A5D56 · dark #E4A198</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.69:1 on canvas · dark 7.48:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The danger word: on a card and on its own tint.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--danger-surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">danger-surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFF6F5 · dark #2B1F1D</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The danger tint behind a badge, banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--danger-solid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">danger-solid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#AA6159 · dark #AA6159</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dots and fills for danger. Always with a word or an icon.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--danger-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">danger-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F7D2CD · dark #503330</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge of a danger banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--info); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">info</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#437299 · dark #88BAE5</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.65:1 on canvas · dark 7.72:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The info word: on a card and on its own tint.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--info-surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">info-surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F3F9FF · dark #1B232B</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The info tint behind a badge, banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--info-solid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">info-solid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#4580AF · dark #4580AF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dots and fills for info. Always with a word or an icon.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--info-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">info-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#C6E0F7 · dark #283E50</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge of a info banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--ai); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">ai</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#73669B · dark #B7AAE3</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.65:1 on canvas · dark 7.46:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">What the assistant made or suggested: on a card and on its own tint.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--ai-surface); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">ai-surface</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#F9F7FE · dark #23212B</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The ai tint behind a badge, banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--ai-solid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">ai-solid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#7666A4 · dark #7666A4</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Dots and fills for ai. Always with a word or an icon.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--ai-line); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">ai-line</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#DED7F6 · dark #3D374F</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The edge of a ai banner or alert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--on-danger); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">on-danger</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#ffffff · dark #ffffff</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.6:1 on danger-solid · dark 4.6:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The label on a destructive button.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Charts</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-1); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-1</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#4D8FF1 · dark #599CFF</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.12:1 on surface-subtle · dark 6.21:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-2); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-2</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#9C921B · dark #FFF58A</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.1:1 on surface-subtle · dark 15.21:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-3); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-3</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#D57822 · dark #E88A39</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.1:1 on surface-subtle · dark 6.62:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-4); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-4</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#AC54A1 · dark #AC54A1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.47:1 on surface-subtle · dark 3.69:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-5); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-5</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#C34F4B · dark #C34F4B</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">4.47:1 on surface-subtle · dark 3.7:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--series-6); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">series-6</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#4394DA · dark #5AABF2</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.13:1 on surface-subtle · dark 6.95:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A chart series, in fixed order. 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--chart-grid); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">chart-grid</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#EBECF1 · dark #222155</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">Chart gridlines. Decorative.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--chart-compare); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">chart-compare</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#8D90AE · dark #5E6792</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-muted);">3.12:1 on surface · dark 3.12:1</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The comparison series: grey and dashed, 3:1 on a card.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--chart-track); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">chart-track</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">same as surface-sunken · dark same as surface-sunken</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The track behind progress and meters.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Tags</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-1); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-1</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#E0ECFF · dark #1E2E47</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-2); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-2</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#EEEDD2 · dark #322F0E</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-3); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-3</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FEE6D5 · dark #412713</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-4); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-4</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FAE3F6 · dark #3D2439</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-5); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-5</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#FFE4E1 · dark #442321</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-6); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-6</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#DCEEFF · dark #183046</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A quiet category fill on the matching series hue, for places an outline does not fit (a calendar block, a board card). The Tag component itself is outlined, with the series colour as its dot, so it never looks like a status badge.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--tag-grey); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">tag-grey</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#E8E9EF · dark #232357</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">A tag with no category colour.</p>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--text-strong);">Brand values</h2>
+<p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The brand's own colours. Screens never use them directly: every surface, text and action takes a role above, which is solved for contrast in both themes.</p>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--brand-primary); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">brand-primary</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#0f063c · dark #0f063c</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The brand book's exact value. Roles alias it; interface code never uses it directly.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--brand-accent-1); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">brand-accent-1</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#599cff · dark #599cff</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The brand book's exact value. Roles alias it; interface code never uses it directly.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0;">
+<div style="height: 72px; border-radius: var(--radius-md); background: var(--brand-accent-2); border: 1px solid var(--line);"></div>
+<p style="margin: 0; text-wrap: pretty; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-strong); overflow-wrap: anywhere;">brand-accent-2</p>
+<p style="margin: 0; text-wrap: pretty; font-family: var(--font-mono); font-size: 12px; line-height: 16px; color: var(--text-muted); overflow-wrap: anywhere;">#fff58a · dark #fff58a</p>
+<p style="margin: 0; text-wrap: pretty; font-size: 12px; line-height: 16px; color: var(--text-subtle);">The brand book's exact value. Roles alias it; interface code never uses it directly.</p>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":4700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return Object.assign({ theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

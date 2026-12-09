@@ -1,0 +1,759 @@
+/*
+ * Jiffi SaaS template: globals.css for Next.js, Tailwind CSS 4 and shadcn/ui.
+ * Generated from the design system's tokens.json by tools/build-globals.mjs. Change the tokens there, then regenerate.
+ * 1. Tailwind, animations and shadcn's variants
+ * 2. Tokens: light, dark, and the ones that never change
+ * 3. shadcn/ui variables, pointed at the tokens
+ * 4. Tailwind theme: only the system's colours, radii, shadows and fonts exist
+ * 5. Type styles as type-* utilities
+ * 6. Base styles
+ * 7. Windows High Contrast (forced colours)
+ */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Dark mode follows a .dark class (next-themes) or data-theme="dark", like the design system. */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+/* Touch sizes on a touch screen of any width, in the phone layout (inside an app shell under 640px of
+   its own width), and anywhere a board says it is a phone (Root's touch). A phone board on a canvas
+   has a mouse, and drew desktop-sized controls. */
+@custom-variant pointer-coarse {
+  @media (pointer: coarse) {
+    @slot;
+  }
+  @container shell (max-width: 639.98px) {
+    @slot;
+  }
+  &:where([data-touch] *) {
+    @slot;
+  }
+}
+
+/* 2. Tokens ----------------------------------------------------------------- */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --brand-primary: #0f063c;
+  --brand-accent-1: #599cff;
+  --brand-accent-2: #fff58a;
+  --canvas: #F4F4F4;
+  --surface: #FFFFFF;
+  --surface-subtle: #FBFBFB;
+  --surface-sunken: #EFEFEF;
+  --surface-raised: #FFFFFF;
+  --surface-inverse: #0F063C;
+  --scrim: #0f063c66;
+  --rail: #0F063C;
+  --rail-text: #E3E6FF;
+  --rail-text-strong: #ffffff;
+  --rail-muted: #7D82B6;
+  --rail-hover: #19144A;
+  --rail-selected: #232259;
+  --rail-line: #1D1A50;
+  --rail-edge: #1D1A50;
+  --rail-focus: #FFF58A;
+  --text-strong: #0F063C;
+  --text: #0F063C;
+  --text-muted: #494C74;
+  --text-subtle: #666988;
+  --text-inverse: #FFFFFF;
+  --link: #676A9E;
+  --link-hover: #56598B;
+  --line: #E3E4EB;
+  --line-strong: #C7C9D6;
+  --line-control: #8385A2;
+  --primary: #0F063C;
+  --primary-hover: #19144A;
+  --primary-pressed: #211F56;
+  --on-primary: #ffffff;
+  --brand: #0F063C;
+  --brand-hover: #19144A;
+  --on-brand: #ffffff;
+  --hover: #0f063c0a;
+  --pressed: #0f063c14;
+  --selected: #F7F8FF;
+  --selected-strong: #F0F1FF;
+  --selected-line: #0F063C;
+  --focus: #0F063C;
+  --highlight: #FFF58A;
+  --highlight-soft: #F5F9FF;
+  --on-highlight: #0F063C;
+  --success: #4A7951;
+  --success-surface: #F4FAF5;
+  --success-solid: #508A59;
+  --success-line: #CAE5CD;
+  --warning: #896934;
+  --warning-surface: #FCF8F1;
+  --warning-solid: #D9B06F;
+  --warning-line: #ECDABE;
+  --danger: #9A5D56;
+  --danger-surface: #FFF6F5;
+  --danger-solid: #AA6159;
+  --danger-line: #F7D2CD;
+  --info: #437299;
+  --info-surface: #F3F9FF;
+  --info-solid: #4580AF;
+  --info-line: #C6E0F7;
+  --ai: #73669B;
+  --ai-surface: #F9F7FE;
+  --ai-solid: #7666A4;
+  --ai-line: #DED7F6;
+  --on-danger: #ffffff;
+  --series-1: #4D8FF1;
+  --series-2: #9C921B;
+  --series-3: #D57822;
+  --series-4: #AC54A1;
+  --series-5: #C34F4B;
+  --series-6: #4394DA;
+  --chart-grid: #EBECF1;
+  --chart-compare: #8D90AE;
+  --chart-track: var(--surface-sunken);
+  --tag-1: #E0ECFF;
+  --tag-2: #EEEDD2;
+  --tag-3: #FEE6D5;
+  --tag-4: #FAE3F6;
+  --tag-5: #FFE4E1;
+  --tag-6: #DCEEFF;
+  --tag-grey: #E8E9EF;
+  --shadow-xs: 0 1px 2px #17182d0f;
+  --shadow-sm: 0 1px 2px #17182d0a, 0 2px 6px #17182d0f;
+  --shadow-md: 0 1px 3px #17182d0d, 0 8px 24px #17182d14;
+  --shadow-lg: 0 4px 12px #17182d14, 0 16px 40px #17182d24;
+  --shadow-xl: 0 24px 64px #17182d33;
+  --shadow-rail: 0 1px 2px #17182d0f;
+  --rail-mark-on-light: none;
+  --rail-mark-on-dark: flex;
+}
+
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0F063C;
+  --surface: #181349;
+  --surface-subtle: #130C42;
+  --surface-sunken: #0B0135;
+  --surface-raised: #1F1C53;
+  --surface-inverse: #D5E6FF;
+  --scrim: #020111cc;
+  --rail: #09022E;
+  --rail-muted: #7C80B5;
+  --rail-hover: #171443;
+  --rail-selected: #282858;
+  --rail-line: #1D1C4B;
+  --rail-edge: var(--line);
+  --text-strong: #D5E6FF;
+  --text: #D5E6FF;
+  --text-muted: #A8B6DA;
+  --text-subtle: #808AB5;
+  --text-inverse: #0F063C;
+  --link: #A9AFE8;
+  --link-hover: #BCC2FC;
+  --line: #26275A;
+  --line-strong: #363A6C;
+  --line-control: #68729E;
+  --primary: #599CFF;
+  --primary-hover: #76ADFF;
+  --primary-pressed: #8CBBFF;
+  --on-primary: #0F063C;
+  --hover: #ffffff10;
+  --pressed: #ffffff1c;
+  --selected: #20212C;
+  --selected-strong: #272937;
+  --focus: #6B70AE;
+  --highlight-soft: #2E3151;
+  --success: #91C397;
+  --success-surface: #1C251D;
+  --success-line: #2C422F;
+  --warning: #D1AE78;
+  --warning-surface: #272118;
+  --warning-line: #483922;
+  --danger: #E4A198;
+  --danger-surface: #2B1F1D;
+  --danger-line: #503330;
+  --info: #88BAE5;
+  --info-surface: #1B232B;
+  --info-line: #283E50;
+  --ai: #B7AAE3;
+  --ai-surface: #23212B;
+  --ai-line: #3D374F;
+  --series-1: #599CFF;
+  --series-2: #FFF58A;
+  --series-3: #E88A39;
+  --series-6: #5AABF2;
+  --chart-grid: #222155;
+  --chart-compare: #5E6792;
+  --chart-track: var(--surface-sunken);
+  --tag-1: #1E2E47;
+  --tag-2: #322F0E;
+  --tag-3: #412713;
+  --tag-4: #3D2439;
+  --tag-5: #442321;
+  --tag-6: #183046;
+  --tag-grey: #232357;
+  --shadow-xs: 0 1px 2px #00000066;
+  --shadow-sm: 0 1px 3px #00000080;
+  --shadow-md: 0 8px 24px #00000080;
+  --shadow-lg: 0 16px 40px #000000a6;
+  --shadow-xl: 0 24px 64px #000000b3;
+  --shadow-rail: 0 1px 2px #00000066;
+  --rail-mark-on-light: none;
+  --rail-mark-on-dark: flex;
+}
+
+:root {
+  --space-0\.5: 2px;
+  --space-1: 4px;
+  --space-1\.5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-control: 10px;
+  --radius-md: 12px;
+  --radius-list: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 20px;
+  --radius-frame: 32px;
+  --radius-rail: 20px;
+  --radius-action: 9999px;
+  --radius-pill: 9999px;
+  --control-sm: 32px;
+  --control-md: 36px;
+  --control-lg: 44px;
+  --row-compact: 40px;
+  --row: 48px;
+  --rail-width: 240px;
+  --rail-collapsed: 72px;
+  --shell-inset: 8px;
+  --rail-outline: 1px;
+  --header-height: 64px;
+  --icon-sm: 14px;
+  --icon-md: 16px;
+  --icon-lg: 20px;
+  --content-max: 1200px;
+  --measure: 30em;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+  --z-sticky: 10;
+  --z-rail: 20;
+  --z-dropdown: 40;
+  --z-sheet: 50;
+  --z-dialog: 60;
+  --z-popover: 65;
+  --z-toast: 70;
+  --z-tooltip: 80;
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 260ms;
+  --duration-scene: 1250ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --opacity-disabled: 0.5;
+}
+
+/* 3. shadcn/ui variables. Declared on every theme scope so a nested .dark region resolves its own values. */
+:root,
+.dark,
+[data-theme="light"],
+[data-theme="dark"] {
+  --radius: var(--radius-md);
+  --background: var(--canvas);
+  --foreground: var(--text);
+  --card: var(--surface);
+  --card-foreground: var(--text);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--text);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-sunken);
+  --secondary-foreground: var(--text-strong);
+  --muted: var(--surface-sunken);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--surface-sunken);
+  --accent-foreground: var(--text-strong);
+  --destructive: var(--danger-solid);
+  --destructive-foreground: var(--on-danger);
+  --border: var(--line);
+  --input: var(--line-control);
+  --ring: var(--focus);
+  --chart-1: var(--series-1);
+  --chart-2: var(--series-2);
+  --chart-3: var(--series-3);
+  --chart-4: var(--series-4);
+  --chart-5: var(--series-5);
+  --chart-6: var(--series-6);
+  --sidebar: var(--rail);
+  --sidebar-foreground: var(--rail-text);
+  --sidebar-primary: var(--brand);
+  --sidebar-primary-foreground: var(--on-brand);
+  --sidebar-accent: var(--rail-selected);
+  --sidebar-accent-foreground: var(--rail-text-strong);
+  --sidebar-border: var(--rail-line);
+  --sidebar-ring: var(--rail-focus);
+}
+
+/* 4. Tailwind theme -------------------------------------------------------- */
+@theme inline {
+  /* Only role tokens become utilities. Brand values stay CSS variables, so nobody writes text-brand-primary. */
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-scrim: var(--scrim);
+  --color-rail: var(--rail);
+  --color-rail-text: var(--rail-text);
+  --color-rail-text-strong: var(--rail-text-strong);
+  --color-rail-muted: var(--rail-muted);
+  --color-rail-hover: var(--rail-hover);
+  --color-rail-selected: var(--rail-selected);
+  --color-rail-line: var(--rail-line);
+  --color-rail-edge: var(--rail-edge);
+  --color-rail-focus: var(--rail-focus);
+  --color-text-strong: var(--text-strong);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-text-subtle: var(--text-subtle);
+  --color-text-inverse: var(--text-inverse);
+  --color-link: var(--link);
+  --color-link-hover: var(--link-hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-control: var(--line-control);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-pressed: var(--primary-pressed);
+  --color-on-primary: var(--on-primary);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-on-brand: var(--on-brand);
+  --color-hover: var(--hover);
+  --color-pressed: var(--pressed);
+  --color-selected: var(--selected);
+  --color-selected-strong: var(--selected-strong);
+  --color-selected-line: var(--selected-line);
+  --color-focus: var(--focus);
+  --color-highlight: var(--highlight);
+  --color-highlight-soft: var(--highlight-soft);
+  --color-on-highlight: var(--on-highlight);
+  --color-success: var(--success);
+  --color-success-surface: var(--success-surface);
+  --color-success-solid: var(--success-solid);
+  --color-success-line: var(--success-line);
+  --color-warning: var(--warning);
+  --color-warning-surface: var(--warning-surface);
+  --color-warning-solid: var(--warning-solid);
+  --color-warning-line: var(--warning-line);
+  --color-danger: var(--danger);
+  --color-danger-surface: var(--danger-surface);
+  --color-danger-solid: var(--danger-solid);
+  --color-danger-line: var(--danger-line);
+  --color-info: var(--info);
+  --color-info-surface: var(--info-surface);
+  --color-info-solid: var(--info-solid);
+  --color-info-line: var(--info-line);
+  --color-ai: var(--ai);
+  --color-ai-surface: var(--ai-surface);
+  --color-ai-solid: var(--ai-solid);
+  --color-ai-line: var(--ai-line);
+  --color-on-danger: var(--on-danger);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --color-series-3: var(--series-3);
+  --color-series-4: var(--series-4);
+  --color-series-5: var(--series-5);
+  --color-series-6: var(--series-6);
+  --color-chart-grid: var(--chart-grid);
+  --color-chart-compare: var(--chart-compare);
+  --color-chart-track: var(--chart-track);
+  --color-tag-1: var(--tag-1);
+  --color-tag-2: var(--tag-2);
+  --color-tag-3: var(--tag-3);
+  --color-tag-4: var(--tag-4);
+  --color-tag-5: var(--tag-5);
+  --color-tag-6: var(--tag-6);
+  --color-tag-grey: var(--tag-grey);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-*: initial;
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-control: var(--radius-control);
+  --radius-md: var(--radius-md);
+  --radius-list: var(--radius-list);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-frame: var(--radius-frame);
+  --radius-rail: var(--radius-rail);
+  --radius-action: var(--radius-action);
+  /* Kept so components added later still have corners. Check them against the corner rules. */
+  --radius-2xl: var(--radius-xl);
+  --radius-3xl: var(--radius-xl);
+  --radius-4xl: 9999px;
+
+  --shadow-*: initial;
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --shadow-rail: var(--shadow-rail);
+
+  /* next/font sets --font-brand-sans, --font-brand-display and --font-brand-mono in app/fonts.ts. */
+  --font-sans: var(--font-brand-sans, Satoshi), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-heading: var(--font-brand-sans, Satoshi), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-display: var(--font-brand-display, Simula), Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* max-w-measure caps prose at about 70 characters. Not max-w-prose: a ch is the width of a zero. */
+  --container-measure: var(--measure);
+  /* max-w-content: reading and settings pages cap here (content-max) */
+  --container-content: var(--content-max);
+
+  --ease-standard: var(--ease-standard);
+  --ease-exit: var(--ease-exit);
+  /* Breakpoints stay Tailwind's: sm 640 (bp-phone), lg 1024 (bp-tablet), xl 1280 (bp-desktop), 2xl 1536 (bp-wide). */
+}
+
+/* 5. Type styles: use these instead of combining text-sm, font-* and leading-*. */
+@utility type-hero {
+  font-family: --theme(--font-display);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-synthesis: none;
+}
+@utility type-display {
+  font-family: --theme(--font-display);
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  font-synthesis: none;
+}
+@utility type-title {
+  font-family: --theme(--font-display);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-synthesis: none;
+}
+@utility type-heading-lg {
+  font-family: --theme(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+@utility type-heading {
+  font-family: --theme(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+@utility type-heading-sm {
+  font-family: --theme(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-kpi {
+  font-family: --theme(--font-sans);
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+@utility type-kpi-sm {
+  font-family: --theme(--font-sans);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+@utility type-body-lg {
+  font-family: --theme(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+@utility type-body {
+  font-family: --theme(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-label {
+  font-family: --theme(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-meta {
+  font-family: --theme(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-caption {
+  font-family: --theme(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-eyebrow {
+  font-family: --theme(--font-sans);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  &:where([data-reading], [data-reading] *) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@utility type-code {
+  font-family: --theme(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+/* A surface in the rail's colour away from the rail (a phone's top bar, a dark header on a board): the
+   roles a control reads become the rail's, so a ghost button, its hover and its focus read on it. On a
+   dark rail a ghost icon button drew the page's ink at 1.6:1. */
+@utility on-rail {
+  --text-strong: var(--rail-text-strong);
+  --text: var(--rail-text);
+  --text-muted: var(--rail-muted);
+  --hover: var(--rail-hover);
+  --pressed: var(--rail-selected);
+  --focus: var(--rail-focus);
+  --line: var(--rail-line);
+}
+
+/* Loading states: under a second, people see nothing; after that the skeleton fades in. */
+@utility appear-late {
+  animation: appear-late 150ms var(--ease-standard) 800ms both;
+}
+@keyframes appear-late {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 6. Base ----------------------------------------------------------------- */
+@layer base {
+  * {
+    @apply border-border;
+    /* The resting outline colour is the focus colour where the element sits, so a ring that fades in
+       with transition-colors starts in its own colour: --ring is computed at the root, and on a rail
+       with its own focus colour the ring flashed the page's colour first. */
+    outline-color: var(--focus);
+  }
+  html {
+    @apply font-sans;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-background text-foreground type-body;
+  }
+  /* No word left alone on the last line of a paragraph, and no heading broken into one long line and one
+     short one. A component that sets its own wrap keeps it. */
+  p, li, dd, dt, figcaption, blockquote, label {
+    text-wrap: pretty;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+  /* The focus ring is an outline with an offset: it follows the radius and survives forced colours,
+     where a box-shadow ring disappears. An ancestor that clips its overflow clips it like any ring,
+     so inside a scroll container inset it with a negative offset. */
+  :focus-visible {
+    outline: var(--focus-width) solid var(--focus);
+    outline-offset: var(--focus-offset);
+  }
+  ::selection {
+    background: var(--highlight);
+    color: var(--on-highlight);
+  }
+  /* Tailwind 4 leaves buttons on the default cursor. Anything you can press shows the hand. */
+  button:not(:disabled), [role="button"]:not([aria-disabled="true"]), [role="tab"], [role="switch"], [role="checkbox"], [role="menuitem"], [role="option"], summary, label[for] {
+    cursor: pointer;
+  }
+  :disabled, [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+  [aria-busy="true"] {
+    cursor: progress;
+  }
+  /* Reduced motion keeps the state change (fades) and drops the movement: tw-animate-css slides and zooms through these variables. */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      --tw-enter-translate-x: 0 !important;
+      --tw-enter-translate-y: 0 !important;
+      --tw-enter-scale: 1 !important;
+      --tw-enter-rotate: 0 !important;
+      --tw-exit-translate-x: 0 !important;
+      --tw-exit-translate-y: 0 !important;
+      --tw-exit-scale: 1 !important;
+      --tw-exit-rotate: 0 !important;
+      scroll-behavior: auto !important;
+    }
+    .animate-pulse, [data-slot="skeleton"] {
+      animation: none !important;
+    }
+    /* A spinner that stopped would look like a hang, so it slows right down instead. */
+    .animate-spin {
+      animation-duration: 2.4s !important;
+    }
+    [data-slot="button"]:active {
+      translate: none !important;
+    }
+  }
+}
+
+/* 7. Windows High Contrast ------------------------------------------------- */
+/* Forced colours remove background tints, so the states that were only a tint become outlines and system colours.
+   Unlayered on purpose: it wins over every utility, whatever a component sets. */
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid CanvasText;
+    outline-offset: 2px;
+  }
+  /* the current or chosen thing: the page in the rail, the open tab, a selected row, the menu or list option in hand */
+  [data-slot="sidebar-menu-button"][data-active="true"],
+  [data-slot="tabs-trigger"][data-state="active"],
+  [data-slot="table-row"][data-state="selected"],
+  [data-slot="filter-chip"][aria-pressed="true"],
+  [data-slot="section-nav-link"][aria-current="true"],
+  [data-slot="dropdown-menu-item"]:focus,
+  [data-slot="dropdown-menu-checkbox-item"]:focus,
+  [data-slot="dropdown-menu-radio-item"]:focus,
+  [data-slot="dropdown-menu-sub-trigger"]:focus,
+  [data-slot="select-item"]:focus,
+  [data-slot="command-item"][data-selected="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  /* focus on something that is also current: a double line, so both still read */
+  [data-slot="sidebar-menu-button"][data-active="true"]:focus-visible,
+  [data-slot="tabs-trigger"][data-state="active"]:focus-visible,
+  [data-slot="filter-chip"][aria-pressed="true"]:focus-visible,
+  [data-slot="section-nav-link"][aria-current="true"]:focus-visible {
+    outline: 3px double CanvasText;
+    outline-offset: 1px;
+  }
+  /* line tabs scroll sideways, which would clip an outline drawn outside them */
+  [data-slot="tabs-list"][data-variant="line"] [data-slot="tabs-trigger"]:focus-visible {
+    outline-offset: -3px;
+  }
+  [data-slot="tabs-trigger"][data-state="active"]::after,
+  [data-slot="progress-indicator"] {
+    forced-color-adjust: none;
+    background: Highlight;
+  }
+  [data-slot="progress"] {
+    border: 1px solid CanvasText;
+  }
+  [data-slot="switch"] {
+    border-color: ButtonText;
+  }
+  [data-slot="switch-thumb"] {
+    forced-color-adjust: none;
+    background: ButtonText;
+  }
+  [data-slot="switch"][data-state="checked"] {
+    forced-color-adjust: none;
+    background: Highlight;
+    border-color: Highlight;
+  }
+  [data-slot="switch"][data-state="checked"] [data-slot="switch-thumb"] {
+    background: HighlightText;
+  }
+  /* "needs you" counts and badges keep their meaning as a marked area */
+  .bg-highlight {
+    forced-color-adjust: none;
+    background: Mark;
+    color: MarkText;
+  }
+  [data-slot="badge-dot"] {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+}

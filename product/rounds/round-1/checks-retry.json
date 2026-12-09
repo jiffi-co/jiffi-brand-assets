@@ -1,0 +1,48 @@
+{
+  "passed": 33,
+  "failed": [
+    {
+      "check": "Dialog: Escape closes a menu inside the dialog first, then the dialog: nothing swallows the second Escape",
+      "reason": "locator.evaluate: Timeout 30000ms exceeded."
+    },
+    {
+      "check": "Menu: An action that opens a confirmation hands focus back to the trigger when the confirmation closes",
+      "reason": "focus moved into the confirmation"
+    }
+  ],
+  "passedChecks": [
+    "Dialog: Focus moves into the dialog, and Tab and Shift Tab wrap inside it",
+    "Dialog: Focus returns to the button that opened it",
+    "Dialog: Focus goes to the return target when nothing had focus as it opened",
+    "Dialog: A click on the scrim closes it, unless a form inside has changes",
+    "Dialog: On a phone it rises from the bottom, full width, buttons stacked in reading order clear of the safe area",
+    "Dialog: The scrim has no backdrop blur (round 4)",
+    "Dialog: The open dialog takes the theme of the page it opened from",
+    "Dialog: The open dialog takes the theme of the page it opened from (dark)",
+    "Dialog: Escape closes it at once, and focus is on the opener the moment it closes",
+    "Dialog: A dialog drawn inline for a design takes no Escape and adds no tab stop",
+    "Dialog: Switching the page's theme while it is open switches the dialog too",
+    "Dialog: The close button is 32px, 40px on a touch screen",
+    "Dialog: On a touch screen the close button and the footer buttons are 40px at least",
+    "Dialog: headingLevel sets the title's level",
+    "Menu: From the keyboard it opens on the first action, and Up, Down, Home and End move, skipping a disabled one",
+    "Menu: Typing a letter moves to the action that starts with it",
+    "Menu: A single-key shortcut runs its action while the menu is open, then the menu closes and focus returns to the trigger",
+    "Menu: With single-key shortcuts turned off in Root, a key only moves to the action that starts with it",
+    "Menu: Enter chooses the action in hand; Escape closes it and returns focus to the trigger",
+    "Menu: Tab in an open menu keeps focus in the menu, never the top of the page (round 2)",
+    "Menu: The action in hand takes the hover tint and a control edge, with a 2px ring inside it from the keyboard (round 3)",
+    "Menu: Actions are 36px tall",
+    "Menu: Actions are 44px tall on a touch screen, and the keys hide",
+    "Menu: A destructive action is in danger text, and a disabled one stays visible",
+    "Menu: A disabled action does nothing when pressed",
+    "Menu: It opens in a portal, outside its example, and flips to stay on screen",
+    "Menu: The open menu takes the theme of its trigger",
+    "Menu: The open menu takes the theme of its trigger (dark)",
+    "Menu: Opened from a dark region of a light page, the menu copies the region's theme",
+    "Menu: In forced colours the action in hand stays outlined",
+    "Menu: inline and open draw still pictures: no live layer takes Escape, and no hidden tab stop appears",
+    "Menu: Escape closes it at once, and focus is on the trigger the moment it closes",
+    "Menu: A checked action shows its check, and choosing another moves it"
+  ]
+}

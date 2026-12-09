@@ -1,0 +1,1324 @@
+{
+  "round": 2,
+  "at": "2026-12-09T10:51:37.802Z",
+  "versions": {
+    "impeccable skill": null,
+    "ui-ux-pro-max": "2.15.0",
+    "brandi": "1.23.0",
+    "node": "v22.23.4",
+    "chrome": "Google Chrome 158.0.8127.108",
+    "detector": {
+      "path": "/Users/joseph/.impeccable/bin/0.1.36/impeccable",
+      "version": "0.1.36+engine"
+    },
+    "playwright": "1.64.1",
+    "axe-core": "4.14.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react on the canvas": "18.3.1",
+    "tailwindcss": "4.3.3",
+    "radix-ui": "1.8.1",
+    "shadcn": "4.23.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  },
+  "widths": [
+    1440,
+    820,
+    390
+  ],
+  "tokens": {
+    "summary": "colour tokens 82 | pairs checked 228 | fails 0",
+    "fails": 0,
+    "pairs": 228
+  },
+  "shape": {
+    "kitDefaults": [
+      {
+        "choice": "radius-xs",
+        "value": "3px",
+        "how": "from the brand's scale, its xs step (3px)"
+      },
+      {
+        "choice": "radius-sm",
+        "value": "5px",
+        "how": "from the brand's scale, its sm step (5px)"
+      },
+      {
+        "choice": "radius-list",
+        "value": "12px",
+        "how": "the control radius plus the list's 4px padding, held to the card radius"
+      },
+      {
+        "choice": "radius-xl",
+        "value": "20px",
+        "how": "from the brand's scale, its 2xl step (21px), held to the pane radius (20px)"
+      }
+    ]
+  },
+  "drift": {
+    "differences": [],
+    "unchecked": [
+      "Screens on the canvas against the pattern definitions, and against the brand's own product once one is built from the starter (its example routes are the kit's worked example): compare them by eye, page by page, and record the result."
+    ]
+  },
+  "detector": {
+    "pages": 385,
+    "findings": [
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r10\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r52\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r10\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "AppShell",
+        "kind": "component",
+        "width": 1488,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r52\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r0\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r4\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:re\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r0\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r4\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavGroup",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:re\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavItem",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavItem",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavItem",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "NavItem",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:rs\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r1p\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:rs\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Sidebar",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r1p\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "WorkspaceSwitcher",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "WorkspaceSwitcher",
+        "kind": "component",
+        "width": 960,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "WorkspaceSwitcher",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "WorkspaceSwitcher",
+        "kind": "component",
+        "width": 960,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:re\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 2.99894px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5a\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5m\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5q\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r64\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6l\\:-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6v\\:-list > li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:re\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 2.99894px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5a\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5m\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5q\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r64\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6l\\:-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6v\\:-list > li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:re\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 2.99894px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5a\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5m\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r5q\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r64\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6l\\:-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigation1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r6v\\:-list > li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r1u\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r2r\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r1u\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r2r\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r18\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r1u\\:-list > li.flex.min-w-0:nth-of-type(1) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationOnboardingChecklist1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#\\:r2r\\:-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "ComponentsNavigationStepper1440Dark",
+        "kind": "board",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(2) > span.inline-flex.max-w-full > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "OnetimeStates1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(5) > div:nth-of-type(2) > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "div:nth-of-type(3) > div > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates1440",
+        "kind": "board",
+        "width": 1440,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(8) > div:nth-of-type(2) > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates390",
+        "kind": "board",
+        "width": 3400,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates390",
+        "kind": "board",
+        "width": 3400,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates390",
+        "kind": "board",
+        "width": 3400,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates390",
+        "kind": "board",
+        "width": 3400,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "div:nth-of-type(3) > div > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates390",
+        "kind": "board",
+        "width": 3400,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates820",
+        "kind": "board",
+        "width": 3520,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates820",
+        "kind": "board",
+        "width": 3520,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates820",
+        "kind": "board",
+        "width": 3520,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates820",
+        "kind": "board",
+        "width": 3520,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "div:nth-of-type(3) > div > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "OnetimeStates820",
+        "kind": "board",
+        "width": 3520,
+        "theme": "light",
+        "rule": "nested-cards",
+        "severity": "warning",
+        "selector": "section:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div.group\\/card.flex > div.flex.flex-col > div > div:nth-of-type(3) > div.\\@container.rounded-md",
+        "snippet": "Card inside card"
+      },
+      {
+        "page": "Home",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Home",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs, filtered",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs, filtered",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs, no results",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Jobs, no results",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, quote",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, quote",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, activity",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, activity",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, not quoted",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, not quoted",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, no longer exists",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, no longer exists",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, could not load",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Job, could not load",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_aqiumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Invoices, source down",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(3) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Invoices, source down",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "li.flex.min-w-0:nth-of-type(3) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Settings",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_12iumdb_-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Settings",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_12iumdb_-list > li.flex.min-w-0:nth-of-type(1) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Help",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_12iumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Help",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_12iumdb_-list > li.flex.min-w-0:nth-of-type(2) > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Kit",
+        "kind": "route",
+        "width": 1440,
+        "theme": "light",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_iqiumdb_-list > li.flex.min-w-0 > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      },
+      {
+        "page": "Kit",
+        "kind": "route",
+        "width": 1440,
+        "theme": "dark",
+        "rule": "side-tab",
+        "severity": "warning",
+        "selector": "#_R_iqiumdb_-list > li.flex.min-w-0 > a.group\\/nav-item.relative",
+        "snippet": "a.group/nav-item.relative.flex.min-h-9.w-full.min-w-0.items-center.gap-2.5.rounded-control.px-3.py-1.5.type-label.transition-colors.duration-(--duration-fast).hover:text-rail-text-strong.[--focus:var(--rail-focus)].focus-visible:outline-rail-focus.focus-visible:outline-offset-[-2px].pointer-coarse:min-h-11.bg-rail-selected.text-rail-text-strong.shadow-[inset_0_0_0_1px_var(--rail-line)].hover:bg-rail-selected.before:absolute.before:inset-y-2.before:left-0.before:w-[3px].before:rounded-full.before:bg-rail-text-strong.@max-[160px]/rail:size-10.@max-[160px]/rail:min-h-10.@max-[160px]/rail:justify-center.@max-[160px]/rail:p-0.@max-[160px]/rail:pointer-coarse:size-11::before — absolute 3px pseudo-element stripe (left)"
+      }
+    ],
+    "errors": [],
+    "skipped": null,
+    "unscanned": [],
+    "notFound": [
+      {
+        "page": "Page not found",
+        "width": 1440,
+        "theme": "light"
+      },
+      {
+        "page": "Page not found",
+        "width": 1440,
+        "theme": "dark"
+      },
+      {
+        "page": "Page not found",
+        "width": 820,
+        "theme": "light"
+      },
+      {
+        "page": "Page not found",
+        "width": 820,
+        "theme": "dark"
+      },
+      {
+        "page": "Page not found",
+        "width": 390,
+        "theme": "light"
+      },
+      {
+        "page": "Page not found",
+        "width": 390,
+        "theme": "dark"
+      }
+    ]
+  },
+  "axe": {
+    "pages": 385,
+    "violations": 0,
+    "errors": 0,
+    "skipped": {
+      "kinds": [
+        "component",
+        "board"
+      ],
+      "rules": [
+        "landmark-no-duplicate-main",
+        "landmark-main-is-top-level",
+        "landmark-unique"
+      ]
+    },
+    "results": [],
+    "retried": 0,
+    "retriedRoutes": []
+  },
+  "reflow": {
+    "width": 320,
+    "pages": 16,
+    "overflow": [],
+    "errors": []
+  },
+  "checks": {
+    "passed": 1096,
+    "failed": [
+      {
+        "check": "Dialog: Escape closes a menu inside the dialog first, then the dialog: nothing swallows the second Escape",
+        "reason": "locator.evaluate: Timeout 30000ms exceeded."
+      },
+      {
+        "check": "Menu: An action that opens a confirmation hands focus back to the trigger when the confirmation closes",
+        "reason": "focus moved into the confirmation"
+      }
+    ],
+    "retried": []
+  },
+  "runtime": {
+    "skipped": "no canvas runtime at product/.cache/dc-runtime.js: read artifact-type/dc-runtime.js from any Design canvas and save it there (06-canvas.md)"
+  },
+  "sizes": {
+    "boards": 61,
+    "off": [],
+    "clipped": [],
+    "unfilled": [],
+    "errors": [],
+    "heights": {
+      "ComponentsActions1440": 3352,
+      "ComponentsActions1440Dark": 3352,
+      "ComponentsAssistant1440": 6652,
+      "ComponentsAssistant1440Dark": 6652,
+      "ComponentsAssistantAISteps1440": 6012,
+      "ComponentsAssistantAISteps1440Dark": 6012,
+      "ComponentsBrand1440": 2530,
+      "ComponentsBrand1440Dark": 2530,
+      "ComponentsCharts1440": 7475,
+      "ComponentsCharts1440Dark": 7475,
+      "ComponentsChartsLineChart1440": 5035,
+      "ComponentsChartsLineChart1440Dark": 5035,
+      "ComponentsData1440": 5904,
+      "ComponentsData1440Dark": 5904,
+      "ComponentsDataDataTable1440": 7494,
+      "ComponentsDataDataTable1440Dark": 7494,
+      "ComponentsDataList1440": 5944,
+      "ComponentsDataList1440Dark": 5944,
+      "ComponentsDataSchedule1440": 6556,
+      "ComponentsDataSchedule1440Dark": 6556,
+      "ComponentsDataTimeline1440": 1383,
+      "ComponentsDataTimeline1440Dark": 1383,
+      "ComponentsFeedback1440": 5846,
+      "ComponentsFeedback1440Dark": 5846,
+      "ComponentsFeedbackNotificationCentre1440": 4494,
+      "ComponentsFeedbackNotificationCentre1440Dark": 4494,
+      "ComponentsForms1440": 4305,
+      "ComponentsForms1440Dark": 4305,
+      "ComponentsFoundations1440": 844,
+      "ComponentsFoundations1440Dark": 844,
+      "ComponentsInputs1440": 7379,
+      "ComponentsInputs1440Dark": 7379,
+      "ComponentsInputsNumberInput1440": 7033,
+      "ComponentsInputsNumberInput1440Dark": 7033,
+      "ComponentsInputsTimePicker1440": 1177,
+      "ComponentsInputsTimePicker1440Dark": 1177,
+      "ComponentsNavigation1440": 6345,
+      "ComponentsNavigation1440Dark": 6345,
+      "ComponentsNavigationOnboardingChecklist1440": 7218,
+      "ComponentsNavigationOnboardingChecklist1440Dark": 7218,
+      "ComponentsNavigationStepper1440": 3472,
+      "ComponentsNavigationStepper1440Dark": 3472,
+      "ComponentsOverlays1440": 4923,
+      "ComponentsOverlays1440Dark": 4923,
+      "ComponentsStatus1440": 5446,
+      "ComponentsStatus1440Dark": 5446,
+      "FoundationsColour1440": 4700,
+      "FoundationsColour1440Dark": 4700,
+      "FoundationsIcons1440": 2814,
+      "FoundationsIcons1440Dark": 2814,
+      "FoundationsShape1440": 2315,
+      "FoundationsShape1440Dark": 2315,
+      "FoundationsType1440": 1678,
+      "FoundationsType1440Dark": 1678,
+      "Main": 573,
+      "OnetimeCreate1440": 900,
+      "OnetimeCreate390": 853,
+      "OnetimeCreate820": 1180,
+      "OnetimeStates1440": 6288,
+      "OnetimeStates390": 3659,
+      "OnetimeStates820": 6606
+    }
+  },
+  "coverage": {
+    "covered": true,
+    "surfaces": [
+      {
+        "name": "onetime",
+        "prefix": "Onetime",
+        "widths": [
+          1440,
+          820,
+          390
+        ],
+        "modules": [],
+        "boards": 6,
+        "missing": [],
+        "options": [],
+        "reused": [],
+        "states": {
+          "boards": [
+            "OnetimeStates1440",
+            "OnetimeStates390",
+            "OnetimeStates820"
+          ]
+        },
+        "core": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>BarChart</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">BarChart</h1>
+<section data-example="single" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One series, in a figure</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue by month" summary="Revenue has grown every month since February, to [$18,240] in June.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{revenue}}" format="currency" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="stacked" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Stacked, named beside the last bar</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Bookings by channel" summary="Online bookings now make up more than half of all bookings.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{channels}}" series="{{channelSeries}}" stacked="{{yes}}" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="grouped" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Grouped, with a target and a missing month</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Jobs completed" summary="[Northside] has beaten its target since March. April's figures for [Harbour] are missing.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{jobs}}" series="{{jobSeries}}" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="zero" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A real zero, and a missing week</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Call-backs per week" summary="No call-backs in week 3. Week 5 has no data: the job system was offline.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{callbacks}}" height="{{h200}}" label-heading="Week"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="negative" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Negative values</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Net cash flow" summary="Cash flow turned negative in March and April, then recovered.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{cash}}" format="currency" label-heading="Month"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="narrow" style="display: flex; flex-direction: column; gap: 12px; width: 340px;">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow container</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Daily bookings" summary="Bookings peak on Saturdays.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{daily}}" height="{{h200}}" label-heading="Day"></x-import>
+</x-import>
+</div>
+</section>
+<section data-example="bare" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">On its own, with a title and a summary</h2>
+<div style="display: block;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px;">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{quotes}}" title="Quotes sent per month" summary="Quotes have held steady at about [40] a month." height="{{h200}}" label-heading="Month"></x-import>
+</div>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, empty and error</h2>
+<div style="display: block;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue by month" summary="Revenue, January to June.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{revenue}}" state="loading" height="{{h160}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue by month" summary="Revenue, January to June.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{none}}" height="{{h160}}" empty="No invoices in this period."></x-import>
+</x-import>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Revenue by month" summary="Revenue, January to June.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{revenue}}" state="error" height="{{h160}}" error="[Accounting system] is not responding." on-retry="{{retry}}"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+<section data-example="arrival" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">An error that arrives while you are here</h2>
+<div style="display: block;">
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<div><x-import component-from-global-scope="Jiffi.Button" on-click="{{nextPhase}}">Change state</x-import></div>
+<x-import component-from-global-scope="Jiffi.ChartFigure" title="Quotes sent per month" summary="Quotes, January to June.">
+<x-import component-from-global-scope="Jiffi.BarChart" data="{{quotes}}" state="{{livePhase}}" height="{{h160}}" error="[Quoting system] stopped responding." on-retry="{{retry}}"></x-import>
+</x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":3560}}'>
+class Component extends DCLogic {
+  state = {"phase":0};
+  renderVals() {
+    return Object.assign({"revenue":[{"label":"Jan","value":12400.5},{"label":"Feb","value":9800},{"label":"Mar","value":13150},{"label":"Apr","value":14920.25},{"label":"May","value":16310},{"label":"Jun","value":18240}],"yes":true,"channels":[{"label":"Jan","values":{"online":120,"phone":96,"walkin":40}},{"label":"Feb","values":{"online":132,"phone":90,"walkin":38}},{"label":"Mar","values":{"online":150,"phone":94,"walkin":45}},{"label":"Apr","values":{"online":171,"phone":88,"walkin":41}},{"label":"May","values":{"online":188,"phone":85,"walkin":39}},{"label":"Jun","values":{"online":205,"phone":80,"walkin":36}}],"channelSeries":[{"key":"online","label":"Online"},{"key":"phone","label":"Phone"},{"key":"walkin","label":"Walk-in"}],"jobs":[{"label":"Jan","values":{"north":42,"harbour":35,"target":45}},{"label":"Feb","values":{"north":38,"harbour":33,"target":45}},{"label":"Mar","values":{"north":51,"harbour":40,"target":50}},{"label":"Apr","values":{"north":47,"harbour":null,"target":50}},{"label":"May","values":{"north":58,"harbour":44,"target":55}},{"label":"Jun","values":{"north":61,"harbour":49,"target":55}}],"jobSeries":[{"key":"north","label":"[Northside]"},{"key":"harbour","label":"[Harbour]"},{"key":"target","label":"Target","compare":true}],"h200":200,"callbacks":[{"label":"W1","value":3},{"label":"W2","value":2},{"label":"W3","value":0},{"label":"W4","value":4},{"label":"W5","value":null},{"label":"W6","value":1},{"label":"W7","value":2},{"label":"W8","value":3}],"cash":[{"label":"Jan","value":4200},{"label":"Feb","value":2600},{"label":"Mar","value":-1800},{"label":"Apr","value":-3150.75},{"label":"May","value":1900},{"label":"Jun","value":5400}],"daily":[{"label":"1 Oct","value":18},{"label":"2 Oct","value":22},{"label":"3 Oct","value":25},{"label":"4 Oct","value":21},{"label":"5 Oct","value":30},{"label":"6 Oct","value":44},{"label":"7 Oct","value":12},{"label":"8 Oct","value":19},{"label":"9 Oct","value":23},{"label":"10 Oct","value":27},{"label":"11 Oct","value":24},{"label":"12 Oct","value":33},{"label":"13 Oct","value":47},{"label":"14 Oct","value":14}],"quotes":[{"label":"Jan","value":41},{"label":"Feb","value":38},{"label":"Mar","value":44},{"label":"Apr","value":40},{"label":"May","value":39},{"label":"Jun","value":42}],"h160":160,"none":[]}, { theme: this.props.dark ? "dark" : "light" }, (() => { const self = this; return { retry: () => {}, nextPhase: () => self.setState({ phase: self.state.phase + 1 }), livePhase: ["error", "ready", "error"][Math.min(self.state.phase, 2)] }; })());
+  }
+}
+</script>
+</body>
+</html>

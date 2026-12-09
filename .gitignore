@@ -12,3 +12,7 @@ brand/.publish/
 product/starter/.next/
 product/rounds/**/screens/
 .DS_Store
+product/.cache/
+product/rounds/*/pages/
+product/rounds/*/*/shots/
+product/rounds/*/axe-pages.json

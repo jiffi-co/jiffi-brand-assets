@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Components: data, 1 of 5</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  generated from the resolved system by brandi product boards. Change the tokens or the definitions, then run brandi product boards again.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 1440px; padding: 56px; display: flex; flex-direction: column; gap: 40px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<header style="display: flex; flex-direction: column; gap: 8px;"><h1 style="margin: 0; font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 400; color: var(--text-strong);">Components: data</h1><p style="margin: 0; font-size: 16px; line-height: 24px; color: var(--text-muted);">Part 1 of 5</p></header>
+<p data-board-note="specimens" style="margin: 0; max-width: var(--measure, 30em); text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted);">The kit's specimens, in its own sample copy: a trades business, every name and figure in brackets. They show what each component does and how it behaves. This product's own boards carry its words.</p>
+<section data-board-section="Board" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Board</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Records in columns by stage, for work that moves through steps. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Jobs by stage</h3><div style="display: block;"><x-import component-from-global-scope="Jiffi.Board" label="Jobs by stage" columns="{{c0_columns}}" cards="{{c0_cards}}" noun="{{c0_jobNoun}}"></x-import></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 640px of its own width, one column at a time</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="width: 360px;"><x-import component-from-global-scope="Jiffi.Board" label="Jobs by stage, narrow" columns="{{c0_columns}}" cards="{{c0_cards}}" noun="{{c0_jobNoun}}"></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, and an error that keeps the last good copy</h3><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;"><div style="width: 100%;"><x-import component-from-global-scope="Jiffi.Board" label="Jobs by stage, loading" columns="{{c0_threeColumns}}" cards="{{c0_none}}" loading="{{c0_yes}}"></x-import></div>
+<div style="width: 100%;"><x-import component-from-global-scope="Jiffi.Board" label="Jobs by stage, stale" columns="{{c0_threeColumns}}" cards="{{c0_someCards}}" error="{{c0_boardError}}"></x-import></div></div></div>
+</section>
+<section data-board-section="Card" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Card</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">The container on the canvas: a title, an optional description and actions, a body and a footer.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Title, description, actions and footer</h3><div style="display: block;"><div class="max-w-lg"><x-import component-from-global-scope="Jiffi.Card" title="June pay run" description="Approved by [Sam Lee] on [3 June]." actions="{{c1_els.exportAction}}" footer="Synced with [the payroll system] 2 hours ago"><p class="max-w-measure type-body text-text">[14] payslips are ready to send. Staff get theirs by email the moment you send them.</p></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A link that covers the card</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="w-80"><x-import component-from-global-scope="Jiffi.Card" title="Timesheets" icon="Clock" href="#" interactive="{{c1_yes}}" actions="{{c1_els.menuAction}}"><p class="max-w-measure type-body text-text">[6] need your approval before Friday.</p></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A linked card with its chevron</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="w-80"><x-import component-from-global-scope="Jiffi.Card" title="[Northside] team" href="#team" chevron="{{c1_yes}}" interactive="{{c1_yes}}"><p class="max-w-measure type-body text-text">[12] people, [3] on leave this week.</p></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Selected and flat</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-stretch gap-3">
+<div class="w-72"><x-import component-from-global-scope="Jiffi.Card" class="h-full" title="Monthly plan" selected="{{c1_yes}}"><p class="max-w-measure type-body text-text">Your current plan. [$49] a month, billed on the 1st.</p></x-import></div>
+<div class="w-72"><x-import component-from-global-scope="Jiffi.Card" class="h-full" title="Yearly plan" flat="{{c1_yes}}"><p class="max-w-measure type-body text-text">[$490] a year, two months free.</p></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Flush, for a list</h3><div style="display: block;"><div class="max-w-lg"><x-import component-from-global-scope="Jiffi.Card" title="Unpaid invoices" description="Oldest first." flush="{{c1_yes}}"><ul class="flex flex-col">
+<li class="flex items-center justify-between gap-4 border-t border-line px-6 py-3"><span class="type-body text-text">[Harbour Physio]</span><span class="type-body text-text-muted tabular-nums">[$4,280.00]</span></li>
+<li class="flex items-center justify-between gap-4 border-t border-line px-6 py-3"><span class="type-body text-text">[Northside Vets]</span><span class="type-body text-text-muted tabular-nums">[$1,960.50]</span></li>
+<li class="flex items-center justify-between gap-4 border-t border-line px-6 py-3"><span class="type-body text-text">[Coastal Dental]</span><span class="type-body text-text-muted tabular-nums">[$812.00]</span></li>
+</ul></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Heading levels</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-start gap-3">
+<div class="w-60"><x-import component-from-global-scope="Jiffi.Card" title="Level two"><p class="max-w-measure type-body text-text">The default, under the page title.</p></x-import></div>
+<div class="w-60"><x-import component-from-global-scope="Jiffi.Card" title="Level three" heading-level="{{c1_h3}}"><p class="max-w-measure type-body text-text">Under a section heading.</p></x-import></div>
+<div class="w-60"><x-import component-from-global-scope="Jiffi.Card" title="Level four" heading-level="{{c1_h4}}"><p class="max-w-measure type-body text-text">Under a level three.</p></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Never a card inside a card</h3><div style="display: block;"><div class="max-w-lg"><x-import component-from-global-scope="Jiffi.Card" title="Leave balance">
+<p class="max-w-measure type-body text-text">[Priya Nair] has [11.5] days of annual leave.</p>
+<x-import component-from-global-scope="Jiffi.Card" title="Booked" heading-level="{{c1_h3}}"><p class="max-w-measure type-body text-text">[3 days] from [14 July].</p></x-import>
+</x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">In a short column that scrolls, each card keeps its height</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="flex flex-wrap items-start gap-6">
+<div data-frame="flex" style="width: 300px; height: 240px; display: flex; flex-direction: column; outline: 1px solid var(--line); background: var(--canvas); overflow: hidden;">
+<p class="type-label text-text-strong" style="margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--line);">Checkout, main as flex</p>
+<main data-main style="flex: 1; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 16px;">
+<x-import component-from-global-scope="Jiffi.Card" title="Your order"><p class="max-w-measure type-body text-text">[2] items, ready in [15] minutes.</p><p class="type-heading text-text-strong">Total [$29.40]</p></x-import>
+<x-import component-from-global-scope="Jiffi.Card" title="Pay with"><x-import component-from-global-scope="Jiffi.RadioGroup" legend="Payment" name="pay-flex" options="{{c1_payWith}}" default-value="saved"></x-import></x-import>
+</main>
+</div>
+<div data-frame="grid" style="width: 300px; height: 240px; display: flex; flex-direction: column; outline: 1px solid var(--line); background: var(--canvas); overflow: hidden;">
+<p class="type-label text-text-strong" style="margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--line);">Checkout, main as grid</p>
+<main data-main style="flex: 1; overflow: auto; padding: 16px; display: grid;  gap: 16px;">
+<x-import component-from-global-scope="Jiffi.Card" title="Your order"><p class="max-w-measure type-body text-text">[2] items, ready in [15] minutes.</p><p class="type-heading text-text-strong">Total [$29.40]</p></x-import>
+<x-import component-from-global-scope="Jiffi.Card" title="Pay with"><x-import component-from-global-scope="Jiffi.RadioGroup" legend="Payment" name="pay-grid" options="{{c1_payWith}}" default-value="saved"></x-import></x-import>
+</main>
+</div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Cards in a row, their footers on one line</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 640px;">
+<x-import component-from-global-scope="Jiffi.Card" title="Bay 1" footer="Updated 9:41 am"><p class="max-w-measure type-body text-text">[Rex], a wash and dry, 20 minutes left.</p></x-import>
+<x-import component-from-global-scope="Jiffi.Card" title="Bay 2" footer="Updated 9:41 am"><p class="max-w-measure type-body text-text">[Juno], a full groom, 45 minutes left. The dryer is booked after her, and [Biscuit] waits at the desk.</p></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A narrow card</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div class="w-72"><x-import component-from-global-scope="Jiffi.Card" title="Overtime" description="This week."><p class="max-w-measure type-body text-text">[12.5] hours across [4] people.</p></x-import></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Narrow cards, their actions below the title</h3><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="display: grid; grid-template-columns: repeat(3, 240px); gap: 24px; align-items: start;">
+<x-import component-from-global-scope="Jiffi.Card" title="Bay 1, the big bay" icon="Timer" actions="{{c1_els.addTen}}"><p class="max-w-measure type-body text-text">[Pepper], a wash, 12 of 20 minutes.</p></x-import>
+<x-import component-from-global-scope="Jiffi.Card" title="Bay 2" icon="Timer" actions="{{c1_els.closeBay}}"><p class="max-w-measure type-body text-text">Out of order since 3:52pm.</p></x-import>
+<x-import component-from-global-scope="Jiffi.Card" title="Groom room" icon="Scissors" description="Wash and dry with [Jess]." actions="{{c1_els.addFifteen}}"><p class="max-w-measure type-body text-text">[Rex] is next, a nail trim at 5pm.</p></x-import>
+</div></div></div>
+</section>
+<section data-board-section="Conversation" style="display: flex; flex-direction: column; gap: 20px; padding-top: 32px; border-top: 1px solid var(--line);">
+<header style="display: flex; flex-direction: column; gap: 4px;"><h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--text-strong);">Conversation</h2><p style="margin: 0; text-wrap: pretty; font-size: 14px; line-height: 20px; color: var(--text-muted); max-width: var(--measure, 30em);">Messages between people, with a composer: support, comments and messaging. To build, not yet proven.</p></header>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A support thread</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; box-sizing: border-box; height: 600px; max-width: 640px;">
+<x-import component-from-global-scope="Jiffi.Conversation" style="display: block; height: 100%;" label="Messages with [Northside Plumbing]" composer-label="Reply to [Jo Ellis]" messages="{{c2_thread}}" on-send="{{c2_send}}" on-retry="{{c2_retry}}"></x-import>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Empty, loading, and could not load</h3><div style="display: block;"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%;">
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; box-sizing: border-box; height: 300px;"><x-import component-from-global-scope="Jiffi.Conversation" style="display: block; height: 100%;" label="Messages with [Harbour Physio]" composer-label="Message to [Harbour Physio]" messages="{{c2_none}}" empty="No messages with [Harbour Physio] yet."></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; box-sizing: border-box; height: 300px;"><x-import component-from-global-scope="Jiffi.Conversation" style="display: block; height: 100%;" label="Messages with [Kim's Cafe]" composer-label="Reply to [Kim Tran]" messages="{{c2_none}}" loading="{{c2_yes}}"></x-import></div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; box-sizing: border-box; height: 300px;"><x-import component-from-global-scope="Jiffi.Conversation" style="display: block; height: 100%;" label="Messages with [Willow Vets]" composer-label="Reply to [Ana Ruiz]" messages="{{c2_none}}" error="Couldn't load the messages from [help desk]. New replies still send."></x-import></div>
+</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><h3 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A reply the assistant drafted, waiting in the composer</h3><div style="display: block;"><div style="background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; box-sizing: border-box; height: 600px; max-width: 640px;">
+<x-import component-from-global-scope="Jiffi.Conversation" style="display: block; height: 100%;" label="Messages with [Northside Dental]" composer-label="Reply to [Jo Ellis]" messages="{{c2_draftThread}}" on-send="{{c2_sendDraft}}" draft="{{c2_reply}}"></x-import>
+</div></div></div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":5904}}'>
+class Component extends DCLogic {
+  state = {"c2":{"thread":[{"id":"m1","author":"[Jo Ellis]","time":"Yesterday, 4:12 pm","dateTime":"2026-10-26T16:12","text":"Hi, can you resend [Invoice 1042]? I can't find the original email."},{"id":"m2","author":"You","own":true,"status":"sent","time":"Yesterday, 4:30 pm","dateTime":"2026-10-26T16:30","text":"Of course. I've resent it to [jo@northside.example]. Let me know if it doesn't arrive."},{"id":"m3","author":"Assistant","assistant":true,"time":"Today, 8:02 am","dateTime":"2026-10-27T08:02","text":"[Jo Ellis] opened the invoice email at 7:58 am. The invoice is still unpaid."},{"id":"m4","author":"[Jo Ellis]","unread":true,"time":"Today, 9:41 am","dateTime":"2026-10-27T09:41","text":"Got it, thanks. We'll pay it on Friday."}],"sent":0,"draftThread":[{"id":"m1","author":"[Jo Ellis]","time":"Yesterday, 4:12 pm","dateTime":"2026-10-26T16:12","text":"Hi, can you resend [Invoice 1042]? I can't find the original email."},{"id":"m2","author":"You","own":true,"status":"sent","time":"Yesterday, 4:30 pm","dateTime":"2026-10-26T16:30","text":"Of course. I've resent it to [jo@northside.example]. Let me know if it doesn't arrive."},{"id":"m3","author":"Assistant","assistant":true,"time":"Today, 8:02 am","dateTime":"2026-10-27T08:02","text":"[Jo Ellis] opened the invoice email at 7:58 am. The invoice is still unpaid."},{"id":"m4","author":"[Jo Ellis]","unread":true,"time":"Today, 9:41 am","dateTime":"2026-10-27T09:41","text":"Got it, thanks. We'll pay it on Friday."}]}};
+  renderVals() {
+    const vals = Object.assign({"c0_columns":[{"id":"to-quote","title":"To quote","attention":true},{"id":"quoted","title":"Quoted"},{"id":"booked","title":"Booked"},{"id":"done","title":"Done"}],"c0_cards":[{"id":"j1","column":"to-quote","title":"[Replace hot water system]","meta":"[Harbour Physio], site visit Mon","badge":{"label":"Overdue","tone":"danger"},"href":"#j1"},{"id":"j2","column":"to-quote","title":"[Fix leaking tap]","meta":"[Northside Vets], asked 2 days ago","person":"[Priya Nair]","href":"#j2"},{"id":"j3","column":"quoted","title":"[Rewire the shopfront]","meta":"[Coastal Dental], [$4,280] sent Tue","badge":{"label":"Waiting on client","tone":"neutral"},"href":"#j3"},{"id":"j4","column":"quoted","title":"[Install a split system]","meta":"[Greenway Motors], [$3,150]","badge":{"label":"Due soon","tone":"warning"},"href":"#j4"},{"id":"j5","column":"booked","title":"[Service the boiler]","meta":"Thu 6 Nov, 9:00 am","person":"[Sam Lee]","badge":{"label":"Scheduled","tone":"info"},"href":"#j5"},{"id":"j6","column":"booked","title":"[Replace smoke alarms]","meta":"Fri 7 Nov, 1:30 pm","person":"[Alex Chen]","href":"#j6"}],"c0_jobNoun":["job","jobs"],"c0_threeColumns":[{"id":"to-quote","title":"To quote","attention":true},{"id":"quoted","title":"Quoted"},{"id":"booked","title":"Booked"}],"c0_none":[],"c0_yes":true,"c0_someCards":[{"id":"j1","column":"to-quote","title":"[Replace hot water system]","meta":"[Harbour Physio], site visit Mon","badge":{"label":"Overdue","tone":"danger"},"href":"#j1"},{"id":"j2","column":"to-quote","title":"[Fix leaking tap]","meta":"[Northside Vets], asked 2 days ago","person":"[Priya Nair]","href":"#j2"},{"id":"j3","column":"quoted","title":"[Rewire the shopfront]","meta":"[Coastal Dental], [$4,280] sent Tue","badge":{"label":"Waiting on client","tone":"neutral"},"href":"#j3"}],"c0_boardError":"[The job system] did not respond, so these may be out of date. Showing the copy from 9:12 am.","c1_yes":true,"c1_h3":3,"c1_h4":4,"c1_payWith":[{"value":"saved","label":"Saved card ending [4821]"},{"value":"gift","label":"Gift card"},{"value":"new","label":"A new card"}],"c2_none":[],"c2_yes":true,"c2_reply":{"text":"Thanks, [Jo]. Friday suits us, and we'll send the receipt once it's paid.","name":"[Sam Lee]"}}, { theme: this.props.dark ? "dark" : "light" });
+    const scoped = (prefix, build) => {
+      const slice = this.state[prefix] || {};
+      const self = { props: this.props, state: slice, setState: (patch) => this.setState({ [prefix]: Object.assign({}, this.state[prefix] || {}, typeof patch === "function" ? patch(this.state[prefix] || {}) : patch) }) };
+      const made = build(self);
+      for (const key in made) vals[prefix + "_" + key] = made[key];
+    };
+    scoped("c1", (self) => ({ els: {
+    exportAction: window.React.createElement(window.Jiffi.Button, { size: "sm", variant: "ghost", icon: "Download" }, "Export"),
+    menuAction: window.React.createElement(window.Jiffi.Button, { size: "sm", variant: "ghost", icon: "Pencil" }, "Edit"),
+    addTen: window.React.createElement(window.Jiffi.Button, { size: "sm", icon: "Plus" }, "Add 10 minutes"),
+    closeBay: window.React.createElement(window.Jiffi.Button, { size: "sm", icon: "Ban" }, "Close the bay"),
+    addFifteen: window.React.createElement(window.Jiffi.Button, { size: "sm", icon: "Clock" }, "Add 15 minutes"),
+  } }));
+    scoped("c2", (self) => ({ thread: self.state.thread,
+      send: (text) => {
+        const id = "new-" + (self.state.sent + 1)
+        self.setState((s) => ({ sent: s.sent + 1, thread: s.thread.concat({ id, author: "You", own: true, status: "sending", time: "Today, 9:45 am", dateTime: "2026-10-27T09:45", text }) }))
+        // The first try fails, so the board shows the way on.
+        setTimeout(() => self.setState((s) => ({ thread: s.thread.map((m) => (m.id === id ? Object.assign({}, m, { status: "failed" }) : m)) })), 1200)
+      },
+      draftThread: self.state.draftThread,
+      sendDraft: (text) => self.setState((s) => ({ draftThread: s.draftThread.concat({ id: "drafted-" + s.draftThread.length, author: "You", own: true, status: "sent", time: "Today, 9:45 am", dateTime: "2026-10-27T09:45", text }) })),
+      retry: (id) => {
+        self.setState((s) => ({ thread: s.thread.map((m) => (m.id === id ? Object.assign({}, m, { status: "sending" }) : m)) }))
+        setTimeout(() => self.setState((s) => ({ thread: s.thread.map((m) => (m.id === id ? Object.assign({}, m, { status: "sent" }) : m)) })), 1200)
+      } }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

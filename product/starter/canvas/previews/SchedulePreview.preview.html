@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Schedule</title>
+  <style>
+  x-dc { display: block; }
+  helmet { display: none; }
+  html, body { margin: 0; }
+  body > x-dc { width: 960px; min-height: 6205px; overflow: hidden; }
+  body > [data-dc-root] { width: 960px; min-height: 6205px; overflow: hidden; }
+</style>
+<script src="runtime/react.production.min.js"></script><script src="runtime/react-dom.production.min.js"></script><script src="runtime/dc-shim.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!-- preview of SchedulePreview.dc.html -->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}">
+<main style="box-sizing: border-box; width: 960px; padding: 24px; display: flex; flex-direction: column; gap: 28px; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;">Schedule</h1>
+<section data-example="week" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A week of shifts</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster" events="{{roster}}" default-date="2026-11-04" today="2026-11-04" heading-level="{{h3}}"></x-import>
+</div>
+</section>
+<section data-example="day" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">One day</h2>
+<div style="display: block;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, by day" events="{{roster}}" default-view="day" default-date="2026-11-04" today="2026-11-04" heading-level="{{h3}}"></x-import>
+</div>
+</section>
+<section data-example="phone" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Under 640px of its own width, a list by day</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+<div style="width: 380px;"><x-import component-from-global-scope="Jiffi.Schedule" label="Roster, narrow" events="{{roster}}" default-date="2026-11-04" today="2026-11-04" heading-level="{{h3}}"></x-import></div>
+</div>
+</section>
+<section data-example="states" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Loading, nothing scheduled, and an error that keeps the last good copy</h2>
+<div style="display: block;">
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, loading" events="{{none}}" loading="{{yes}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{nine}}" end-hour="{{one}}" heading-level="{{h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, empty" events="{{none}}" default-date="2026-11-16" today="2026-11-04" start-hour="{{nine}}" end-hour="{{one}}" empty="No shifts this week. Add one from the roster." heading-level="{{h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Roster, stale" events="{{someShifts}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{nine}}" end-hour="{{one}}" error="{{rosterError}}" heading-level="{{h3}}"></x-import>
+</div>
+</div>
+</section>
+<section data-example="short" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">Short jobs show whole lines: the title, then the time and the line as there is room</h2>
+<div style="display: block;">
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Jobs, by day" events="{{jobs}}" default-view="day" default-date="2026-11-04" today="2026-11-04" start-hour="{{eight}}" end-hour="{{five}}" heading-level="{{h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Jobs, by week" events="{{jobs}}" default-date="2026-11-04" today="2026-11-04" start-hour="{{eight}}" end-hour="{{five}}" heading-level="{{h3}}"></x-import>
+</div>
+</div>
+</section>
+<section data-example="overlap" style="display: flex; flex-direction: column; gap: 12px; ">
+<h2 style="margin: 0; font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted);">A job drawn over an earlier one part-way down it: the earlier shows the lines that fit above it, and its tooltip the rest</h2>
+<div style="display: block;">
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<x-import component-from-global-scope="Jiffi.Schedule" label="Crowded jobs, by day" events="{{crowded}}" default-view="day" default-date="2026-11-05" today="2026-11-05" start-hour="{{eight}}" end-hour="{{six}}" heading-level="{{h3}}"></x-import>
+<x-import component-from-global-scope="Jiffi.Schedule" label="Crowded jobs, by week" events="{{crowded}}" default-date="2026-11-05" today="2026-11-05" start-hour="{{eight}}" end-hour="{{six}}" heading-level="{{h3}}"></x-import>
+</div>
+</div>
+</section>
+</main>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":960,"height":6205}}'>
+class Component extends DCLogic {
+  state = {};
+  renderVals() {
+    return Object.assign({"roster":[{"id":"s1","title":"[Sam Lee]","start":"2026-11-02T07:00","end":"2026-11-02T15:00","meta":"Front of house","color":1,"href":"#s1"},{"id":"s2","title":"[Priya Nair]","start":"2026-11-02T09:00","end":"2026-11-02T17:00","meta":"Kitchen","color":2,"href":"#s2"},{"id":"s3","title":"[Alex Chen]","start":"2026-11-03T07:00","end":"2026-11-03T12:30","meta":"Deliveries","color":3,"href":"#s3"},{"id":"s4","title":"[Sam Lee]","start":"2026-11-03T12:00","end":"2026-11-03T18:00","meta":"Front of house","color":1,"href":"#s4"},{"id":"s5","title":"[Priya Nair]","start":"2026-11-04T08:00","end":"2026-11-04T12:00","meta":"Kitchen","color":2,"href":"#s5"},{"id":"s6","title":"[Jordan Kaur]","start":"2026-11-04T08:00","end":"2026-11-04T10:00","meta":"Training","color":4,"href":"#s6"},{"id":"s7","title":"[Sam Lee]","start":"2026-11-04T13:00","end":"2026-11-04T17:30","meta":"Front of house","color":1,"href":"#s7"},{"id":"s8","title":"[Alex Chen]","start":"2026-11-05T10:00","end":"2026-11-05T14:00","meta":"Deliveries","color":3,"href":"#s8"},{"id":"s9","title":"[Sam Lee]","start":"2026-11-06T07:00","end":"2026-11-06T15:00","meta":"Front of house","color":1,"href":"#s9"},{"id":"s10","title":"[Priya Nair]","start":"2026-11-06T15:00","end":"2026-11-06T19:00","meta":"Kitchen","color":2,"href":"#s10"},{"id":"s11","title":"[Jordan Kaur]","start":"2026-11-07T09:00","end":"2026-11-07T13:00","meta":"Front of house","color":1,"href":"#s11"}],"h3":3,"none":[],"yes":true,"nine":9,"one":13,"someShifts":[{"id":"s8","title":"[Alex Chen]","start":"2026-11-05T10:00","end":"2026-11-05T14:00","meta":"Deliveries","color":3,"href":"#s8"},{"id":"s11","title":"[Jordan Kaur]","start":"2026-11-07T09:00","end":"2026-11-07T13:00","meta":"Front of house","color":1,"href":"#s11"}],"rosterError":"[The rostering system] did not respond, so this may be out of date. Showing the copy from 9:12 am.","jobs":[{"id":"j1","title":"[Service the boiler]","start":"2026-11-04T09:00","end":"2026-11-04T10:00","meta":"[Lee household]","color":1,"href":"#j1"},{"id":"j2","title":"[Replace a tap]","start":"2026-11-04T10:30","end":"2026-11-04T11:00","meta":"[Okafor household]","color":2,"href":"#j2"},{"id":"j3","title":"[Quote a kitchen]","start":"2026-11-04T11:15","end":"2026-11-04T12:00","meta":"[Martin household]","color":3,"href":"#j3"},{"id":"j4","title":"[Fix a leak under the sink]","start":"2026-11-04T13:00","end":"2026-11-04T14:30","meta":"[Chen household]","color":4,"href":"#j4"},{"id":"j5","title":"[Check smoke alarms]","start":"2026-11-04T15:00","end":"2026-11-04T16:00","meta":"[Nair household]","color":1,"href":"#j5"},{"id":"j6","title":"[Hang a door]","start":"2026-11-04T15:00","end":"2026-11-04T16:00","meta":"[Kaur household]","color":2,"href":"#j6"},{"id":"j7","title":"[Bleed the radiators]","start":"2026-11-05T08:00","end":"2026-11-05T09:00","meta":"[Lee household]","color":3,"href":"#j7"}],"eight":8,"five":17,"crowded":[{"id":"o0","title":"[Swap a fuse]","start":"2026-11-05T08:45","end":"2026-11-05T09:00","meta":"[Martin household]","color":2,"href":"#o0"},{"id":"o1","title":"[Service the boiler]","start":"2026-11-05T09:00","end":"2026-11-05T11:00","meta":"[Lee household]","color":1,"href":"#o1"},{"id":"o2","title":"[Replace a tap]","start":"2026-11-05T10:00","end":"2026-11-05T10:45","meta":"[Okafor household]","color":2,"href":"#o2"},{"id":"o3","title":"[Quote a kitchen]","start":"2026-11-05T12:00","end":"2026-11-05T13:10","meta":"[Martin household]","color":3,"href":"#o3"},{"id":"o4","title":"[Fix a leak under the sink]","start":"2026-11-05T12:35","end":"2026-11-05T14:00","meta":"[Chen household]","color":4,"href":"#o4"},{"id":"o5","title":"[Check smoke alarms]","start":"2026-11-05T13:15","end":"2026-11-05T14:00","meta":"[Nair household]","color":1,"href":"#o5"},{"id":"o6","title":"[Hang a door]","start":"2026-11-05T13:20","end":"2026-11-05T13:40","meta":"[Kaur household]","color":2,"href":"#o6"},{"id":"o7","title":"[Bleed the radiators]","start":"2026-11-05T15:50","end":"2026-11-05T16:45","meta":"[Lee household]","color":3,"href":"#o7"},{"id":"o8","title":"[Clean the gutters]","start":"2026-11-05T16:00","end":"2026-11-05T17:00","meta":"[Okafor household]","color":4,"href":"#o8"}],"six":18}, { theme: this.props.dark ? "dark" : "light" });
+  }
+}
+</script>
+</body>
+</html>

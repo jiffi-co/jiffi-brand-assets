@@ -1,0 +1,114 @@
+[
+  {
+    "kind": "board",
+    "label": "OnetimeCreate1440",
+    "url": "file:///Users/joseph/dev/src/github.com/jiffi-co/jiffi-brand-assets/product/rounds/round-2/pages/OnetimeCreate1440.preview.html",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Home",
+    "url": "http://127.0.0.1:65505/",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Jobs",
+    "url": "http://127.0.0.1:65505/jobs",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Jobs, filtered",
+    "url": "http://127.0.0.1:65505/jobs?status=needs-you,overdue",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Jobs, no results",
+    "url": "http://127.0.0.1:65505/jobs?q=no-such-job",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job",
+    "url": "http://127.0.0.1:65505/jobs/J-1042",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job, quote",
+    "url": "http://127.0.0.1:65505/jobs/J-1042?tab=quote",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job, activity",
+    "url": "http://127.0.0.1:65505/jobs/J-1042?tab=activity",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job, not quoted",
+    "url": "http://127.0.0.1:65505/jobs/J-1047?tab=quote",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job, no longer exists",
+    "url": "http://127.0.0.1:65505/jobs/J-0000",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Job, could not load",
+    "url": "http://127.0.0.1:65505/jobs/J-1050",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Invoices, source down",
+    "url": "http://127.0.0.1:65505/invoices",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Settings",
+    "url": "http://127.0.0.1:65505/settings",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Help",
+    "url": "http://127.0.0.1:65505/help",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Kit",
+    "url": "http://127.0.0.1:65505/kit",
+    "width": 320,
+    "height": 800
+  },
+  {
+    "kind": "route",
+    "label": "Page not found",
+    "url": "http://127.0.0.1:65505/no-such-page",
+    "width": 320,
+    "height": 800
+  }
+]

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <title>Ask someone for a secret</title>
+  <script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/jiffi/tokens.css">
+  <link rel="stylesheet" href="ds/jiffi/components/bundle.css">
+  <script src="ds/jiffi/components/bundle.js"></script>
+</head>
+<body>
+<!--
+  Onetime (Jiffi Secure Share), drawn from the shipped self-hosted build of jiffi-co/onetime and its
+  docs/design-system (MASTER.md, pages/request.md, pages/view.md, pages/my-secrets.md), 9 Dec 2026. Light only.
+-->
+<x-dc>
+<helmet>
+  <style>
+    @layer base {
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      img, svg { max-width: 100%; }
+      a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+      a:hover { text-decoration-thickness: 0.12em; }
+    }
+    .ot-steps { margin: 0; padding: 0 0 0 1.5em; list-style: decimal outside; display: flex; flex-direction: column; gap: 8px; }
+    .ot-steps li::marker { color: var(--text-subtle); }
+    /* Text, File and Request are three pages: links, the current one marked aria-current, never a radio group. */
+    .ot-modes { display: inline-flex; align-self: flex-start; gap: 4px; padding: 4px; border-radius: var(--radius-pill); background: var(--surface-sunken); border: 1px solid var(--line); }
+    .ot-modes[data-phone] { display: flex; align-self: stretch; }
+    .ot-modes a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 20px; border-radius: var(--radius-pill); border: 1px solid transparent; color: var(--text-muted); text-decoration: none; }
+    .ot-modes[data-phone] a { min-height: 44px; }
+    .ot-modes a:hover { background: var(--hover); color: var(--text-strong); }
+    .ot-modes a[aria-current="page"] { background: var(--surface); border-color: var(--line-control); color: var(--text-strong); box-shadow: var(--shadow-xs); }
+    .ot-modes a:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+  </style>
+</helmet>
+<x-import component-from-global-scope="Jiffi.Root" theme="{{theme}}" touch="{{yes}}">
+<div style="width: 390px; min-height: 844px; display: flex; flex-direction: column; background: var(--canvas); color: var(--text); font-family: var(--font-sans);">
+<div style="width: 100%; max-width: 672px; margin: 0 auto; padding: 12px 16px 0; flex: 1; display: flex; flex-direction: column; gap: 16px;">
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px;"><x-import component-from-global-scope="Jiffi.ProductLockup" product="Secure share" href="#create"></x-import><nav aria-label="Account" style="display: flex; align-items: center; gap: 16px; flex-shrink: 0;"><span class="type-label"><x-import component-from-global-scope="Jiffi.TextLink" href="#my-secrets" standalone="{{yes}}">My secrets</x-import></span><span class="type-label"><x-import component-from-global-scope="Jiffi.TextLink" href="#sign-out" standalone="{{yes}}">Sign out</x-import></span></nav></header>
+<main style="flex: 1; display: flex; flex-direction: column; gap: 16px;">
+<div class="ot-modes" role="group" aria-label="Sharing mode" data-phone=""><a class="type-label" href="#text">Text</a><a class="type-label" href="#file">File</a><a class="type-label" href="#request" aria-current="page">Request</a></div>
+<x-import component-from-global-scope="Jiffi.Card"><div style="display: flex; flex-direction: column; gap: 24px;"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;"><h1 class="type-title text-text-strong" style="margin: 0;">Ask someone for a secret</h1><x-import component-from-global-scope="Jiffi.SampleBadge" size="sm"></x-import></div><ol class="ot-steps type-body-lg text-text-muted"><li>Get a link and send it to them.</li><li>They type the password into it, or attach a file.</li><li>It appears here and in My secrets. You can open it once.</li></ol><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; justify-content: center;"><div style="display: flex; align-items: center; gap: 8px;"><span style="display: inline-flex; color: var(--text-muted);"><x-import component-from-global-scope="Jiffi.Icon" name="Clock" size="{{i16}}"></x-import></span><span id="ot-expiry-label" class="type-label text-text-strong" style="white-space: nowrap;">Expires in</span><x-import component-from-global-scope="Jiffi.Select" size="sm" aria-labelledby="ot-expiry-label" default-value="5 days" options="{{durations}}"></x-import></div><x-import component-from-global-scope="Jiffi.Button" variant="ghost" size="sm" icon="Pencil">Add a message</x-import></div><x-import component-from-global-scope="Jiffi.Button" variant="primary" size="lg" block="{{yes}}">Get the link</x-import><div style="display: flex; gap: 8px; align-items: flex-start;"><span style="display: inline-flex; flex-shrink: 0; padding-top: 1px; color: var(--success);"><x-import component-from-global-scope="Jiffi.Icon" name="ShieldCheck" size="{{i16}}"></x-import></span><p class="type-meta text-text-muted" style="margin: 0;">Encrypted in your browser. Jiffi also keeps this request&#39;s keys, encrypted, so you can open the answer on any device you sign in on. They are deleted once you read it.</p></div></div></x-import>
+</main>
+<footer style="display: flex; flex-direction: column; gap: 12px; padding: 24px 0 32px; border-top: 1px solid var(--line);"><p class="type-meta" style="margin: 0; max-width: 34em; color: var(--text-subtle);">Run by Jiffi on <x-import component-from-global-scope="Jiffi.TextLink" href="https://1time.io">1time.io</x-import> (MIT). Everything is encrypted in your browser. When signed-in Jiffi staff ask for something, Jiffi also keeps that request&#39;s keys, encrypted, until the answer is read.</p><div class="type-meta"><x-import component-from-global-scope="Jiffi.TextLink" href="#generator" standalone="{{yes}}">Password generator</x-import></div></footer>
+</div>
+</div>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":853}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const h = React.createElement;
+    const A = window.Jiffi;
+    const pic = (pose, size) => h(A.Character, { pose: pose, size: size });
+    const status = (tone, icon, words) => h(A.Badge, { tone: tone, icon: icon }, words);
+    return {
+      theme: 'light',
+      yes: true,
+      h3: 3,
+      h24: 24,
+      h4: 4,
+      s88: 88,
+      i14: 14,
+      i16: 16,
+      durations: ['1 hour', '1 day', '3 days', '5 days', '7 days'],
+      maxSize: 250 * 1024 * 1024,
+      p40: 40,
+      uploading: [{ id: 'f1', name: '[site-backup].zip', size: 9437184, progress: 40, status: 'uploading' }],
+      deleteFooter: h(React.Fragment, null, h(A.Button, null, 'Keep it'), h(A.Button, { variant: 'danger-solid' }, 'Delete [breezy-moose]')),
+      clarity: pic('welcome', 180),
+      success: pic('done', 128),
+      inspecting: pic('nothing-found', 128),
+      chaos: pic('could-not-load', 128),
+      firstUse: pic('help', 128),
+      signIn: [{ label: 'Sign in with Google', variant: 'primary' }],
+      reveal: [{ label: 'Reveal the secret', variant: 'primary', icon: 'Eye' }],
+      tryAgain: [{ label: 'Try again', variant: 'primary', icon: 'RotateCcw' }],
+      createFirst: [{ label: 'Send a secret', variant: 'primary', icon: 'Plus' }],
+      requests: [
+        { id: 'r1', icon: 'KeyRound', title: 'Xero admin password for [Harbour Foods]', meta: 'Link expires in 5 days',
+          badge: status('neutral', 'Clock', 'Waiting for an answer'),
+          action: h(A.Button, { size: 'sm', icon: 'Copy', 'aria-label': 'Copy link: Xero admin password for [Harbour Foods]' }, 'Copy link') },
+        { id: 'r2', icon: 'KeyRound', title: 'MYOB login for [Coastal Physio]', meta: 'Open within 4 days. It opens once.',
+          badge: status('success', 'CircleCheck', 'Answer received'),
+          action: h(A.Button, { size: 'sm', variant: 'primary', 'aria-label': 'Open the answer: MYOB login for [Coastal Physio]' }, 'Open') },
+        { id: 'r3', icon: 'KeyRound', title: 'Wi-Fi password for [Bayside Dental]', meta: 'Nobody answered in time',
+          badge: status('neutral', 'CircleX', 'Expired'),
+          action: h(A.IconButton, { icon: 'X', size: 'sm', label: 'Remove Wi-Fi password for [Bayside Dental] from this list' }) }
+      ],
+      secrets: [
+        { id: 's1', icon: 'FileText', title: '[breezy-moose]', meta: 'A message, made 2 hours ago',
+          badge: status('neutral', 'Mail', 'Not opened yet'),
+          action: h(A.Button, { size: 'sm', variant: 'danger', 'aria-label': 'Delete now: [breezy-moose]' }, 'Delete now') },
+        { id: 's2', icon: 'File', title: '[calm-otter]', meta: 'A file, made yesterday',
+          badge: status('success', 'MailOpen', 'Opened'),
+          action: h(A.IconButton, { icon: 'X', size: 'sm', label: 'Remove [calm-otter] from this list' }) }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
