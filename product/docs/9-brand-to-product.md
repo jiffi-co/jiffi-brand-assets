@@ -56,9 +56,9 @@ The brand repository (jiffi-brand-assets, last changed 20 April 2026) is a stron
 - The brand repo ships a Tailwind CSS 3 preset (`tokens/tailwind.preset.ts`). Tailwind 4 is configured in CSS, so the product's theme is generated from `tokens.json` instead (`starter/app/globals.css`).
 - Its React components (Button, Card, Hero, Nav, Footer, CTASection) are marketing components. Don't import them into a product; use the starter.
 
-## The 3D characters
+## The characters: 2D by default
 
-The jiffi-chaos-clarity-3d collection renders Chaos and Clarity as stills, faces from 16 to 1024px, app icons and live scenes (the Clarity Setup pack and the star-jump loader). The product uses the stills everywhere and the live scenes only for first run, a long job people watch, and a finish worth marking. The budgets that keep them light (under 2 MB and 60,000 triangles per character, the device pixel ratio capped at 1.75, Three.js pinned at 0.183.2, client-only lazy loading, the still under reduced motion) are in Chaos and Clarity in the product.
+The product draws Chaos and Clarity with the brand's own 2D drawings (`characters/svg`). The jiffi-chaos-clarity-3d collection (stills, faces, app icons and live scenes) is used only when someone asks for it for a specific product, recorded as that product's decision. The budgets for a product that does (under 2 MB and 60,000 triangles per character, the device pixel ratio capped at 1.75, Three.js pinned at 0.183.2, client-only lazy loading, the still under reduced motion) are in Chaos and Clarity in the product.
 
 ## Worth fixing in the brand repo
 

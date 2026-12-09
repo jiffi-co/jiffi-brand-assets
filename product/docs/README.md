@@ -93,10 +93,10 @@ Checked for every pair a usage note names, in both themes (162 pairs, no failure
 
 - **Logo.** Use the Logo component or the files in Logos, never type or a redraw. Navy on light, white or light-blue on navy, navy on brand blue. Clear space equals the height of the i body; 28px preferred, 17px minimum. In product it lives in the rail lockup and on sign-in only.
 - **Product lockup.** The wordmark, a hairline, then the product name in Satoshi Bold 11px uppercase, tracked 0.14em (ProductLockup). One per screen, top left of the rail.
-- **Characters.** Chaos and Clarity mark states: welcome, working, done, all caught up, needs a person, nothing found. One per screen, never in dense working views, never recoloured, flipped or cropped, and never both 3D and flat on one screen. Chaos is the system's mess, never the person's mistake. The assistant's avatar is Clarity's face. Full guide: Chaos and Clarity in the product.
+- **Characters.** Chaos and Clarity mark states: welcome, working, done, all caught up, needs a person, nothing found. One per screen, never in dense working views, never recoloured, flipped or cropped. They are the brand's 2D drawings; 3D only on request, and never both on one screen. Chaos is the system's mess, never the person's mistake. The assistant's avatar is Clarity's face. Full guide: Chaos and Clarity in the product.
 - **App icon.** Clarity's calm face on a navy rounded square (App icons). Favicon: the 64px calm face.
 - **Photography.** None in product screens. Team headshots only as avatars. Editorial imagery from the brand library stays on the website.
-- **Illustrations.** The flat scenes (Illustrations) are for emails, docs and printed material. Product screens use the 3D characters.
+- **Illustrations.** The flat scenes (Illustrations) are for emails, docs and printed material. Product screens use the 2D characters (Clarity and Chaos standing).
 
 ## Iconography
 
