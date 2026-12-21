@@ -6,25 +6,40 @@ In the brand book the characters tell Jiffi's story: chaos in, clarity out. In a
 
 - **Clarity** means things are clear, working or finished. It is the default.
 - **Chaos** means the system's mess: a failed sync, a conflict, a broken connection. Never the person's own mistake, and never a person.
-- **Both together** (`welcome`) tell the whole story in one picture, so they appear only at sign-in and first run.
+- **Both together** tell the whole story in one picture. That is a scene from the illustration library (`illustrations/playful/svg/clarity-and-chaos.svg`), for marketing, email and print, not a product state.
 
 ## Poses
 
-The poses match the modes of the Clarity Setup character pack, so a still in a design and a live scene in a product mean the same thing.
+**2D is the default.** Product screens use the brand's own flat drawings, `characters/svg/clarity-standing.svg` and `characters/svg/chaos-standing.svg`, yellow with navy outlines. They are what the Character component draws (`product.json` `brand.character.poses`). Decided by Joseph on 10 Dec 2026 (pd5).
 
-| Pose | The moment | Example copy | Where |
+| Kit state | Drawing | The moment | Example copy |
 | --- | --- | --- | --- |
-| `welcome` | Sign-in, first run | "Welcome back" | Sign-in panel, first-run page |
-| `clarity` | Neutral: nothing wrong, no access, a quiet page | "You don't have access to payroll." | EmptyState |
-| `working` | Waiting on another system | "Pulling this week's hours from Deputy" | LoadingState |
-| `building` | Setting something up; nothing here yet | "No clients yet." | EmptyState, first setup step |
-| `reading` | Help, docs, imports; nothing written yet | "No notes on this client yet." | EmptyState, help |
-| `inspecting` | No results; a review in progress; not found | "No invoices match these filters." | EmptyState |
-| `success` | Done, sent, live, setup finished | "You're live. Deputy and Xero are connected." | Setup finish, EmptyState |
-| `calm` | All caught up | "All caught up. Nothing is waiting on you." | EmptyState on Home and queues |
-| `chaos` | Could not load; sync failed; a conflict | "We couldn't load timesheets. Deputy is not responding." | EmptyState `page` or `section` |
-| `face` | The assistant, the app icon, the favicon | | Avatar `assistant`, App icons |
-| `chaos-face` | A broken connection's mark in a list | "Xero, disconnected" | ListRow lead, 24 to 40px |
+| `welcome` | Clarity standing | Sign-in, first run | "Welcome back" |
+| `working` | Clarity standing | Waiting on another system | "Pulling this week's hours from Deputy" |
+| `done` | Clarity standing | Done, sent, live, setup finished | "You're live. Deputy and Xero are connected." |
+| `caught-up` | Clarity standing | All caught up | "All caught up. Nothing is waiting on you." |
+| `nothing-found` | Clarity standing | No results; not found | "No invoices match these filters." |
+| `help` | Clarity standing | Help, docs, imports | "No notes on this client yet." |
+| `needs-person` | Chaos standing | Something only a person can fix | "Xero needs you to sign in again." |
+| `could-not-load` | Chaos standing | Could not load; sync failed; a conflict | "We couldn't load timesheets. Deputy is not responding." |
+
+The words carry the difference between states that share a drawing. Never redraw, pose or crop the drawings to make more.
+
+### 3D, on request only
+
+The template's 3D stills (the jiffi-chaos-clarity-3d collection; copies in `product/brand/characters/*.webp`) are **not used unless someone asks for them** for a specific product or surface. When they are, record it as that product's own decision, use them for every character on that product, and never mix them with the 2D drawings on one screen. Their poses, for when that happens:
+
+| Pose | The moment |
+| --- | --- |
+| `clarity` | Neutral: nothing wrong, no access, a quiet page |
+| `working` | Waiting on another system |
+| `building` | Setting something up; nothing here yet |
+| `reading` | Help, docs, imports; nothing written yet |
+| `inspecting` | No results; a review in progress; not found |
+| `success` | Done, sent, live, setup finished |
+| `calm` | All caught up |
+| `chaos` | Could not load; sync failed; a conflict |
+| `face` / `chaos-face` | The assistant's avatar; a broken connection's mark in a list |
 
 ## Sizes
 
@@ -43,15 +58,15 @@ The poses match the modes of the Clarity Setup character pack, so a still in a d
 - **Only in EmptyState, LoadingState, sign-in, setup and help.** Never in tables, forms, dialogs, toasts, alerts, page headers or a busy dashboard, and never as decoration.
 - **One more place: a result card.** When a screen ends in one result the person acts on next, the `success` pose can sit beside that card's title at 88px. Onetime's link card does this ("Send this link to the person who has the password", then "Your secret has arrived"). It is still the only character on the screen, it never moves into the page's own header, and on a phone it sits above the title. Decided in pd8.
 - **Never recolour, flip, rotate, crop, squash or outline them**, never put words or speech bubbles on them, and never show them from behind. They stay yellow with their navy outlines in both themes.
-- **Never mix the 3D stills and the flat drawings on one screen.**
+- **Never mix 2D and 3D on one screen.** 2D is the default; 3D only where it was asked for.
 - **Chaos never appears for a person's own mistake.** A form error is a Field error, not a character.
 - **Always decorative.** `alt=""` or `aria-hidden`; the words beside them carry the meaning, so the screen works the same with the picture removed.
 
-## 3D stills, flat drawings and live scenes
+## 2D drawings, 3D stills and live scenes
 
-- **Product screens use the 3D stills** rendered from the jiffi-chaos-clarity-3d collection. The Character component carries them as WebP; the Characters asset group holds the PNG originals.
-- **The flat drawings** (the brand repository's SVGs, `flat` on Character) are for product emails, printable reports and anywhere a 3D still cannot load.
-- **Live 3D scenes** (CharacterScene and ClarityLogo from the Clarity Setup pack, and the Clarity star-jump loader) are for three places only: first run, a long-running job people watch, and a finish worth marking. Everywhere else, the still.
+- **Product screens, emails, printable reports and docs use the 2D drawings.** That is the default everywhere.
+- **3D stills** are on request only, as above.
+- **Live 3D scenes** (CharacterScene and ClarityLogo from the Clarity Setup pack, and the Clarity star-jump loader) are also on request only, and even then for three places: first run, a long-running job people watch, and a finish worth marking.
 
 ### Live scene budgets
 
@@ -63,9 +78,9 @@ The poses match the modes of the Clarity Setup character pack, so a still in a d
 
 ## Where the files live
 
-- **This system:** the Characters asset group (PNG stills, faces, flat SVGs) and the Character component.
+- **This system:** the 2D drawings in `characters/svg` (PNG in `characters/png`), the Character component, and the 3D stills kept for requests in `product/brand/characters`.
 - **The 3D collection** (private repository): `integrations/clarity-setup/public/characters/` holds the stills, faces from 16 to 1024px, favicons and GLBs; `integrations/clarity-setup/src/components/` holds the React wrappers; `docs/STAR-JUMP-LOADER.md` covers the loader.
-- **In a Next.js product:** copy the stills you use into `public/characters/` and render them with `next/image` at explicit sizes. Only the sign-in picture gets `preload`.
+- **In a product:** the Character component inlines the 2D drawings, so there is nothing to copy. A product that asked for 3D copies the stills it uses into `public/characters/` and renders them at explicit sizes; only the sign-in picture gets `preload`.
 
 ## App icon and favicon
 

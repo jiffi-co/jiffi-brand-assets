@@ -118,8 +118,8 @@
   ],
   "files": {
     "bundle.js": {
-      "bytes": 1155785,
-      "sha256": "f3e56cec5ac4ad29e79c2637e7662b59eb14e13e08a74173e00030a6d6d0a1bd"
+      "bytes": 1033291,
+      "sha256": "512548e7d41886d196bf42d4c4c24f07d20f76082e2fdd48c52195441865500d"
     },
     "bundle.css": {
       "bytes": 200468,
